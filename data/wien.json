@@ -1,7 +1,7 @@
 {
- "stand": "2026-11-24",
+ "stand": "2026-12-02",
  "quelle": "data.gv.at (Stadt Wien, Veröffentlichungen nach dem Informationsfreiheitsgesetz)",
- "parser_version": 2,
+ "parser_version": 3,
  "traeger": [
   {
    "key": "siedlungsunion",
@@ -2092,7 +2092,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "65b410ad-0feb-4a15-9e7b-c77aa018c713",
@@ -2123,7 +2123,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "3617f6df-3a7d-4945-a128-932c4b88cf15",
@@ -2154,7 +2154,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "35e55768-6f64-4144-aad4-95ce11ecd60f",
@@ -2184,7 +2184,7 @@
    "pruefen": [
     "PDF ohne lesbaren Text"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "1259cfe3-b749-4c07-b704-4d28b08b1730",
@@ -2215,7 +2215,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "dcf5b8c0-bc63-42f0-9c99-225d43616ba1",
@@ -2246,7 +2246,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "efbe48b2-b424-4d36-8819-d4919f51a21f",
@@ -2277,7 +2277,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "c809dccb-417c-4e13-b421-8fca960ae45e",
@@ -2307,7 +2307,7 @@
    "pruefen": [
     "PDF ohne lesbaren Text"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "16f6069d-ef16-4dbd-bd32-5930e494b783",
@@ -2339,7 +2339,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "f2699385-ade1-4c43-9eb9-bbd5b780f17b",
@@ -2370,7 +2370,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "2ffd52a5-7026-4ead-b406-cc5f42886851",
@@ -2401,7 +2401,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "1994ffbb-db6e-49b8-874a-bb0651ed0e39",
@@ -2434,7 +2434,7 @@
    "nicht_rueckzahlbar": 0,
    "darlehen": 2101435.7,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "fb484d0d-cf8d-4f1b-84be-3bb03e4e6270",
@@ -2467,7 +2467,7 @@
    "nicht_rueckzahlbar": 212944.61,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "ad2761e0-9e4c-4e83-a5bf-078633b70bb1",
@@ -2516,7 +2516,7 @@
    "nicht_rueckzahlbar": 1033875.0,
    "darlehen": 11451075.36,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "ac9042b3-164b-4966-bb54-6b538f5caeb1",
@@ -2569,7 +2569,7 @@
    "nicht_rueckzahlbar": 572556.57,
    "darlehen": 2131935.72,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "8d12ed38-715f-4b57-ae2a-e545f0dfd439",
@@ -2602,7 +2602,7 @@
    "nicht_rueckzahlbar": 166286.18,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "f3e46e7b-0787-4c20-958e-c7226c163cb3",
@@ -2635,7 +2635,7 @@
    "nicht_rueckzahlbar": 528395.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "ee3f1f53-205b-4d07-89ad-2db6f36f9c27",
@@ -2668,7 +2668,7 @@
    "nicht_rueckzahlbar": 1946340.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "e6056f4f-58eb-4464-bdff-675a1810c8da",
@@ -2701,7 +2701,7 @@
    "nicht_rueckzahlbar": 223182.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "e47487e8-8cd8-4f54-88bf-ff64e535ebc4",
@@ -2734,7 +2734,7 @@
    "nicht_rueckzahlbar": 154400.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "e42fb62c-73dc-416f-b85b-dc4a53d925b7",
@@ -2767,7 +2767,7 @@
    "nicht_rueckzahlbar": 313390.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "e230d00c-e5ea-48b4-8858-b7c99a992fff",
@@ -2800,7 +2800,7 @@
    "nicht_rueckzahlbar": 182035.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "e0c48cc3-3c7f-4aa0-8564-f1566c213475",
@@ -2837,7 +2837,7 @@
    "nicht_rueckzahlbar": 4904400.0,
    "darlehen": 23782760.0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "df02daec-2027-450a-8a54-637a21523f32",
@@ -2870,7 +2870,7 @@
    "nicht_rueckzahlbar": 184443.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "d859099e-1a50-42a8-93e7-2b303ed62cca",
@@ -2903,7 +2903,7 @@
    "nicht_rueckzahlbar": 182448.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "d63736c7-cd69-468c-9a2d-edd2d18691d3",
@@ -2936,7 +2936,7 @@
    "nicht_rueckzahlbar": 154650.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Ebner-Rofenstein-Gasse 2-14",
@@ -2981,7 +2981,7 @@
    "nicht_rueckzahlbar": 243355.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "ce18cf88-88af-4e2e-960d-bc9d56fd8a44",
@@ -3014,7 +3014,7 @@
    "nicht_rueckzahlbar": 188192.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "cb896385-5386-451e-a68c-7f27e72ff625",
@@ -3047,7 +3047,7 @@
    "nicht_rueckzahlbar": 525055.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "c0675549-05da-490b-aaea-d25ac1b72899",
@@ -3080,7 +3080,7 @@
    "nicht_rueckzahlbar": 213150.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "b7369fe5-4c6e-410b-8d40-545745cdcfee",
@@ -3113,7 +3113,7 @@
    "nicht_rueckzahlbar": 239680.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "adce6390-15bd-4010-a874-fd85072ec53e",
@@ -3146,7 +3146,7 @@
    "nicht_rueckzahlbar": 125822.5,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Ebner-Rofenstein-Gasse 2-14",
@@ -3191,7 +3191,7 @@
    "nicht_rueckzahlbar": 2689766.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "a165f8b1-8d06-45a7-a460-5a73eb30c878",
@@ -3224,7 +3224,7 @@
    "nicht_rueckzahlbar": 153134.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "96fc5490-f910-41b7-9954-9a34332e5028",
@@ -3257,7 +3257,7 @@
    "nicht_rueckzahlbar": 166236.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "6a1e6710-d2a9-4249-bff1-9ebac317c48f",
@@ -3290,7 +3290,7 @@
    "nicht_rueckzahlbar": 130171.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "5bbf0bdc-ab00-4be6-937f-7b66303f5664",
@@ -3323,7 +3323,7 @@
    "nicht_rueckzahlbar": 434968.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "5a620bab-311e-4324-a102-d3acfb95dd7b",
@@ -3356,7 +3356,7 @@
    "nicht_rueckzahlbar": 134785.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Ebner-Rofenstein-Gasse 2-14",
@@ -3401,7 +3401,7 @@
    "nicht_rueckzahlbar": 402632.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Ebner-Rofenstein-Gasse 2-14",
@@ -3446,7 +3446,7 @@
    "nicht_rueckzahlbar": 318685.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "42b3ef45-aef4-4622-9175-6159aec3d774",
@@ -3479,7 +3479,7 @@
    "nicht_rueckzahlbar": 243568.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "40863eaf-a904-4403-b58d-e4a42a59ea4a",
@@ -3512,7 +3512,7 @@
    "nicht_rueckzahlbar": 829629.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "3eba0ad3-8137-41a4-9194-26d7851128ed",
@@ -3545,7 +3545,7 @@
    "nicht_rueckzahlbar": 113085.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "3b3d2289-0306-4e1f-94e2-5fe72a2dec85",
@@ -3578,7 +3578,7 @@
    "nicht_rueckzahlbar": 207882.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "391d302c-7662-4546-a085-53d72a000a41",
@@ -3611,7 +3611,7 @@
    "nicht_rueckzahlbar": 102375.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "37f78dfd-050a-4e29-b499-608f5d4508be",
@@ -3648,7 +3648,7 @@
    "nicht_rueckzahlbar": 57888.0,
    "darlehen": 1212204.8,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Kastnergasse 25-27",
@@ -3693,7 +3693,7 @@
    "nicht_rueckzahlbar": 164780.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "2fb790f0-52d3-4be0-a169-a66fa139f5cb",
@@ -3726,7 +3726,7 @@
    "nicht_rueckzahlbar": 257219.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "115e0d9e-ed37-4b7f-b9ee-0402b994d32e",
@@ -3759,7 +3759,7 @@
    "nicht_rueckzahlbar": 125977.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "0c0e8b3c-3bf5-4114-8b46-f184f7f26254",
@@ -3792,7 +3792,7 @@
    "nicht_rueckzahlbar": 123050.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Marktgasse 37-39",
@@ -3837,7 +3837,7 @@
    "nicht_rueckzahlbar": 157605.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "09470248-e0c3-486c-9db4-24ed47eba5d3",
@@ -3870,7 +3870,7 @@
    "nicht_rueckzahlbar": 1440320.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "cdffc73f-62e1-4867-9536-798bcd4b68d3",
@@ -3919,7 +3919,7 @@
    "nicht_rueckzahlbar": 244509.0,
    "darlehen": 2022345.71,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "192afddc-7c41-48b5-b12b-56941f13d343",
@@ -3968,7 +3968,7 @@
    "nicht_rueckzahlbar": 244506.0,
    "darlehen": 2022271.82,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "b9c94774-49c1-45c2-af1c-d3684b33e1ed",
@@ -4013,7 +4013,7 @@
    "nicht_rueckzahlbar": 2839596.0,
    "darlehen": 21909319.6,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "5c0766e2-1d59-427c-9d94-c0023f4f4886",
@@ -4050,7 +4050,7 @@
    "nicht_rueckzahlbar": 0,
    "darlehen": 273798.2,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "b14e764c-b810-4801-8651-e98f70e5d702",
@@ -4099,7 +4099,7 @@
    "nicht_rueckzahlbar": 1576983.0,
    "darlehen": 14778950.1,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "e23db9c8-e9d8-495e-bd07-b98463c84915",
@@ -4131,7 +4131,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "874d201d-0763-46c1-8c58-d56b8aaeb214",
@@ -4161,7 +4161,7 @@
    "pruefen": [
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "5d4cdff7-0990-4238-bfc8-7f24621bdae6",
@@ -4192,7 +4192,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "808dc4b0-2aef-4f8a-827c-a702ff8580fe",
@@ -4224,7 +4224,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "badfb13c-928a-44e0-8135-fb0f7727a9ae",
@@ -4255,7 +4255,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "a114ca42-a8fd-4361-aed8-5a8036bc6452",
@@ -4287,7 +4287,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "f6d82b9f-7b78-40ab-8ecb-7144fb964486",
@@ -4320,7 +4320,7 @@
    "nicht_rueckzahlbar": 257839.4,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "f640f4e5-1dfe-4611-bdb1-c25a407f40c0",
@@ -4357,7 +4357,7 @@
    "nicht_rueckzahlbar": 388886.0,
    "darlehen": 1256085.6,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Neuwaldegger Straße 3",
@@ -4402,7 +4402,7 @@
    "nicht_rueckzahlbar": 0,
    "darlehen": 1571090.0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Wagramer Straße 164-168",
@@ -4447,7 +4447,7 @@
    "nicht_rueckzahlbar": 391151.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "d9b808a6-8aba-4f2b-8fad-0a62f75fadaa",
@@ -4480,7 +4480,7 @@
    "nicht_rueckzahlbar": 243676.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "d1b9060e-5149-4c9c-9e3f-27b5961fd620",
@@ -4513,7 +4513,7 @@
    "nicht_rueckzahlbar": 666000.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "bedd6bdd-d4de-48dc-ae09-81a6fdacb880",
@@ -4546,7 +4546,7 @@
    "nicht_rueckzahlbar": 600600.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "b8d03a24-3ba3-424c-88fb-f26b3bf89dd1",
@@ -4579,7 +4579,7 @@
    "nicht_rueckzahlbar": 343914.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "ae3fbc59-44ed-41e9-bf03-dc58e889fbdd",
@@ -4616,7 +4616,7 @@
    "nicht_rueckzahlbar": 1138266.0,
    "darlehen": 5235893.6,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Wallensteinstraße 68-72",
@@ -4661,7 +4661,7 @@
    "nicht_rueckzahlbar": 214674.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "7f5210de-8d25-4664-93d6-b4b2284ce142",
@@ -4698,7 +4698,7 @@
    "nicht_rueckzahlbar": 750978.0,
    "darlehen": 2543768.8,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Wagramer Straße 164-168",
@@ -4743,7 +4743,7 @@
    "nicht_rueckzahlbar": 114974.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "5caf870c-03b4-46f5-aa1b-489ddf2c1722",
@@ -4776,11 +4776,11 @@
    "nicht_rueckzahlbar": 542255.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Deutschordenstraße 27-35",
-     "wohnungen": 134,
+     "wohnungen": 133,
      "bauzeit": [
       [
        1953,
@@ -4821,7 +4821,7 @@
    "nicht_rueckzahlbar": 573650.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "597755ea-2f31-4524-92b5-c88fae0ada8b",
@@ -4854,7 +4854,7 @@
    "nicht_rueckzahlbar": 310684.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "5593260e-34b8-4da9-b422-7684100995a5",
@@ -4887,7 +4887,7 @@
    "nicht_rueckzahlbar": 128800.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "49f95c71-18be-49cf-a217-f6b989722c5e",
@@ -4920,7 +4920,7 @@
    "nicht_rueckzahlbar": 588560.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Rudolf-Edlinger-Hof",
@@ -4965,7 +4965,7 @@
    "nicht_rueckzahlbar": 232245.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "33d31f87-c0a7-4e37-8366-3d8c5adbae13",
@@ -4998,7 +4998,7 @@
    "nicht_rueckzahlbar": 3398535.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "3368dde5-c578-4e9a-a924-87642af1da53",
@@ -5031,7 +5031,7 @@
    "nicht_rueckzahlbar": 138896.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "284957e8-e2ad-4ca4-9540-30e2ff7a3b8e",
@@ -5064,7 +5064,7 @@
    "nicht_rueckzahlbar": 110537.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "22ae5763-c48d-47b4-93d2-7f20f96aeabf",
@@ -5097,7 +5097,7 @@
    "nicht_rueckzahlbar": 333470.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "213c938d-f46f-46b9-9b58-f739ef483a1a",
@@ -5130,7 +5130,7 @@
    "nicht_rueckzahlbar": 183072.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "11aadcad-1454-47ba-84fd-390575352c67",
@@ -5163,7 +5163,7 @@
    "nicht_rueckzahlbar": 1307798.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "063c10be-8a87-43d9-8d0a-e53e9ec9e520",
@@ -5196,7 +5196,7 @@
    "nicht_rueckzahlbar": 0,
    "darlehen": 511686.0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Neuwaldegger Straße 3",
@@ -5241,7 +5241,7 @@
    "nicht_rueckzahlbar": 123130.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "fad10b6a-ea1a-4583-b7e0-bdac470aeb50",
@@ -5274,7 +5274,7 @@
    "nicht_rueckzahlbar": 0,
    "darlehen": 112782.0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "8c53efb4-920c-44de-a63d-29e463981835",
@@ -5304,7 +5304,7 @@
    "pruefen": [
     "PDF ohne lesbaren Text"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "7e8d19d9-6dc4-4408-a5f2-a13b5163d881",
@@ -5334,7 +5334,7 @@
    "pruefen": [
     "PDF ohne lesbaren Text"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "14482f7a-7904-4cf4-a069-c34609ba10b5",
@@ -5371,7 +5371,7 @@
    "nicht_rueckzahlbar": 0,
    "darlehen": 5207027.4,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "89923cb2-8ed4-4b27-b7d3-a040c407fd57",
@@ -5402,7 +5402,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "24ce07a5-2fa5-4eb2-bf2b-41bf642043cc",
@@ -5433,7 +5433,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "1b826116-a53a-4479-a110-935cddd1444a",
@@ -5464,7 +5464,7 @@
    "pruefen": [
     "PDF ohne lesbaren Text"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "f0249258-4814-49a0-a819-255b58f49125",
@@ -5497,7 +5497,7 @@
    "nicht_rueckzahlbar": 212738.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "ea1d61c1-ef43-4f94-9442-41a8b9497f1b",
@@ -5530,7 +5530,7 @@
    "nicht_rueckzahlbar": 376949.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "e99a249f-3be4-4837-8fa7-3d682ea4af0d",
@@ -5563,7 +5563,7 @@
    "nicht_rueckzahlbar": 398186.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "e7eaa382-b82e-4c2f-a968-f4eb7c95181d",
@@ -5596,7 +5596,7 @@
    "nicht_rueckzahlbar": 1886877.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "dcd30f86-f99e-4f12-9a09-3bf5cdb928b0",
@@ -5629,7 +5629,7 @@
    "nicht_rueckzahlbar": 427420.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "d4ab5b3c-4eb0-4a33-a692-7aa45094a28a",
@@ -5662,7 +5662,7 @@
    "nicht_rueckzahlbar": 562955.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "d0ee399f-20e5-4aaf-87d8-1155bf4696f0",
@@ -5695,7 +5695,7 @@
    "nicht_rueckzahlbar": 1252193.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "cb5f0c0d-cb11-4b87-896d-a918ad3c2664",
@@ -5728,7 +5728,7 @@
    "nicht_rueckzahlbar": 0,
    "darlehen": 102941.0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "c9a4aedc-3b74-4adc-b174-6491da50834d",
@@ -5765,7 +5765,7 @@
    "nicht_rueckzahlbar": 1156808.0,
    "darlehen": 3290916.8,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "c0c5f4b6-b7e2-415a-ba56-7f5c317c446e",
@@ -5798,7 +5798,7 @@
    "nicht_rueckzahlbar": 465839.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "bd0e212c-5e14-4f0a-ac6e-ea4478e7fde5",
@@ -5831,7 +5831,7 @@
    "nicht_rueckzahlbar": 326725.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "b771b8f1-5bae-41c3-91e6-0bf2e9b7c395",
@@ -5864,7 +5864,7 @@
    "nicht_rueckzahlbar": 325500.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "ad585564-318f-49ac-9af9-fee7a68b14be",
@@ -5897,7 +5897,7 @@
    "nicht_rueckzahlbar": 403192.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "a333f549-334c-47d8-9b74-ce5cf25e726f",
@@ -5934,7 +5934,7 @@
    "nicht_rueckzahlbar": 302767.0,
    "darlehen": 1399773.2,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Wiesengasse 32",
@@ -5979,7 +5979,7 @@
    "nicht_rueckzahlbar": 524090.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "81f43f97-2aa0-48f3-9bd4-4f755a379b5d",
@@ -6012,7 +6012,7 @@
    "nicht_rueckzahlbar": 703755.8,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "81bd405e-bfd8-4538-aa43-67b1ee91f6bd",
@@ -6045,7 +6045,7 @@
    "nicht_rueckzahlbar": 248866.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "819d33bf-1001-414c-a609-9ce9236e5441",
@@ -6078,7 +6078,7 @@
    "nicht_rueckzahlbar": 325660.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "7c558142-64c4-447a-abc1-1e9b1bce9f64",
@@ -6111,7 +6111,7 @@
    "nicht_rueckzahlbar": 167867.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "6d249a58-d914-4c03-b8b7-4473d0d46c43",
@@ -6144,7 +6144,7 @@
    "nicht_rueckzahlbar": 34210.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "6cc3f301-a118-4ff3-975d-1be0b51a015e",
@@ -6181,7 +6181,7 @@
    "nicht_rueckzahlbar": 72851.0,
    "darlehen": 585499.6,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Radingerstraße 21",
@@ -6226,7 +6226,7 @@
    "nicht_rueckzahlbar": 564830.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "640e18af-8f11-4adb-9f3d-fae50c022317",
@@ -6259,7 +6259,7 @@
    "nicht_rueckzahlbar": 163205.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "51893857-88fe-48a0-9dca-99baf45220fe",
@@ -6292,7 +6292,7 @@
    "nicht_rueckzahlbar": 424705.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "4e9a65db-c451-4663-9f3e-811c059ac49e",
@@ -6325,7 +6325,7 @@
    "nicht_rueckzahlbar": 124495.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "4e19478c-e7b9-4001-a437-62116e02108c",
@@ -6358,7 +6358,7 @@
    "nicht_rueckzahlbar": 173968.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "4af9d223-7bcc-4a10-b7f2-093ace82f846",
@@ -6391,7 +6391,7 @@
    "nicht_rueckzahlbar": 1023645.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "46f5fb6d-68de-4ab6-b325-d7b94243f252",
@@ -6428,7 +6428,7 @@
    "nicht_rueckzahlbar": 697250.0,
    "darlehen": 3799780.0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Migazziplatz 8-9",
@@ -6473,7 +6473,7 @@
    "nicht_rueckzahlbar": 183365.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "2d437a6a-5b09-46ad-a38e-084e23133cc3",
@@ -6506,7 +6506,7 @@
    "nicht_rueckzahlbar": 119230.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "251c2de6-37bf-421a-8aae-0e09dbdfb273",
@@ -6539,7 +6539,7 @@
    "nicht_rueckzahlbar": 381536.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "1cd5c752-054c-45fb-ab7b-a9d62add56c3",
@@ -6572,7 +6572,7 @@
    "nicht_rueckzahlbar": 120540.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "12c0edd3-f3d5-4fde-a8e3-bc36f34f9687",
@@ -6605,7 +6605,7 @@
    "nicht_rueckzahlbar": 125040.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "0baede8a-7c9c-444d-85e6-33a24c952163",
@@ -6638,7 +6638,7 @@
    "nicht_rueckzahlbar": 230789.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "0793c968-00e2-4650-8e0b-8a0e0c76a9ff",
@@ -6671,7 +6671,7 @@
    "nicht_rueckzahlbar": 143080.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "076a6dee-6392-44ca-920e-9b43ee68594f",
@@ -6704,7 +6704,7 @@
    "nicht_rueckzahlbar": 191912.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "407559be-92c9-4923-b0ca-2f700ab22834",
@@ -6742,7 +6742,7 @@
    "nicht_rueckzahlbar": 77650.0,
    "darlehen": 416660.0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "b9efda5a-23b8-468a-bb57-e15e4822aebc",
@@ -6779,7 +6779,7 @@
    "nicht_rueckzahlbar": 0,
    "darlehen": 12581606.4,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "e46fe84c-0a38-4a96-a8b0-9dd02d3bf109",
@@ -6809,7 +6809,7 @@
    "pruefen": [
     "PDF ohne lesbaren Text"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "bdf89822-3edc-49d0-b2dd-f024999d6abc",
@@ -6840,7 +6840,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "bc557031-e89f-42f5-a3cd-949966c12b98",
@@ -6871,7 +6871,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "40625ec1-e077-48ad-a314-30542502b7d3",
@@ -6901,7 +6901,7 @@
    "pruefen": [
     "PDF ohne lesbaren Text"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "781d0073-cd0b-4872-88d2-896ec5e68116",
@@ -6946,7 +6946,7 @@
    "nicht_rueckzahlbar": 494705.0,
    "darlehen": 1879879.0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "02fa5076-a76e-4162-ad8d-a50e42418499",
@@ -6999,7 +6999,7 @@
    "nicht_rueckzahlbar": 1336623.07,
    "darlehen": 4510417.73,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "a52d9e28-f9c2-45e6-9fde-779360bcf971",
@@ -7048,7 +7048,7 @@
    "nicht_rueckzahlbar": 1173285.0,
    "darlehen": 12163227.0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "b6c872ac-4eeb-46ed-87b7-5e1eaf377082",
@@ -7080,7 +7080,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "33472b4a-4a1f-4e2b-addc-6dada09ebf20",
@@ -7111,7 +7111,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "c74d0ade-58fb-41d2-8902-f3c5eda8d438",
@@ -7142,7 +7142,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "7ddbd175-b317-4774-a3f3-3c20216f939f",
@@ -7172,7 +7172,7 @@
    "pruefen": [
     "PDF ohne lesbaren Text"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "7a76d673-14f8-49af-be3e-643e2f51602e",
@@ -7203,7 +7203,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "6085a15e-9ded-49e5-bf26-92c3bdf082a4",
@@ -7234,7 +7234,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "4aa77488-681e-4fe6-91e7-45294d66a45c",
@@ -7265,7 +7265,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "20b85c33-d1aa-4bf6-a3e6-6384f27933fa",
@@ -7296,7 +7296,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "18c15f7a-1392-4a73-b4ea-ce7e507a3158",
@@ -7327,7 +7327,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "efffbce5-9911-4c32-9609-d821facea4fd",
@@ -7360,7 +7360,7 @@
    "nicht_rueckzahlbar": 304507.65,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "80f11490-1854-4899-820c-497b75c665da",
@@ -7391,7 +7391,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "484b77c7-7d2a-4bd5-aa09-c3e5165f13f6",
@@ -7422,7 +7422,7 @@
     "Erste Seiten nur als Bild",
     "Betrag nicht erkannt"
    ],
-   "version": 2
+   "version": 3
   },
   {
    "id": "fd704809-6173-4258-a969-e2959a7d6053",
@@ -7455,7 +7455,7 @@
    "nicht_rueckzahlbar": 120540.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "ff611cda-285a-4269-8f00-ce50cb5522b6",
@@ -7488,7 +7488,7 @@
    "nicht_rueckzahlbar": 0,
    "darlehen": 716900.0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "fccdc77d-8e5c-4f72-a899-4239eb9e4a30",
@@ -7521,7 +7521,7 @@
    "nicht_rueckzahlbar": 1686785.8,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Engerthstraße 237",
@@ -7566,7 +7566,7 @@
    "nicht_rueckzahlbar": 263498.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "f07c19b9-4001-43eb-9792-986ea84714b2",
@@ -7603,7 +7603,7 @@
    "nicht_rueckzahlbar": 94814.0,
    "darlehen": 1771725.0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "ec4f5c67-b765-43c3-9a08-4a5708e16413",
@@ -7640,7 +7640,7 @@
    "nicht_rueckzahlbar": 71882.0,
    "darlehen": 362927.2,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Marktgasse 19",
@@ -7685,7 +7685,7 @@
    "nicht_rueckzahlbar": 902918.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "e9525123-ddda-426d-9621-1fe33580998e",
@@ -7722,7 +7722,7 @@
    "nicht_rueckzahlbar": 59562.0,
    "darlehen": 300735.2,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Salzergasse 12",
@@ -7767,7 +7767,7 @@
    "nicht_rueckzahlbar": 0,
    "darlehen": 1155987.5,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "d25d862a-e96d-474e-82c7-54a63ee1e562",
@@ -7804,7 +7804,7 @@
    "nicht_rueckzahlbar": 764650.0,
    "darlehen": 2183820.0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Schelleingasse 28-30",
@@ -7853,7 +7853,7 @@
    "nicht_rueckzahlbar": 108630.0,
    "darlehen": 2532100.0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "cc216ef9-e0d6-4558-a82e-581fe34e4c09",
@@ -7886,7 +7886,7 @@
    "nicht_rueckzahlbar": 296926.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "ca06123d-4470-44d6-b843-bb21168381a5",
@@ -7923,7 +7923,7 @@
    "nicht_rueckzahlbar": 2459278.0,
    "darlehen": 10412928.8,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Engerthstraße 241-247",
@@ -7968,7 +7968,7 @@
    "nicht_rueckzahlbar": 1204847.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Engerthstraße 237",
@@ -8013,7 +8013,7 @@
    "nicht_rueckzahlbar": 2891633.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Engerthstraße 237",
@@ -8062,7 +8062,7 @@
    "nicht_rueckzahlbar": 103628.0,
    "darlehen": 523228.8,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Salzergasse 14",
@@ -8107,7 +8107,7 @@
    "nicht_rueckzahlbar": 0,
    "darlehen": 2349787.5,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "8df3cca6-c118-486b-849f-1af8189c9a2e",
@@ -8140,7 +8140,7 @@
    "nicht_rueckzahlbar": 165865.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "56aa8228-8ac8-4d64-a01a-0da093238528",
@@ -8177,7 +8177,7 @@
    "nicht_rueckzahlbar": 86997.0,
    "darlehen": 2527112.5,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "45835424-d169-4a18-9240-ebe25d08523b",
@@ -8214,7 +8214,7 @@
    "nicht_rueckzahlbar": 78211.0,
    "darlehen": 288355.6,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Marktgasse 15-17",
@@ -8259,7 +8259,7 @@
    "nicht_rueckzahlbar": 0,
    "darlehen": 1142100.0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "1c41ca5a-daf7-4de9-afa3-c15706fdb405",
@@ -8297,7 +8297,7 @@
    "nicht_rueckzahlbar": 417.0,
    "darlehen": 68095.75,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "1c242319-2b15-49cc-8b04-c80b1a4a9a0b",
@@ -8330,7 +8330,7 @@
    "nicht_rueckzahlbar": 0,
    "darlehen": 2300172.0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "1af5c02c-acb4-456d-a07d-48e6152d67ea",
@@ -8363,7 +8363,7 @@
    "nicht_rueckzahlbar": 0,
    "darlehen": 358212.5,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Speisinger Straße 100",
@@ -8408,7 +8408,7 @@
    "nicht_rueckzahlbar": 207289.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "0933e73c-52ce-4ee2-919b-59a9b11ac85d",
@@ -8441,7 +8441,7 @@
    "nicht_rueckzahlbar": 1986950.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Engerthstraße 237",
@@ -8490,7 +8490,7 @@
    "nicht_rueckzahlbar": 0,
    "darlehen": 310050.0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "fd507813-672e-4b4d-8563-5ca83ec82d9e",
@@ -8523,7 +8523,7 @@
    "nicht_rueckzahlbar": 235188.5,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Speisinger Straße 47-53",
@@ -8568,7 +8568,7 @@
    "nicht_rueckzahlbar": 334013.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "f92e170f-22be-43e6-8596-95857f795e5e",
@@ -8605,7 +8605,7 @@
    "nicht_rueckzahlbar": 366032.0,
    "darlehen": 1290227.2,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Karl-Krestan-Gasse 5",
@@ -8650,7 +8650,7 @@
    "nicht_rueckzahlbar": 347322.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "e819e8d0-900b-487e-ae91-56e823e3ff3b",
@@ -8687,7 +8687,7 @@
    "nicht_rueckzahlbar": 1912910.0,
    "darlehen": 8609236.0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Lassalle-Hof",
@@ -8732,7 +8732,7 @@
    "nicht_rueckzahlbar": 2134920.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "d3fcf854-11c6-4c5e-b68f-3392ed616a04",
@@ -8765,7 +8765,7 @@
    "nicht_rueckzahlbar": 131289.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "c10ba59a-e8df-43e4-8f0a-5d67a52d30d0",
@@ -8798,7 +8798,7 @@
    "nicht_rueckzahlbar": 101045.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "bf4c552d-3d07-471a-870e-e2edc49821df",
@@ -8831,7 +8831,7 @@
    "nicht_rueckzahlbar": 317065.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "bcf4e821-df40-41f0-b8a1-fe9b1487af9b",
@@ -8864,7 +8864,7 @@
    "nicht_rueckzahlbar": 163800.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "b9557f5b-e6ba-44f9-8ffe-ba7669421bd7",
@@ -8897,7 +8897,7 @@
    "nicht_rueckzahlbar": 135500.2,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "b0d2762d-d171-4d59-9cf1-e2c758b771b0",
@@ -8934,7 +8934,7 @@
    "nicht_rueckzahlbar": 771458.0,
    "darlehen": 3354136.8,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Friedrich-Engels-Platz 17",
@@ -8979,7 +8979,7 @@
    "nicht_rueckzahlbar": 302505.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Speisinger Straße 47-53",
@@ -9028,7 +9028,7 @@
    "nicht_rueckzahlbar": 495998.0,
    "darlehen": 1465360.8,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Marinelligasse 10",
@@ -9073,7 +9073,7 @@
    "nicht_rueckzahlbar": 186016.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "75a1d950-dd3f-472f-ade7-7b1b8273e73d",
@@ -9106,7 +9106,7 @@
    "nicht_rueckzahlbar": 278346.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "6f170889-e497-4500-972d-b7c37efceb36",
@@ -9139,7 +9139,7 @@
    "nicht_rueckzahlbar": 665035.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "6ebeaa1c-e04e-441a-a894-b56837d77d25",
@@ -9176,7 +9176,7 @@
    "nicht_rueckzahlbar": 929806.0,
    "darlehen": 2904357.6,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Wehlistraße 32-38",
@@ -9221,7 +9221,7 @@
    "nicht_rueckzahlbar": 514010.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "6607c3c0-7307-4b94-82df-8eca784b7694",
@@ -9254,7 +9254,7 @@
    "nicht_rueckzahlbar": 564452.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Speisinger Straße 47-53",
@@ -9299,7 +9299,7 @@
    "nicht_rueckzahlbar": 212516.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "46aff7bf-ac09-4cca-986d-90277136fba1",
@@ -9332,7 +9332,7 @@
    "nicht_rueckzahlbar": 519478.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "3c2ab3ab-6e75-44bb-9e8a-d81ae762a934",
@@ -9365,7 +9365,7 @@
    "nicht_rueckzahlbar": 332682.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "3020c664-2459-48ee-a077-ff9ca3a7c78e",
@@ -9398,7 +9398,7 @@
    "nicht_rueckzahlbar": 138617.5,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "26e720c8-9acb-489c-a4aa-d11cfc239572",
@@ -9431,7 +9431,7 @@
    "nicht_rueckzahlbar": 232661.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "21988f89-f7ad-4f0e-82de-638bbc84511f",
@@ -9464,7 +9464,7 @@
    "nicht_rueckzahlbar": 218386.5,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "1ff23e1e-2962-49ae-bdd1-eb8a13b7b9e2",
@@ -9501,7 +9501,7 @@
    "nicht_rueckzahlbar": 287902.0,
    "darlehen": 942959.2,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Speisinger Straße 102",
@@ -9551,7 +9551,7 @@
    "nicht_rueckzahlbar": 142338.0,
    "darlehen": 1027464.8,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "1693729d-5884-4860-85bd-e08d8c16fc11",
@@ -9584,7 +9584,7 @@
    "nicht_rueckzahlbar": 133350.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "1636cf93-ca13-4b8d-a7c5-b211c5fdcc3e",
@@ -9617,7 +9617,7 @@
    "nicht_rueckzahlbar": 235130.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "158a2ba3-57c8-4e7f-b5a6-e880fa1cffad",
@@ -9650,7 +9650,7 @@
    "nicht_rueckzahlbar": 191467.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "10ada380-8c7d-46f9-8d4e-eb824f6fe6e9",
@@ -9688,7 +9688,7 @@
    "nicht_rueckzahlbar": 2401.0,
    "darlehen": 1399.75,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "0676f882-c198-468b-ae3c-6226752204f5",
@@ -9721,7 +9721,7 @@
    "nicht_rueckzahlbar": 223805.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2,
+   "version": 3,
    "gemeindebau": [
     {
      "name": "Speisinger Straße 100",
@@ -9766,7 +9766,7 @@
    "nicht_rueckzahlbar": 199260.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "05126107-cfad-400a-9b36-dd332b90fac8",
@@ -9799,7 +9799,7 @@
    "nicht_rueckzahlbar": 128458.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "00dbc4e3-942d-4963-b7e7-035daa0667b4",
@@ -9832,7 +9832,7 @@
    "nicht_rueckzahlbar": 698837.0,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   },
   {
    "id": "d022cea9-8bf6-4a42-8a47-ddf0760175d9",
@@ -9865,7 +9865,7 @@
    "nicht_rueckzahlbar": 398185.6,
    "darlehen": 0,
    "pruefen": [],
-   "version": 2
+   "version": 3
   }
  ],
  "pruefberichte": [
@@ -10201,10 +10201,10 @@
   }
  ],
  "gemeindebauten": {
-  "stand": "2026-11-02",
+  "stand": "2026-12-01",
   "quelle": "Stadt Wien – Wiener Wohnen, Datensatz „Gemeindebauten“, CC BY 3.0 AT",
   "anzahl": 1690,
-  "wohnungen": 218585,
+  "wohnungen": 218579,
   "zugeordnet": 37,
   "stadt": 38
  },

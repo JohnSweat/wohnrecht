@@ -1,8 +1,8 @@
 {
- "stand": "2026-11-02",
+ "stand": "2026-12-01",
  "quelle": "Stadt Wien – Wiener Wohnen, Datensatz „Gemeindebauten“, CC BY 3.0 AT",
  "anzahl": 1690,
- "wohnungen": 218585,
+ "wohnungen": 218579,
  "bauten": [
   {
    "id": "774",
@@ -5692,7 +5692,7 @@
   {
    "id": "84",
    "name": "Wildganshof",
-   "wohnungen": 728,
+   "wohnungen": 727,
    "bauzeit": [
     [
      1931,
@@ -10166,7 +10166,7 @@
   {
    "id": "234",
    "name": "Pokornyhof",
-   "wohnungen": 115,
+   "wohnungen": 116,
    "bauzeit": [
     [
      1928,
@@ -10212,7 +10212,7 @@
   {
    "id": "78",
    "name": "Rabenhof",
-   "wohnungen": 1109,
+   "wohnungen": 1108,
    "bauzeit": [
     [
      1925,
@@ -12588,7 +12588,7 @@
   {
    "id": "289",
    "name": "Bruno-Kreisky-Hof",
-   "wohnungen": 279,
+   "wohnungen": 277,
    "bauzeit": [
     [
      1983,
@@ -13278,7 +13278,7 @@
   {
    "id": "229",
    "name": "Janecek-Hof",
-   "wohnungen": 723,
+   "wohnungen": 722,
    "bauzeit": [
     [
      1925,
@@ -14553,7 +14553,7 @@
   {
    "id": "125",
    "name": "Wohnhausanlage Am Laaer Berg",
-   "wohnungen": 726,
+   "wohnungen": 725,
    "bauzeit": [
     [
      1930,
@@ -15077,7 +15077,7 @@
   {
    "id": "193",
    "name": "Wohnhausanlage Sandleiten",
-   "wohnungen": 1512,
+   "wohnungen": 1513,
    "bauzeit": [
     [
      1924,
@@ -15579,7 +15579,7 @@
   {
    "id": "181",
    "name": "Heimhof",
-   "wohnungen": 170,
+   "wohnungen": 169,
    "bauzeit": [
     [
      1921,
@@ -15866,7 +15866,7 @@
   {
    "id": "241",
    "name": "Karl-Seitz-Hof",
-   "wohnungen": 1127,
+   "wohnungen": 1126,
    "bauzeit": [
     [
      1926,
@@ -20138,7 +20138,7 @@
   {
    "id": "1037",
    "name": "Wolfersberggasse 13-17",
-   "wohnungen": 81,
+   "wohnungen": 82,
    "bauzeit": [
     [
      1954,
@@ -21443,7 +21443,7 @@
   {
    "id": "177",
    "name": "Lützow-Hof",
-   "wohnungen": 170,
+   "wohnungen": 169,
    "bauzeit": [
     [
      1938,
@@ -24080,7 +24080,7 @@
   {
    "id": "1087",
    "name": "Gablenzgasse 41",
-   "wohnungen": 190,
+   "wohnungen": 189,
    "bauzeit": [
     [
      1952,
@@ -24915,7 +24915,7 @@
   {
    "id": "1577",
    "name": "Franz-Karl-Effenberg-Hof",
-   "wohnungen": 480,
+   "wohnungen": 481,
    "bauzeit": [
     [
      1972,
@@ -25175,7 +25175,7 @@
   {
    "id": "173",
    "name": "Somogyi-Hof",
-   "wohnungen": 333,
+   "wohnungen": 332,
    "bauzeit": [
     [
      1927,
@@ -26642,7 +26642,7 @@
   {
    "id": "1032",
    "name": "Deutschordenstraße 27-35",
-   "wohnungen": 134,
+   "wohnungen": 133,
    "bauzeit": [
     [
      1953,
@@ -31430,7 +31430,7 @@
   {
    "id": "1271",
    "name": "Zeillergasse 39-43",
-   "wohnungen": 97,
+   "wohnungen": 98,
    "bauzeit": [
     [
      1957,
@@ -33753,7 +33753,7 @@
   {
    "id": "1409",
    "name": "Friedrich-Engels-Platz 1",
-   "wohnungen": 150,
+   "wohnungen": 151,
    "bauzeit": [
     [
      1930,
@@ -35024,7 +35024,7 @@
   {
    "id": "885",
    "name": "Malfattigasse 7",
-   "wohnungen": 49,
+   "wohnungen": 48,
    "bauzeit": [
     [
      1931,
@@ -37524,7 +37524,7 @@
   {
    "id": "436",
    "name": "Eslarngasse 3-9",
-   "wohnungen": 85,
+   "wohnungen": 84,
    "bauzeit": [
     [
      1959,
@@ -39339,7 +39339,7 @@
   {
    "id": "1418",
    "name": "Kapaunplatz 4-6",
-   "wohnungen": 285,
+   "wohnungen": 286,
    "bauzeit": [
     [
      1950,
@@ -40685,7 +40685,7 @@
   {
    "id": "1469",
    "name": "Franklinstraße 20",
-   "wohnungen": 243,
+   "wohnungen": 242,
    "bauzeit": [
     [
      1930,
@@ -41135,7 +41135,7 @@
   {
    "id": "985",
    "name": "Friedrich-Engels-Platz 9",
-   "wohnungen": 325,
+   "wohnungen": 326,
    "bauzeit": [
     [
      1930,
@@ -41488,7 +41488,7 @@
   {
    "id": "1519",
    "name": "Rußbergstraße 11",
-   "wohnungen": 92,
+   "wohnungen": 93,
    "bauzeit": [
     [
      1966,
@@ -41702,7 +41702,7 @@
   {
    "id": "823",
    "name": "Rosa-Jochmann-Hof",
-   "wohnungen": 277,
+   "wohnungen": 278,
    "bauzeit": [
     [
      1931,
@@ -42656,7 +42656,7 @@
   {
    "id": "753",
    "name": "Bürgergasse 21-23",
-   "wohnungen": 359,
+   "wohnungen": 358,
    "bauzeit": [
     [
      1933,
