@@ -1,4 +1,23 @@
 {
+ "RS0119201": {
+  "id": "JJR_20040629_OGH0002_0050OB00149_04D0000_001",
+  "text": "Die Mietzinshöhe ist nur auf Förderungsdauer förderungsrechtlich beschränkt. Es ist daher auch zulässig, schon während der Förderungsdauer für die Zeit danach einen anderen - dem MRG entsprechenden - Hauptmietzins zu vereinbaren.",
+  "geladen": "2026-11-18",
+  "t": {
+   "T1": "Hier: Zur Frage der Anwendbarkeit des § 6 Abs 1 Z 5 KSchG auf die Vereinbarung eines Staffelmietzinses."
+  }
+ },
+ "RS0111097": {
+  "id": "JJR_19981124_OGH0002_0050OB00304_98M0000_001",
+  "t": {
+   "T1": "Maßgeblich für die Angemessenheitsprüfung sind nicht die mietzinsbestimmenden Faktoren im Zeitpunkt der jeweils erreichten Zinsstaffel, sondern jene im Zeitpunkt des Abschlusses des Mietvertrages bzw der Mietzinsvereinbarung.",
+   "T2": "\"Staffelzins\".",
+   "T3": "Maßgeblich für die Angemessenheitsprüfung sind die mietzinsbestimmenden Faktoren im Zeitpunkt des Abschlusses der Mietzinsvereinbarung.",
+   "T4": "Hier: Zur Frage der Anwendbarkeit des § 6 Abs 1 Z 5 KSchG auf die Vereinbarung eines Staffelmietzinses."
+  },
+  "text": "Was Staffelmietzinse bei Mietzinsbildung gemäß § 16 Abs 1 MRG anlangt, so ist die Vereinbarung verschieden hoher Mietzinse für verschiedene Zeiträume zulässig, sofern dabei die Angemessenheitsgrenze nicht überschritten wird. Die Angemessenheit bildet die Obergrenze für die einzelnen Staffelbeträge.",
+  "geladen": "2026-11-18"
+ },
  "RS0070600": {
   "id": "JJR_19881130_OGH0002_0010OB00690_8800000_001",
   "t": {
@@ -64,6 +83,45 @@
   "text": "Jene Tatsache, die nach § 30 Abs 2 Z 13 MRG einen Kündigungsgrund bilden soll, muss bereits im Mietvertrag zur Gänze konkret angeführt sein. Es geht nicht an, nur einen allgemeinen Tatbestand (zB Verkauf oder Eigenbedarf) zu nennen und die Konkretisierung der Kündigung zu überlassen.",
   "geladen": "2026-11-18"
  },
+ "RS0101797": {
+  "id": "JJR_19960514_OGH0002_0050OB02085_96W0000_001",
+  "t": {
+   "T1": "Jede Befristungsvereinbarung ist ein zweiseitig verbindlicher Vertrag, bei dem das Formgebot der Schriftlichkeit gemäß § 886 ABGB nur durch die Unterschrift aller Parteien erfüllt werden kann.",
+   "T2": "Hier: § 16 Abs 1 Z 5 MRG.",
+   "T3": "Bei einem schriftlichen Offert bedarf es einer schriftlichen Annahmeerklärung, die dem Offerenten zukommen muss.",
+   "T4": "Eine im Korrespondenzweg dokumentierte, jedoch nur mündlich getroffene (und nicht von beiden Parteien unterfertigte) Verlängerungsvereinbarung genügt dem Schriftlichkeitsgebot des § 29 Abs 1 Z 3 lit a MRG nicht."
+  },
+  "text": "Jede Befristungsvereinbarung ist ein zweiseitig verbindlicher Vertrag, bei dem das Formgebot der Schriftlichkeit gemäß § 886 ABGB nur durch die Unterschrift aller Parteien erfüllt werden kann. Auch wenn sich die Bedeutung des in § 29 Abs 1 MRG normierten Schriftlichkeitsgebotes für den Vermieter praktisch in der Erleichterung des Beweises erschöpft, mit dem Mieter die von keiner Kündigung abhängige Auflösung des Mietverhältnisses durch Zeitablauf vereinbart zu haben, zumal der schlichte Kündigungsverzicht des Vermieters nicht als formbedürftig angesehen wird, besteht kein Anlass, vom Erfordernis seiner Unterschrift für die Gültigkeit einer solchen Befristungsvereinbarung abzusehen, da alle Interessen (etwa auch das Interesse des Mieters, sich gegen eine vorzeitige Kündigung zu wehren) im Auge zu behalten sind.",
+  "geladen": "2026-11-18"
+ },
+ "RS0068994": {
+  "id": "JJR_19730607_OGH0002_0060OB00092_7300000_001",
+  "t": {
+   "T1": "Zur Wahrung der Schriftform ist aber nicht erforderlich, dass die Parteien ein und dieselbe Urkunde unterzeichnen. Es kann die Unterfertigung von Briefen genügen, auch wenn sie nicht gleich lauten, doch muss eine ausdrückliche Erklärung vorliegen, welche die erfolgte Willenseinigung klar und vollständig hervortreten lässt.",
+   "T2": "Zur Wirksamkeit einer solchen schriftlichen Vereinbarung bedarf es der Unterfertigung beider Parteien, denn der vom Gesetzgeber angestrebte Zweck ist nicht die Schaffung einer Beweisurkunde, sondern der Schutz des Mieters, dem die Bedeutung einer solchen Vereinbarung besonders augenscheinlich gemacht werden soll.",
+   "T3": "Hier: Schriftform zu § 23 Abs 1 MG.",
+   "T4": "Eine am Zweck der Formvorschrift orientierte Auslegung führt dahin, die Gültigkeit von dem Umfang des vereinbarten Kündigungsgrundes lediglich einschränkenden Abreden nicht von der Einhaltung der Schriftform abhängig zu machen.",
+   "T5": "Für die Vereinbarung einer bestimmten Tatsache als Kündigungsgrund oder Auflösungsgrund gilt das Erfordernis der Schriftform im Sinne des § 886 ABGB.",
+   "T6": "Hier: Zweck des Schriftlichkeitsgebots in § 29 Abs 1 MRG ist für den Mieter neben der Schaffung einer Beweisurkunde vor allem der Übereilungsschutz.",
+   "T7": "Eine Aussage, dass bei zweiseitig verbindlichen Verträgen, die dem Schriftlichkeitsgebot unterliegen, schlechthin von der Unterschrift einer Partei (sei es auch nur ihres Vertreters) abgesehen werden könne, wenn der Schutzzweck des Formgebotes vornehmlich dem anderen Vertragsteil gilt, enthält 1 Ob 569/94 nicht; sollte sie herauszulesen sein, wäre ihr nicht zu folgen.",
+   "T8": "Voraussetzung aller ausdrücklich vereinbarten durchsetzbaren Befristungen ist die Einhaltung der Schriftform. Demnach muss sich der Endtermin aus einer gemeinsamen, von allen Vertragspartnern unterfertigten Urkunde eindeutig entnehmen lassen, ohne dass auf Auslegungsregeln zurückgegriffen werden muss.",
+   "T9": "Den Anforderungen der Schriftlichkeit ist jedenfalls dort Genüge getan, wo dem von beiden Parteien unterschriebenen Mietvertrag unmittelbar ein Beiblatt angefügt ist, das die besonders vereinbarten Kündigungsgründe enthält, und zwar insbesondere dann, wenn sogar der Mieter das Beiblatt unterfertigt hat.",
+   "T10": "Eine in Form einer einfachen E‑Mail abgegebene Erklärung des Mieters entspricht nicht dem Zweck des Schriftformgebots des § 16 Abs 1 Z 5 MRG. Das Verfassen und Versenden einer einfachen, nicht mit einer qualifizierten elektronischen Signatur iSd § 4 Abs 1 SigG versehenen E-Mail bietet nämlich keinen der eigenhändigen Unterfertigung eines Schriftstücks gleichwertigen Übereilungsschutz, da es an einem Akt fehlt, der die Bedeutung der Vertragserklärung besonders augenscheinlich macht.",
+   "T11": "Hier: § 16 Abs 1 Z 5 MRG."
+  },
+  "text": "Für die Vereinbarung einer bestimmten Tatsache als Kündigungsgrund oder Auflösungsgrund gilt das Erfordernis der Schriftform im Sinne des § 886 ABGB. Zur Wirksamkeit einer solchen schriftlichen Vereinbarung bedarf es der Unterfertigung beider Parteien, denn der vom Gesetzgeber angestrebte Zweck ist nicht die Schaffung einer Beweisurkunde, sondern der Schutz des Mieters, dem die Bedeutung einer solchen Vereinbarung besonders augenscheinlich gemacht werden soll.",
+  "geladen": "2026-11-18"
+ },
+ "RS0124342": {
+  "id": "JJR_20080924_OGH0002_0070OB00181_08F0000_001",
+  "t": {
+   "T1": "Das Schriftformerfordernis des § 16 Abs 1 Z 5 MRG dient vorrangig dem Übereilungsschutz des Mieters, aber auch der Beweissicherung.",
+   "T2": "Eine in Form einer einfachen E-Mail (ohne qualifizierte elektronische Signatur gemäß § 4 Abs 1 SigG) abgegebene Erklärung des Mieters erfüllt das Schriftlichkeitsgebot des § 16 Abs 1 Z 5 MRG nicht.",
+   "T3": "Hier: Schriftform nach § 156a Abs 2 IO: An eine solch qualifizierte Mahnung werden hohe Anforderungen gestellt, da der Normzweck darin besteht, den Schuldner eindringlich auf die drohenden schweren Folgen seines Verzugs hinzuweisen."
+  },
+  "text": "Zur Erfüllung des Formerfordernisses der Schriftlichkeit (das wohl in erster Linie dem Übereilungsschutz des Mieters, aber auch der Beweissicherung dient) ist die Unterschrift beider Vertragsteile auf der Vertragsurkunde (oder die Unterfertigung der Vertragsurkunde nur durch eine Partei mit schriftlicher Zustimmungserklärung der anderen) notwendig. Eine bloß konkludente Zustimmung des anderen Vertragspartners zu einer nur von einer Partei (hier: vom Mieter) unterfertigten Mietzinserhöhungsvereinbarung genügt daher nicht.",
+  "geladen": "2026-11-18"
+ },
  "RS0066883": {
   "id": "JJR_19840703_OGH0002_0020OB00580_8400000_001",
   "t": {
@@ -102,6 +160,22 @@
    "T4": "Ob eine bloße Hilfsfunktion vorliegt, hängt von den Umständen des Einzelfalls ab und begründet daher keine Rechtsfrage erheblicher Bedeutung."
   },
   "text": "Wenn das Gebäude nur einen ganz unbedeutenden Teil der gemieteten Fläche in Anspruch nimmt und ihm keine selbständige Funktion, sondern nur eine Hilfsfunktion zukommt, dann stellt es nur eine Nebensache dar, die am Hauptgegenstand des Mietvertrages, nämlich an einer nicht kündigungsgeschützten Flächenmiete, nichts ändert. Nur wenn umgekehrt die vermietete Grundfläche lediglich die Nebensache ist, die schon bestehenden oder erst zu errichtenden Räumlichkeiten aber die Hauptsache darstellen, liegt Raummiete vor.",
+  "geladen": "2026-11-18"
+ },
+ "RS0069653": {
+  "id": "JJR_19630711_OGH0002_0050OB00212_6300000_002",
+  "t": {
+   "T1": "Die Pflicht des Gerichtes zur amtswegigen Prüfung des Sachverhaltes endet dort, wo ein Vorbringen der Parteien überhaupt nicht vorliegt.",
+   "T2": "Hier: Das Firmenbuchgericht ist nicht verpflichtet, von Amts wegen nach allenfalls möglichen Hinderungsgründen zu forschen, die der Rechnungslegungspflicht des Masseverwalters entgegenstehen.",
+   "T3": "Hier: Das Firmenbuchgericht ist nicht verpflichtet, von Amts wegen die Einkommens- und Vermögensverhältnisse der Geschäftsführer zu erforschen, um eine allfällige Unverhältnismäßigkeit der Zwangsstrafe beurteilen zu können.",
+   "T4": "Wenn sich ein Antragsteller im kontradiktorischen außerstreitigen Verfahren nach Erörterung einer konkreten, sachentscheidenden Frage vor Wirksamwerden des Neuerungsverbots nicht bereit findet, seine Ausführungen den konkreten Beweisergebnissen anzupassen, sondern wie hier, weiterhin auf den Sachverhaltselementen der Unbrauchbarkeit der Wohnung beharrt, verbietet sich auch im Außerstreitverfahren eine amtswegige Ermittlung des wahren Sachverhalts, weil das Verfahren der Dispositionsbefugnis der Parteien unterliegt.",
+   "T5": "Hier: Verfahren nach § 37 Abs 1 Z 8, Z 9, Z 12 MRG.",
+   "T6": "Die im außerstreitigen Verfahren geltende Verpflichtung zur amtswegigen Wahrheitserforschung findet dort eine natürliche Grenze, wenn ein Vorbringen der Parteien überhaupt nicht vorliegt und Anhaltspunkte für eine weitere Aufklärungsbedürftigkeit fehlen.",
+   "T8": "Die Gerichte haben die im Rahmen des geltend gemachten Beschlussanfechtungsgrundes gewonnene Sachverhaltsgrundlage zu berücksichtigen.",
+   "T9": "Es liegt am Einspruchswerber selbst, schon im Einspruch die der Erfüllung seiner Offenlegungspflicht nach § 277 UGB entgegenstehenden Hindernisse darzutun.",
+   "T11": "Hier: Beschlussanfechtung nach § 29 WEG 2002."
+  },
+  "text": "Die Pflicht des Gerichtes zur amtswegigen Prüfung des Sachverhaltes endet dort, wo ein Vorbringen der Parteien überhaupt nicht vorliegt oder trotz richterlicher Anleitung nicht so konkretisiert wird, dass eine Überprüfung möglich ist.",
   "geladen": "2026-11-18"
  },
  "RS0111942": {
@@ -150,6 +224,27 @@
   "text": "Dem Rechtsanwender ist bei Beurteilung eines bestimmten Verhaltens als grobes Verschulden an der nicht rechtzeitigen Zahlung des Mietzinses ein gewisser Beurteilungsspielraum eingeräumt.",
   "geladen": "2026-11-18"
  },
+ "RS0069690": {
+  "id": "JJR_19840131_OGH0002_0050OB00001_8400000_001",
+  "t": {
+   "T1": "Abweichende Vereinbarungen zu Lasten des Mieters können nicht rechtswirksam getroffen werden, eine extensive Auslegung des Gesetzes ist ausgeschlossen.",
+   "T2": "Die Kosten der Wartung der Brandmeldeanlage stellen keine Betriebskosten im Sinne des § 21 Abs 1 Z 4 MRG dar; dabei handelt es sich um Kosten der Erhaltung des Hauses schlechthin, auch wenn eine solche Brandmeldeanlage von der Baubehörde als Auflage vorgeschrieben wurde. Anders verhält es sich mit den Kosten der Versicherung der Brandmeldeanlage. Diese ist Bestandteil des versicherten Gebäudes wie jeder andere Gebäudeteil auch.",
+   "T3": "Hier: Anschaffung eines Wasserschlauchs und Entfernung einer Dachlawine.",
+   "T4": "Abweichende Vereinbarungen zu Lasten des Mieters können nicht rechtswirksam getroffen werden.",
+   "T5": "Hier: Klausel in Mietvertrags-Formblättern, die im Hinblick auf § 21 Abs 1 Z 6 MRG gegen das Transparenzgebot des § 6 Abs 3 KSchG verstößt.",
+   "T6": "Zinsen, die aufgrund der verspäteten Bezahlung fälliger Hausbesorgerentgelte aufgelaufen sind, sind keine Betriebskosten nach § 21 Abs 1 Z 8, § 23 Abs 1 Z 1 MRG, jeweils idF vor der WRN 2000.",
+   "T7": "Es sind nur solche Ausgaben als Betriebskosten verrechenbar, die in regelmäßigen Zeitabständen wiederkehren, also „laufende\" Kosten des „Betriebs\" sind.",
+   "T9": "Hier: Legionellenprüfungskosten.",
+   "T10": "Hier: Kosten für die Versorgung eines Mietobjekts mit Wärme."
+  },
+  "text": "Die Aufzählung der Betriebskosten in § 21 Abs 1 MRG ist taxativ.",
+  "geladen": "2026-11-18"
+ },
+ "RS0118030": {
+  "id": "JJR_20030408_OGH0002_0050OB00006_03Y0000_001",
+  "text": "\"Angemessenheit\" des vereinbarten oder begehrten Nutzungsentgelts bedeutet Zulässigkeit beziehungsweise rechtmäßige Höhe des Entgelts. Es geht um die Feststellung, ob das vereinbarte oder begehrte Entgelt den gesetzlichen Vorschriften über seine Höhe und Zusammensetzung entspricht.",
+  "geladen": "2026-11-18"
+ },
  "RS0070415": {
   "id": "JJR_19920616_OGH0002_0050OB01027_9200000_001",
   "t": {
@@ -187,6 +282,19 @@
    "T4": "Hier: Eine Heizungspumpe im Vorhaus der Anlage als Teil des Technik‑ und Verteilerkastens fällt in die Erhaltungspflicht der Eigentümergemeinschaft nach § 28 Abs 1 Z 1 WEG 2002."
   },
   "text": "Zur Senkung des Energieverbrauchs führende Maßnahmen wie die Aufbringung eines äußeren Fassadenvollwärmeschutzes und Einbau neuer Fenster sind kraft Gesetzes (§ 3 Abs 2 Z 5 MRG in Verbindung mit § 14 Abs 1 Z 1 WEG) als das gesamte Haus betreffende Erhaltungsarbeiten anzusehen (so schon 5 Ob 81, 82/94 = MietSlg 48.491).",
+  "geladen": "2026-11-18"
+ },
+ "RS0110735": {
+  "id": "JJR_19980915_OGH0002_0050OB00197_98A0000_001",
+  "t": {
+   "T1": "Hier: § 22 Abs 1 Z 6 WGG.",
+   "T2": "Die vom Rekursgericht nicht begründete, offenkundig krasse Unterbewertung des Entscheidungsgegenstands überschreitet eindeutig die Grenzen zulässigen Ermessens.",
+   "T3": "Hier: Bewertung des Entscheidungsgegenstands in einem Verfahren nach § 37 Abs 1 Z 8 MRG mit 10.000 EUR nicht übersteigend, obwohl das Feststellungsinteresse der antragstellenden Mieterin hinsichtlich des ihr zulässigerweise für das Geschäftslokal vorgeschriebenen Hauptmietzinses bereits in einem einzelnen Monat diesen Betrag übersteigt.",
+   "T4": "Hier: § 37 Abs 1 Z 12 MRG.",
+   "T5": "Hier: Verfahren nach § 37 Abs 1 Z 8 und 12a MRG.",
+   "T6": "Hier: § 52 Abs 1 Z 8 WEG."
+  },
+  "text": "Der Entscheidungsgegenstand in einem Verfahren nach § 37 Abs 1 Z 8 MRG besteht nicht aus einem Geldbetrag, sondern primär aus einem Feststellungsbegehren. Es bildet daher der unter Ausnützung der verfahrensrechtlichen Möglichkeiten des § 37 Abs 4 MRG zurückgeforderte Mietzins keine bindende Richtschnur für die Bewertung des Entscheidungsgegenstandes. Zwingende Bewertungsvorschriften und starre Berechnungsmethoden sind nicht vorgegeben, weshalb eine Bewertung durch das Rekursgericht in Ausnützung eines Ermessensspielraumes vorgenommen wird, die vom Obersten Gerichtshof unüberprüfbar ist.",
   "geladen": "2026-11-18"
  },
  "RS0116132": {
@@ -2083,11 +2191,6 @@
   "text": "Auch für das Rekursverfahren in dem im § 37 MRG geregelten besonderen Verfahren außer Streitsachen trifft es zu, daß ein angeblicher Mangel des erstgerichtlichen Verfahrens, der vom Rekursgericht nicht als solcher anerkannt wurde, nach dem Grundsatz, daß jeder Verfahrensmangel immer nur einmal, und zwar in der nächsthöheren Instanz, wahrgenommen werden kann, im Revisionsrekursverfahren nicht abermals geltend gemacht werden kann.",
   "geladen": "2026-11-18"
  },
- "RS0118030": {
-  "id": "JJR_20030408_OGH0002_0050OB00006_03Y0000_001",
-  "text": "\"Angemessenheit\" des vereinbarten oder begehrten Nutzungsentgelts bedeutet Zulässigkeit beziehungsweise rechtmäßige Höhe des Entgelts. Es geht um die Feststellung, ob das vereinbarte oder begehrte Entgelt den gesetzlichen Vorschriften über seine Höhe und Zusammensetzung entspricht.",
-  "geladen": "2026-11-18"
- },
  "RS0067816": {
   "id": "JJR_19751209_OGH0002_0030OB00248_7500000_002",
   "t": {
@@ -2181,19 +2284,6 @@
    "T4": "Hier: Grenzen des § 26 Abs 1 MRG."
   },
   "text": "Nicht die Vereinbarung der Wertsicherung an sich, sondern nur der durch die Anwendung einer Wertsicherungsvereinbarung sich ergebende Betrag ist in dem Maß unwirksam, in dem ein höherer als der nach § 16 Abs 1 bis 5 MRG zulässige Mietzins gefordert wird. Damit kommt es für die Zulässigkeit der Mietzinserhöhung auf den Zinstermin an, zu dem das Erhöhungsbegehren nach dem zweiten Satz des § 16 Abs 6 MRG wirksam wird.",
-  "geladen": "2026-11-18"
- },
- "RS0110735": {
-  "id": "JJR_19980915_OGH0002_0050OB00197_98A0000_001",
-  "t": {
-   "T1": "Hier: § 22 Abs 1 Z 6 WGG.",
-   "T2": "Die vom Rekursgericht nicht begründete, offenkundig krasse Unterbewertung des Entscheidungsgegenstands überschreitet eindeutig die Grenzen zulässigen Ermessens.",
-   "T3": "Hier: Bewertung des Entscheidungsgegenstands in einem Verfahren nach § 37 Abs 1 Z 8 MRG mit 10.000 EUR nicht übersteigend, obwohl das Feststellungsinteresse der antragstellenden Mieterin hinsichtlich des ihr zulässigerweise für das Geschäftslokal vorgeschriebenen Hauptmietzinses bereits in einem einzelnen Monat diesen Betrag übersteigt.",
-   "T4": "Hier: § 37 Abs 1 Z 12 MRG.",
-   "T5": "Hier: Verfahren nach § 37 Abs 1 Z 8 und 12a MRG.",
-   "T6": "Hier: § 52 Abs 1 Z 8 WEG."
-  },
-  "text": "Der Entscheidungsgegenstand in einem Verfahren nach § 37 Abs 1 Z 8 MRG besteht nicht aus einem Geldbetrag, sondern primär aus einem Feststellungsbegehren. Es bildet daher der unter Ausnützung der verfahrensrechtlichen Möglichkeiten des § 37 Abs 4 MRG zurückgeforderte Mietzins keine bindende Richtschnur für die Bewertung des Entscheidungsgegenstandes. Zwingende Bewertungsvorschriften und starre Berechnungsmethoden sind nicht vorgegeben, weshalb eine Bewertung durch das Rekursgericht in Ausnützung eines Ermessensspielraumes vorgenommen wird, die vom Obersten Gerichtshof unüberprüfbar ist.",
   "geladen": "2026-11-18"
  },
  "RS0074432": {
@@ -5798,17 +5888,6 @@
   "text": "Der Beschluss, mit dem das bisherige Verfahren für nichtig erklärt und der Antrag wegen Unzulässigkeit des außerstreitigen Verfahrens zurückgewiesen wird, ist kein Sachbeschluss; ein solcher Beschluss des Rekursgerichts fällt auch nicht unter § 37 Abs 3 Z 18 MRG.",
   "geladen": "2026-11-18"
  },
- "RS0101797": {
-  "id": "JJR_19960514_OGH0002_0050OB02085_96W0000_001",
-  "t": {
-   "T1": "Jede Befristungsvereinbarung ist ein zweiseitig verbindlicher Vertrag, bei dem das Formgebot der Schriftlichkeit gemäß § 886 ABGB nur durch die Unterschrift aller Parteien erfüllt werden kann.",
-   "T2": "Hier: § 16 Abs 1 Z 5 MRG.",
-   "T3": "Bei einem schriftlichen Offert bedarf es einer schriftlichen Annahmeerklärung, die dem Offerenten zukommen muss.",
-   "T4": "Eine im Korrespondenzweg dokumentierte, jedoch nur mündlich getroffene (und nicht von beiden Parteien unterfertigte) Verlängerungsvereinbarung genügt dem Schriftlichkeitsgebot des § 29 Abs 1 Z 3 lit a MRG nicht."
-  },
-  "text": "Jede Befristungsvereinbarung ist ein zweiseitig verbindlicher Vertrag, bei dem das Formgebot der Schriftlichkeit gemäß § 886 ABGB nur durch die Unterschrift aller Parteien erfüllt werden kann. Auch wenn sich die Bedeutung des in § 29 Abs 1 MRG normierten Schriftlichkeitsgebotes für den Vermieter praktisch in der Erleichterung des Beweises erschöpft, mit dem Mieter die von keiner Kündigung abhängige Auflösung des Mietverhältnisses durch Zeitablauf vereinbart zu haben, zumal der schlichte Kündigungsverzicht des Vermieters nicht als formbedürftig angesehen wird, besteht kein Anlass, vom Erfordernis seiner Unterschrift für die Gültigkeit einer solchen Befristungsvereinbarung abzusehen, da alle Interessen (etwa auch das Interesse des Mieters, sich gegen eine vorzeitige Kündigung zu wehren) im Auge zu behalten sind.",
-  "geladen": "2026-11-18"
- },
  "RS0126208": {
   "id": "JJR_20100831_OGH0002_0050OB00148_10S0000_001",
   "text": "Auch für das Abänderungsverfahren nach den §§ 72 ff AußStrG gilt hinsichtlich der für das Rechtsmittelverfahren maßgeblichen Streitwertgrenzen und Bewertungsvorschriften, dass der Wert des Entscheidungsgegenstands im abzuändernden Verfahren mit dem Wert des Entscheidungsgegenstands im Abänderungsverfahren identisch ist. Es bedarf daher im Abänderungsverfahren keiner neuerlichen Bewertung durch das Rekursgericht. Eine dennoch vorgenommene Bewertung ist unbeachtlich.",
@@ -6272,11 +6351,6 @@
   "text": "Die Sachlegitimation ist keine Frage des formellen, sondern des materiellen Rechtes.",
   "geladen": "2026-11-18"
  },
- "RS0119201": {
-  "id": "JJR_20040629_OGH0002_0050OB00149_04D0000_001",
-  "text": "Die Mietzinshöhe ist nur auf Förderungsdauer förderungsrechtlich beschränkt. Es ist daher auch zulässig, schon während der Förderungsdauer für die Zeit danach einen anderen - dem MRG entsprechenden - Hauptmietzins zu vereinbaren.",
-  "geladen": "2026-11-18"
- },
  "RS0069998": {
   "id": "JJR_19921216_OGH0002_0030OB00120_9200000_001",
   "t": {
@@ -6385,22 +6459,6 @@
    "T5": "Hier: Es liegt keine positive Zukunftsprognose vor, wenn die Störungen nach Zustellung der Aufkündigung andauerten."
   },
   "text": "Nach der Rechtsprechung des OGH ist für die Berechtigung der Aufkündigung wesentlich, ob der Tatbestand zur Zeit der Aufkündigung erfüllt war. Allerdings kann eine Einstellung eines dem Mieter zum Vorwurf gemachten Verhaltens nach der Aufkündigung bei der Beurteilung, ob das Gesamtverhalten die Aufkündigung im Einzelfall rechtfertigte, mitberücksichtigt werden.",
-  "geladen": "2026-11-18"
- },
- "RS0069653": {
-  "id": "JJR_19630711_OGH0002_0050OB00212_6300000_002",
-  "t": {
-   "T1": "Die Pflicht des Gerichtes zur amtswegigen Prüfung des Sachverhaltes endet dort, wo ein Vorbringen der Parteien überhaupt nicht vorliegt.",
-   "T2": "Hier: Das Firmenbuchgericht ist nicht verpflichtet, von Amts wegen nach allenfalls möglichen Hinderungsgründen zu forschen, die der Rechnungslegungspflicht des Masseverwalters entgegenstehen.",
-   "T3": "Hier: Das Firmenbuchgericht ist nicht verpflichtet, von Amts wegen die Einkommens- und Vermögensverhältnisse der Geschäftsführer zu erforschen, um eine allfällige Unverhältnismäßigkeit der Zwangsstrafe beurteilen zu können.",
-   "T4": "Wenn sich ein Antragsteller im kontradiktorischen außerstreitigen Verfahren nach Erörterung einer konkreten, sachentscheidenden Frage vor Wirksamwerden des Neuerungsverbots nicht bereit findet, seine Ausführungen den konkreten Beweisergebnissen anzupassen, sondern wie hier, weiterhin auf den Sachverhaltselementen der Unbrauchbarkeit der Wohnung beharrt, verbietet sich auch im Außerstreitverfahren eine amtswegige Ermittlung des wahren Sachverhalts, weil das Verfahren der Dispositionsbefugnis der Parteien unterliegt.",
-   "T5": "Hier: Verfahren nach § 37 Abs 1 Z 8, Z 9, Z 12 MRG.",
-   "T6": "Die im außerstreitigen Verfahren geltende Verpflichtung zur amtswegigen Wahrheitserforschung findet dort eine natürliche Grenze, wenn ein Vorbringen der Parteien überhaupt nicht vorliegt und Anhaltspunkte für eine weitere Aufklärungsbedürftigkeit fehlen.",
-   "T8": "Die Gerichte haben die im Rahmen des geltend gemachten Beschlussanfechtungsgrundes gewonnene Sachverhaltsgrundlage zu berücksichtigen.",
-   "T9": "Es liegt am Einspruchswerber selbst, schon im Einspruch die der Erfüllung seiner Offenlegungspflicht nach § 277 UGB entgegenstehenden Hindernisse darzutun.",
-   "T11": "Hier: Beschlussanfechtung nach § 29 WEG 2002."
-  },
-  "text": "Die Pflicht des Gerichtes zur amtswegigen Prüfung des Sachverhaltes endet dort, wo ein Vorbringen der Parteien überhaupt nicht vorliegt oder trotz richterlicher Anleitung nicht so konkretisiert wird, dass eine Überprüfung möglich ist.",
   "geladen": "2026-11-18"
  },
  "RS0130087": {
@@ -6631,6 +6689,56 @@
    "T7": "Hier: Seeuferareal; Gebäudeerrichtung durch einen als Verein konzipierten Yachtclub."
   },
   "text": "Die Inbestandgabe eines unbebauten Grundstückes zum Zweck der Errichtung einer Tankstelle mit Servicestation begründet ein Mietverhältnis, auf das die Kündigungsschutzbestimmungen des Mietrechtsgesetzes analog Anwendung finden.",
+  "geladen": "2026-11-18"
+ },
+ "RS0134223": {
+  "id": "JJR_20221124_OGH0002_0050OB00120_22S0000_001",
+  "text": "Die Kosten einer Legionellen‑Prophylaxe in Form einer mikrobiologischen Untersuchung von Kaltwasser sind weder als Wassergebühren oder Kosten der Überprüfung der Wasserleitungen iSd § 21 Abs 1 Z 1 MRG noch als Schädlingsbekämpfungskosten iSd § 21 Abs 1 Z 2 MRG zu werten. Derartige Kosten sind auch nicht als Verwaltungs‑ oder als Hausbetreuungskosten iSd §§ 22 oder 23 MRG überwälzbar.",
+  "geladen": "2026-11-18"
+ },
+ "RS0115191": {
+  "id": "JJR_20010515_OGH0002_0050OB00206_00F0000_001",
+  "t": {
+   "T1": "Schädlinge im gesetzlichen Sinn sind tierische Organismen, von denen eine Gefahr der Beschädigung des Hauses oder eine Gesundheitsgefahr für dessen Bewohner ausgeht, worunter - jedenfalls im Stadtgebiet - auch Tauben zu zählen sind. Auf die behördliche Anordnung der Arbeiten kommt es nicht an.",
+   "T2": "Schädlinge sind Lebewesen (tierische Organismen), von denen eine Gefahr der Beschädigung des Hauses oder eine Gesundheitsgefahr für dessen Bewohner ausgeht, worunter - jedenfalls im Stadtgebiet - auch Tauben zu zählen sind.",
+   "T3": "Hier: Wespen.",
+   "T4": "Unter \"Schädlingen\", deren Bekämpfung gemäß § 21 Abs 1 Z 2 MRG als Betriebskosten verrechnet werden darf, sind nur tierische Schädlinge, nicht aber pflanzliche Organismen oder Viren zu verstehen.",
+   "T5": "Hier: Legionellenprüfungskosten."
+  },
+  "text": "Unter \"Schädlingen\", deren Bekämpfung gemäß § 21 Abs 1 Z 2 MRG als Betriebskosten verrechnet werden darf, sind nur tierische Schädlinge, nicht aber pflanzliche Organismen oder Viren zu verstehen. Eine Überwälzung der Kosten von Schimmelbeseitigung oder Schwammbeseitigung als Betriebskosten gemäß § 21 MRG auf alle Mieter eines Hauses kommt nicht in Betracht.",
+  "geladen": "2026-11-18"
+ },
+ "RS0124813": {
+  "id": "JJR_20090414_OGH0002_0050OB00270_08D0000_002",
+  "t": {
+   "T1": "Im Fall eines Dienstnehmers ist nicht auf die tatsächlich erbrachten Leistungen abzustellen, sondern abstrakt auf die Angemessenheit des Entgelts.",
+   "T2": "Stets ist die Prämisse zu beachten, dass die Höchstgrenze für die Überwälzbarkeit als Betriebskosten iSd § 21 MRG in jedem Fall die Angemessenheit der Hausbetreuungskosten bildet.",
+   "T3": "Hier: Beurteilung des angemessenen Werklohns iSd § 23 Abs 2 lit b MRG nach Art und Umfang der konkret erbrachten ‑ und nicht der abstrakt vereinbarten ‑ Hausbetreuungsleistungen.",
+   "T4": "Rufbereitschaftskosten eines „Call-Centers“ zählen nicht zu den Kosten der „Beaufsichtigung des Hauses“."
+  },
+  "text": "Die Überwälzbarkeit der Aufwendungen für die Hausbetreuung auf die Mieter als Betriebskosten ist doppelt begrenzt: Einerseits dürfen nur die „angemessenen\" Kosten überwälzt werden, wie dies § 21 Abs 1 Z 8 und § 23 Abs 2 lit a und b MRG vorschreiben, andererseits dürfen nur solche einem Dienstnehmer des Vermieters gebührende Entgelte und Kosten überwälzt werden, die für die Hausbetreuung im Sinn der bisherigen Definition eines Hausbesorgers erbracht werden (so schon 5 Ob 193/07d).",
+  "geladen": "2026-11-18"
+ },
+ "RS0124812": {
+  "id": "JJR_20090414_OGH0002_0050OB00270_08D0000_001",
+  "t": {
+   "T1": "Die Kernelemente der zu erbringenden Leistungen bilden daher die Reinhaltung, Wartung und Beaufsichtigung des Hauses bezogen auf Arbeiten an allgemeinen Teilen der Liegenschaft und die Betreuungspflicht des Liegenschaftseigentümers gemäß § 93 StVO für die Gehsteige (so schon 5 Ob 99/06d, 5 Ob 193/07d).",
+   "T2": "Rufbereitschaftskosten eines „Call-Centers“ zählen nicht zu den Kosten der „Beaufsichtigung des Hauses“."
+  },
+  "text": "Infolge der Neufassung des § 23 MRG durch Art 2 Z 11 WRN 2000 wurde im Zusammenhang mit der Unanwendbarkeit des HBG der bisherige „Beitrag für Hausbesorgerarbeiten\" durch die „angemessenen Aufwendungen für die Hausbetreuung\" ersetzt. Dabei wurde in § 23 Abs 1 MRG der Begriff der „Hausbetreuung\" im Wesentlichen anhand der bisherigen Definition des Hausbesorgers und seines Aufgabenkreises, wie er durch die Judikatur entwickelt wurde, umschrieben (so schon 5 Ob 99/06d).",
+  "geladen": "2026-11-18"
+ },
+ "RS0067249": {
+  "id": "JJR_19841016_OGH0002_0050OB00057_8400000_003",
+  "t": {
+   "T1": "Nur die unmittelbar der Rattenvertilgung dienenden Auslagen selbst, wie zum Beispiel die Aufwendungen für das Auslegen von Ködern durch ein dazu befugtes Unternehmen, sind Betriebskosten nicht jedoch auch die Kosten für die Behebung der durch Wühlarbeit entstandenen Bauschäden; letztere gehörten zur Instandhaltung des Hauses.",
+   "T2": "Nur unmittelbar der Vertilgung von Schädlingen dienende Maßnahmen, nicht aber vorbeugende Maßnahmen durch Professionisten wie Baumeister-, Schlosser- und Glaserarbeiten, auch wenn sie durch Schädlingsplage notwendig geworden sind und deren künftiger Abwehr dienen, stellen Betriebskosten im Sinn des § 21 Abs 1 Z 2 MRG dar. Solche Aufwendungen, mit denen eine besondere Ausstattung von Gebäuden geschaffen wird, sind als aus dem Hauptmietzins zu deckende Instandhaltungsarbeiten zu werten.",
+   "T4": "Hier: Die Kosten für die Anbringung eines Taubennetzes sind nicht als Betriebskosten anzuerkennen.",
+   "T6": "Die als Betriebskosten verrechenbaren Auslagen sind im Gesetz taxativ aufgezählt.",
+   "T5": "Hier: Legionellenprüfungskosten.",
+   "T7": "Nur unmittelbar der Vertilgung von Schädlingen dienende Maßnahmen, nicht aber vorbeugende Maßnahmen sind Betriebskosten im Sinn des § 21 Abs 1 Z 2 MRG, selbst wenn sie durch Schädlingsplage notwendig geworden sind und deren künftiger Abwehr dienen."
+  },
+  "text": "Die als Betriebskosten verrechenbaren Auslagen sind im Gesetz taxativ aufgezählt. Nur die unmittelbar der Rattenvertilgung dienenden Auslagen selbst, wie zB die Aufwendungen für das Auslegen von Ködern durch ein dazu befugtes Unternehmen, sind Betriebskosten nicht jedoch auch die Kosten für die Behebung der durch Wühlarbeit entstandenen Bauschäden; letztere gehörten zur Instandhaltung des Hauses.",
   "geladen": "2026-11-18"
  },
  "RS0020955": {
@@ -6903,71 +7011,6 @@
    "T1": "Hier: Zur Rechtslage nach der WRN 2006."
   },
   "text": "Hat der Mieter bei seiner Kündigungserklärung die Jahresfrist des § 29 Abs 2 MRG nicht eingehalten, wird das Mietverhältnis zum frühestmöglichen Zeitpunkt beendet. § 33 Abs 1 MRG ist analog anzuwenden.",
-  "geladen": "2026-11-18"
- },
- "RS0069690": {
-  "id": "JJR_19840131_OGH0002_0050OB00001_8400000_001",
-  "t": {
-   "T1": "Abweichende Vereinbarungen zu Lasten des Mieters können nicht rechtswirksam getroffen werden, eine extensive Auslegung des Gesetzes ist ausgeschlossen.",
-   "T2": "Die Kosten der Wartung der Brandmeldeanlage stellen keine Betriebskosten im Sinne des § 21 Abs 1 Z 4 MRG dar; dabei handelt es sich um Kosten der Erhaltung des Hauses schlechthin, auch wenn eine solche Brandmeldeanlage von der Baubehörde als Auflage vorgeschrieben wurde. Anders verhält es sich mit den Kosten der Versicherung der Brandmeldeanlage. Diese ist Bestandteil des versicherten Gebäudes wie jeder andere Gebäudeteil auch.",
-   "T3": "Hier: Anschaffung eines Wasserschlauchs und Entfernung einer Dachlawine.",
-   "T4": "Abweichende Vereinbarungen zu Lasten des Mieters können nicht rechtswirksam getroffen werden.",
-   "T5": "Hier: Klausel in Mietvertrags-Formblättern, die im Hinblick auf § 21 Abs 1 Z 6 MRG gegen das Transparenzgebot des § 6 Abs 3 KSchG verstößt.",
-   "T6": "Zinsen, die aufgrund der verspäteten Bezahlung fälliger Hausbesorgerentgelte aufgelaufen sind, sind keine Betriebskosten nach § 21 Abs 1 Z 8, § 23 Abs 1 Z 1 MRG, jeweils idF vor der WRN 2000.",
-   "T7": "Es sind nur solche Ausgaben als Betriebskosten verrechenbar, die in regelmäßigen Zeitabständen wiederkehren, also „laufende\" Kosten des „Betriebs\" sind.",
-   "T9": "Hier: Legionellenprüfungskosten."
-  },
-  "text": "Die Aufzählung der Betriebskosten in § 21 Abs 1 MRG ist taxativ.",
-  "geladen": "2026-11-18"
- },
- "RS0134223": {
-  "id": "JJR_20221124_OGH0002_0050OB00120_22S0000_001",
-  "text": "Die Kosten einer Legionellen‑Prophylaxe in Form einer mikrobiologischen Untersuchung von Kaltwasser sind weder als Wassergebühren oder Kosten der Überprüfung der Wasserleitungen iSd § 21 Abs 1 Z 1 MRG noch als Schädlingsbekämpfungskosten iSd § 21 Abs 1 Z 2 MRG zu werten. Derartige Kosten sind auch nicht als Verwaltungs‑ oder als Hausbetreuungskosten iSd §§ 22 oder 23 MRG überwälzbar.",
-  "geladen": "2026-11-18"
- },
- "RS0115191": {
-  "id": "JJR_20010515_OGH0002_0050OB00206_00F0000_001",
-  "t": {
-   "T1": "Schädlinge im gesetzlichen Sinn sind tierische Organismen, von denen eine Gefahr der Beschädigung des Hauses oder eine Gesundheitsgefahr für dessen Bewohner ausgeht, worunter - jedenfalls im Stadtgebiet - auch Tauben zu zählen sind. Auf die behördliche Anordnung der Arbeiten kommt es nicht an.",
-   "T2": "Schädlinge sind Lebewesen (tierische Organismen), von denen eine Gefahr der Beschädigung des Hauses oder eine Gesundheitsgefahr für dessen Bewohner ausgeht, worunter - jedenfalls im Stadtgebiet - auch Tauben zu zählen sind.",
-   "T3": "Hier: Wespen.",
-   "T4": "Unter \"Schädlingen\", deren Bekämpfung gemäß § 21 Abs 1 Z 2 MRG als Betriebskosten verrechnet werden darf, sind nur tierische Schädlinge, nicht aber pflanzliche Organismen oder Viren zu verstehen.",
-   "T5": "Hier: Legionellenprüfungskosten."
-  },
-  "text": "Unter \"Schädlingen\", deren Bekämpfung gemäß § 21 Abs 1 Z 2 MRG als Betriebskosten verrechnet werden darf, sind nur tierische Schädlinge, nicht aber pflanzliche Organismen oder Viren zu verstehen. Eine Überwälzung der Kosten von Schimmelbeseitigung oder Schwammbeseitigung als Betriebskosten gemäß § 21 MRG auf alle Mieter eines Hauses kommt nicht in Betracht.",
-  "geladen": "2026-11-18"
- },
- "RS0124813": {
-  "id": "JJR_20090414_OGH0002_0050OB00270_08D0000_002",
-  "t": {
-   "T1": "Im Fall eines Dienstnehmers ist nicht auf die tatsächlich erbrachten Leistungen abzustellen, sondern abstrakt auf die Angemessenheit des Entgelts.",
-   "T2": "Stets ist die Prämisse zu beachten, dass die Höchstgrenze für die Überwälzbarkeit als Betriebskosten iSd § 21 MRG in jedem Fall die Angemessenheit der Hausbetreuungskosten bildet.",
-   "T3": "Hier: Beurteilung des angemessenen Werklohns iSd § 23 Abs 2 lit b MRG nach Art und Umfang der konkret erbrachten ‑ und nicht der abstrakt vereinbarten ‑ Hausbetreuungsleistungen.",
-   "T4": "Rufbereitschaftskosten eines „Call-Centers“ zählen nicht zu den Kosten der „Beaufsichtigung des Hauses“."
-  },
-  "text": "Die Überwälzbarkeit der Aufwendungen für die Hausbetreuung auf die Mieter als Betriebskosten ist doppelt begrenzt: Einerseits dürfen nur die „angemessenen\" Kosten überwälzt werden, wie dies § 21 Abs 1 Z 8 und § 23 Abs 2 lit a und b MRG vorschreiben, andererseits dürfen nur solche einem Dienstnehmer des Vermieters gebührende Entgelte und Kosten überwälzt werden, die für die Hausbetreuung im Sinn der bisherigen Definition eines Hausbesorgers erbracht werden (so schon 5 Ob 193/07d).",
-  "geladen": "2026-11-18"
- },
- "RS0124812": {
-  "id": "JJR_20090414_OGH0002_0050OB00270_08D0000_001",
-  "t": {
-   "T1": "Die Kernelemente der zu erbringenden Leistungen bilden daher die Reinhaltung, Wartung und Beaufsichtigung des Hauses bezogen auf Arbeiten an allgemeinen Teilen der Liegenschaft und die Betreuungspflicht des Liegenschaftseigentümers gemäß § 93 StVO für die Gehsteige (so schon 5 Ob 99/06d, 5 Ob 193/07d).",
-   "T2": "Rufbereitschaftskosten eines „Call-Centers“ zählen nicht zu den Kosten der „Beaufsichtigung des Hauses“."
-  },
-  "text": "Infolge der Neufassung des § 23 MRG durch Art 2 Z 11 WRN 2000 wurde im Zusammenhang mit der Unanwendbarkeit des HBG der bisherige „Beitrag für Hausbesorgerarbeiten\" durch die „angemessenen Aufwendungen für die Hausbetreuung\" ersetzt. Dabei wurde in § 23 Abs 1 MRG der Begriff der „Hausbetreuung\" im Wesentlichen anhand der bisherigen Definition des Hausbesorgers und seines Aufgabenkreises, wie er durch die Judikatur entwickelt wurde, umschrieben (so schon 5 Ob 99/06d).",
-  "geladen": "2026-11-18"
- },
- "RS0067249": {
-  "id": "JJR_19841016_OGH0002_0050OB00057_8400000_003",
-  "t": {
-   "T1": "Nur die unmittelbar der Rattenvertilgung dienenden Auslagen selbst, wie zum Beispiel die Aufwendungen für das Auslegen von Ködern durch ein dazu befugtes Unternehmen, sind Betriebskosten nicht jedoch auch die Kosten für die Behebung der durch Wühlarbeit entstandenen Bauschäden; letztere gehörten zur Instandhaltung des Hauses.",
-   "T2": "Nur unmittelbar der Vertilgung von Schädlingen dienende Maßnahmen, nicht aber vorbeugende Maßnahmen durch Professionisten wie Baumeister-, Schlosser- und Glaserarbeiten, auch wenn sie durch Schädlingsplage notwendig geworden sind und deren künftiger Abwehr dienen, stellen Betriebskosten im Sinn des § 21 Abs 1 Z 2 MRG dar. Solche Aufwendungen, mit denen eine besondere Ausstattung von Gebäuden geschaffen wird, sind als aus dem Hauptmietzins zu deckende Instandhaltungsarbeiten zu werten.",
-   "T4": "Hier: Die Kosten für die Anbringung eines Taubennetzes sind nicht als Betriebskosten anzuerkennen.",
-   "T6": "Die als Betriebskosten verrechenbaren Auslagen sind im Gesetz taxativ aufgezählt.",
-   "T5": "Hier: Legionellenprüfungskosten.",
-   "T7": "Nur unmittelbar der Vertilgung von Schädlingen dienende Maßnahmen, nicht aber vorbeugende Maßnahmen sind Betriebskosten im Sinn des § 21 Abs 1 Z 2 MRG, selbst wenn sie durch Schädlingsplage notwendig geworden sind und deren künftiger Abwehr dienen."
-  },
-  "text": "Die als Betriebskosten verrechenbaren Auslagen sind im Gesetz taxativ aufgezählt. Nur die unmittelbar der Rattenvertilgung dienenden Auslagen selbst, wie zB die Aufwendungen für das Auslegen von Ködern durch ein dazu befugtes Unternehmen, sind Betriebskosten nicht jedoch auch die Kosten für die Behebung der durch Wühlarbeit entstandenen Bauschäden; letztere gehörten zur Instandhaltung des Hauses.",
   "geladen": "2026-11-18"
  },
  "RS0116682": {
@@ -8564,6 +8607,14 @@
   "text": "Dass § 30 Abs 2 Z 4 MRG nur die eigenen Leistungen des Mieters an den Dritten (Untermieter) ausdrücklich erwähnt, schließt die Einbeziehung von Aufwendungen des Untermieters auf den Bestandgegenstand bei der vom Gesetz angeordneten Verhältnismäßigkeitsprüfung nach deren Zweck zwar nicht grundsätzlich aus, doch ist die Interessenlage bei Leistungen des Untermieters in der Regel anders, weil seine Aufwendungen dem Mieter vorläufig nicht zugutekommen und vor Beendigung des Vertrages auch nicht gesagt werden, wie weit sie dann noch für den Mieter von Nutzen sein werden. Zudem steht dem Untermieter gegen den Mieter selbst ohne Vereinbarung ein Anspruch auf Ersatz des notwendigen und nützlichen Aufwandes nach § 1097 ABGB zu; häufig können daher bei der Prüfung des Kündigungsgrundes des § 30 Abs 2 Z 4, zweiter Fall, MRG die Aufwendungen der Untermieter auf das Bestandobjekt unberücksichtigt gelassen werden.",
   "geladen": "2026-11-18"
  },
+ "RS0069313": {
+  "id": "JJR_19880315_OGH0002_0050OB00019_8800000_004",
+  "t": {
+   "T1": "Hier zur Frage, ob der Mietvertrag nach § 29 Abs 1 Z 2 MRG mangels (jedweder) Wiederherstellungspflicht des Vermieters nach § 7 Abs 1 MRG aufgelöst wurde und inwieweit bei einer unzureichenden Versicherungsleistung eine zumindest teilweise (verkleinerte) Wiederherstellung des Mietobjekts zu erfolgen hat."
+  },
+  "text": "Sofern eine Wiederherstellungspflicht besteht, wird der Mietvertrag trotz Untergangs des Mietgegenstandes nicht aufgelöst.",
+  "geladen": "2026-11-18"
+ },
  "RS0020787": {
   "id": "JJR_19880315_OGH0002_0050OB00019_8800000_001",
   "t": {
@@ -8572,14 +8623,6 @@
    "T3": "Hier: Möglichkeit der (teilweisen) Wiederherstellung des vollständig abgebrannten Wohnhauses unter Schaffung einer verkleinerten Wohneinheit des Mieters. Abweisung des Feststellungsbegehrens, dass das Mietverhältnis mangels (jedweder) Wiederherstellungspflicht des Vermieters erloschen ist."
   },
   "text": "Kann der durch Zufall unbrauchbar gewordene Mietgegenstand mangels ausreichender Versicherungsleistung nicht zur Gänze wiederhergestellt werden, so ist Teilherstellung geboten, jedoch nur insoweit, als es vom Standpunkt der Brauchbarkeit vernünftig erscheint.",
-  "geladen": "2026-11-18"
- },
- "RS0069313": {
-  "id": "JJR_19880315_OGH0002_0050OB00019_8800000_004",
-  "t": {
-   "T1": "Hier zur Frage, ob der Mietvertrag nach § 29 Abs 1 Z 2 MRG mangels (jedweder) Wiederherstellungspflicht des Vermieters nach § 7 Abs 1 MRG aufgelöst wurde und inwieweit bei einer unzureichenden Versicherungsleistung eine zumindest teilweise (verkleinerte) Wiederherstellung des Mietobjekts zu erfolgen hat."
-  },
-  "text": "Sofern eine Wiederherstellungspflicht besteht, wird der Mietvertrag trotz Untergangs des Mietgegenstandes nicht aufgelöst.",
   "geladen": "2026-11-18"
  },
  "RS0118607": {
@@ -9298,14 +9341,14 @@
   "text": "Eine schematische Gleichsetzung jedes vom weichenden Mieter dem Vermieter für die Zustimmung zum Mieterwechsel bezahlten Entgelts mit den durch § 27 Abs 1 Z 5 MRG unter dem Gesichtspunkt der Sittenwidrigkeit verbotenen Ablösen wird dem Regelungszweck der genannten Norm nicht gerecht. Es ist vielmehr jeweils zu hinterfragen, welche zusätzlichen Argumente den Ausschlag für die Erfüllung des Verbotstatbestandes des § 27 Abs 1 Z 5 MRG gegeben haben.",
   "geladen": "2026-11-18"
  },
- "RS0079718": {
-  "id": "JJR_19951128_OGH0002_0050OB00136_9500000_004",
-  "text": "Die bloße Bereitschaft, mit den vom Altmieter präsentierten Nachmietern einen Mietvertrag abzuschließen, ohne diesen Nachmietern - etwa bei der Höhe des Mietzinses - eine bessere Rechtsposition zu verschaffen als sie jeder beliebige Nachmieter hätte beanspruchen können, stellt keine gleichwertige Gegenleistung im Sinne des § 27 Abs 1 Z 1 MRG dar. Im konkreten Fall kommt dazu, daß die Antragsgegner selbst keinerlei Interesse bekundeten, der Antragstellerin die gemäß § 10 MRG ersatzfähigen Investitionen abzulösen. Die Antragstellerin war also zur Wahrung ihres Ersatzanspruches nach § 10 Abs 1 MRG ohnehin gehalten, sich um einen Nachmieter umzuschauen (§ 10 Abs 5 Z 1 MRG). Auch das mindert den \"Wert\" der Bereitschaft der Antragsgegner, die ihr von der Antragstellerin präsentierten Nachmieter zu akzeptieren.",
-  "geladen": "2026-11-18"
- },
  "RS0079717": {
   "id": "JJR_19951128_OGH0002_0050OB00136_9500000_003",
   "text": "Eine nicht durch einen äquivalenten Leistungsaustausch gerechtfertigte Ablöse läßt der Gesetzgeber nur ausnahmsweise, etwa beim Verzicht des Vermieters auf bestimmte Kündigungsgründe (§ 27 Abs 2 lit b MRG), gelten. Auch im gegenständlichen Ablösefall - Entgelt für die Zustimmung des Vermieters zum Mieterwechsel (hier: Präsentationsrecht beziehungsweise nur das Recht auf Nachmieterbenennung ohne jede Festlegung der Vertragsbedingungen) - für den der Gesetzgeber keine Ausnahmeregelung getroffen hat, müßte daher ein Austausch vermögenswerter Leistungen nachgewiesen sein, um dem Mieter die Rückforderung des Geleisteten zu versagen.",
+  "geladen": "2026-11-18"
+ },
+ "RS0079718": {
+  "id": "JJR_19951128_OGH0002_0050OB00136_9500000_004",
+  "text": "Die bloße Bereitschaft, mit den vom Altmieter präsentierten Nachmietern einen Mietvertrag abzuschließen, ohne diesen Nachmietern - etwa bei der Höhe des Mietzinses - eine bessere Rechtsposition zu verschaffen als sie jeder beliebige Nachmieter hätte beanspruchen können, stellt keine gleichwertige Gegenleistung im Sinne des § 27 Abs 1 Z 1 MRG dar. Im konkreten Fall kommt dazu, daß die Antragsgegner selbst keinerlei Interesse bekundeten, der Antragstellerin die gemäß § 10 MRG ersatzfähigen Investitionen abzulösen. Die Antragstellerin war also zur Wahrung ihres Ersatzanspruches nach § 10 Abs 1 MRG ohnehin gehalten, sich um einen Nachmieter umzuschauen (§ 10 Abs 5 Z 1 MRG). Auch das mindert den \"Wert\" der Bereitschaft der Antragsgegner, die ihr von der Antragstellerin präsentierten Nachmieter zu akzeptieren.",
   "geladen": "2026-11-18"
  },
  "RS0069951": {
@@ -10322,14 +10365,14 @@
   "text": "\"Verbesserungsarbeit\" strebt an, aus dem bestehenden Zustand einen besseren, vorteilhafteren, aus verschiedenen Gründen positiver bewerteten zu machen (Krejci in: Korinek-Krejci, Handbuch zum MRG, 238). Dies kann nicht abstrakt, sondern nur unter Berücksichtigung aller im Einzelfall die Erreichung dieses Zustandes fördernden oder hindernden Umstände beurteilt werden.",
   "geladen": "2026-11-18"
  },
- "RS0131982": {
-  "id": "JJR_20180221_OGH0002_0030OB00013_18K0000_003",
-  "text": "Bei der Zurverfügungstellung von Firmendomizilen ohne räumliche Unterbringung handelt es sich schon begrifflich um keine „Überlassung des Mietgegenstands“ iSd § 30 Abs 2 Z 4 MRG.",
-  "geladen": "2026-11-18"
- },
  "RS0131981": {
   "id": "JJR_20180221_OGH0002_0030OB00013_18K0000_002",
   "text": "Wenn der Vermieter dem Mieter die Betriebskosten gemäß § 21 Abs 4 MRG vorschreibt, wäre es nicht sachgerecht, bei der Ermittlung der Höhe der Mietzinszahlung des Beklagten im Zeitpunkt der Aufkündigung nur darauf abzustellen, ob er in diesem Monat Betriebskosten zu zahlen hatte; vielmehr erscheint es geboten, für den Monat der Zustellung der Aufkündigung ein Zwölftel der in den letzten zwölf Monaten vor der Aufkündigung insgesamt vorgeschriebenen Betriebskosten anzusetzen.",
+  "geladen": "2026-11-18"
+ },
+ "RS0131982": {
+  "id": "JJR_20180221_OGH0002_0030OB00013_18K0000_003",
+  "text": "Bei der Zurverfügungstellung von Firmendomizilen ohne räumliche Unterbringung handelt es sich schon begrifflich um keine „Überlassung des Mietgegenstands“ iSd § 30 Abs 2 Z 4 MRG.",
   "geladen": "2026-11-18"
  },
  "RS0070671": {
@@ -10437,14 +10480,14 @@
   "text": "Maßgeblich ist nur die ausreichende rechtliche Absicherung, auf eine Gleichwertigkeit der aufgekündigten Wohnung, mit jener auf die der Eintrittsberechtigte verwiesen werden kann, kommt es nicht an.",
   "geladen": "2026-11-18"
  },
- "RS0131879": {
-  "id": "JJR_20171221_OGH0002_0050OB00138_17F0000_002",
-  "text": "Die für die Anschaffung von diversen Einrichtungsgegenständen (Regale, Schreibtische, Sessel, Türgarderobe, Spiegelschrank), von Büromaterial (Stifte, Textmarker, Schreibblock, Papier, Schere) und Bürogeräten (PC samt Internetprogrammen, Drucker, Kopierer) für ein Hausbetreuungszentrum aufgewendeten Kosten können nicht als Betriebskosten überwälzt werden.",
-  "geladen": "2026-11-18"
- },
  "RS0131878": {
   "id": "JJR_20171221_OGH0002_0050OB00138_17F0000_001",
   "text": "Aufwendungen für den Betriebsrat iSd § 134b ArbVG stellen – zusätzlich zu den in § 23 MRG aufgezählten Aufwendungen – Betriebskosten dar.",
+  "geladen": "2026-11-18"
+ },
+ "RS0131879": {
+  "id": "JJR_20171221_OGH0002_0050OB00138_17F0000_002",
+  "text": "Die für die Anschaffung von diversen Einrichtungsgegenständen (Regale, Schreibtische, Sessel, Türgarderobe, Spiegelschrank), von Büromaterial (Stifte, Textmarker, Schreibblock, Papier, Schere) und Bürogeräten (PC samt Internetprogrammen, Drucker, Kopierer) für ein Hausbetreuungszentrum aufgewendeten Kosten können nicht als Betriebskosten überwälzt werden.",
   "geladen": "2026-11-18"
  },
  "RS0111508": {
@@ -10461,20 +10504,20 @@
   "text": "Überwälzbar sind gemäß § 21 Abs 1 Z 8 MRG alle zur Abgeltung von Entgelts- und Ersatzansprüchen des Hausbesorgers geleisteten Zahlungen, sofern sich diese Ansprüche auf den im HBG geregelten Aufgabenbereich des Hausbesorgers beziehen. Dazu gehören auch die einer besonderen Vereinbarung überlassenen Entlohnungsansprüche des Hausbesorgers nach § 12 HBG für andere Dienstleistungen, die mit dem Hausbetrieb im Zusammenhang stehen (§ 4 Abs 3 HBG). Die Kosten der für solche Dienstleistungen erforderlichen Geräte und Materialien sind zu den überwälzbaren Betriebskosten zu zählen, wenn es sich um nicht besonders ins Gewicht fallende Ausgaben handelt. Anschaffungskosten für teures technisches Gerät oder für Gegenstände, von denen es nicht als üblich angesehen werden kann, daß sie dem Hausbesorger vom Vermieter zur Verfügung gestellt werden, sind daher als Erhaltungsaufwand und nicht als Betriebskosten zu behandeln.",
   "geladen": "2026-11-18"
  },
- "RS0124814": {
-  "id": "JJR_20090414_OGH0002_0050OB00270_08D0000_003",
-  "t": {
-   "T1": "Die Zulässigkeit einer solchen Mischform steht unter der stets zu beachtenden Prämisse, dass die Höchstgrenze für die Überwälzbarkeit als Betriebskosten iSd § 21 MRG in jedem Fall die Angemessenheit der Hausbetreuungskosten bildet."
-  },
-  "text": "Eine Mischform der Hausbetreuung ist zulässig. Diesfalls setzt sich die Betriebskostenposition für Hausbetreuung eben aus mehreren unterschiedlichen Komponenten zusammen (so schon 5 Ob 99/06d, 5 Ob 193/07d).",
-  "geladen": "2026-11-18"
- },
  "RS0124816": {
   "id": "JJR_20090414_OGH0002_0050OB00270_08D0000_005",
   "t": {
    "T1": "Auch Energiekosten, die in den als Arbeitsplatz für Hausbetreuer bereitgestellten Räumlichkeiten auflaufen, und die durch diese Einrichtung verursachten Kommunikationskosten sind nicht überwälzbar."
   },
   "text": "Kosten, die aus der im AschG normierten Pflicht, Arbeitsstätten entsprechend den Vorschriften dieses Bundesgesetzes sowie den dazu erlassenen Verordnungen (zB der AStV) und entsprechend den für sie geltenden behördlichen Vorschreibungen einzurichten und zu betreiben, resultieren, fallen nicht unter § 23 Abs 2 lit a MRG und sind daher nicht überwälzbar.",
+  "geladen": "2026-11-18"
+ },
+ "RS0124814": {
+  "id": "JJR_20090414_OGH0002_0050OB00270_08D0000_003",
+  "t": {
+   "T1": "Die Zulässigkeit einer solchen Mischform steht unter der stets zu beachtenden Prämisse, dass die Höchstgrenze für die Überwälzbarkeit als Betriebskosten iSd § 21 MRG in jedem Fall die Angemessenheit der Hausbetreuungskosten bildet."
+  },
+  "text": "Eine Mischform der Hausbetreuung ist zulässig. Diesfalls setzt sich die Betriebskostenposition für Hausbetreuung eben aus mehreren unterschiedlichen Komponenten zusammen (so schon 5 Ob 99/06d, 5 Ob 193/07d).",
   "geladen": "2026-11-18"
  },
  "RS0069997": {
@@ -10998,6 +11041,24 @@
   "text": "Ein Nachmieter kann einen Antrag auf Übertragung in das Wohnungseigentum nur nach § 15c lit a Z 2 iVm § 15e Abs 1 lit b WGG stellen, das heißt, wenn er auf eine zumindest eigene 10‑jährige Nutzungsdauer verweisen kann.",
   "geladen": "2026-11-18"
  },
+ "RS0112447": {
+  "id": "JJR_19990914_OGH0002_0050OB00238_99G0000_002",
+  "t": {
+   "T1": "Für eine \"Bekanntgabe in Schriftform\" ist es notwendig, dass ein Schriftstück dem Mieter im Sinne des § 862a ABGB zugeht, das heißt, dass dieses in seinen Machtbereich gelangt ist. Erfolgt keine Zusendung per Post, kann von einem Zugang nur dann gesprochen werden, wenn das Schriftstück dem Mieter."
+  },
+  "text": "Für eine \"Bekanntgabe in Schriftform\" ist es notwendig, dass ein Schriftstück dem Mieter im Sinne des § 862a ABGB zugeht, das heißt, dass dieses in seinen Machtbereich gelangt ist. Erfolgt keine Zusendung per Post, kann von einem Zugang nur dann gesprochen werden, wenn das Schriftstück dem Mieter oder einer von ihm bevollmächtigten Person auch ausgehändigt wird.",
+  "geladen": "2026-11-18"
+ },
+ "RS0131094": {
+  "id": "JJR_20160929_OGH0002_0050OB00071_16A0000_001",
+  "text": "Das Schriftlichkeitsgebot des § 16 Abs 4 zweiter Halbsatz MRG verfolgt in erster Linie Informationszwecke. Der Zweck dieser Schutzvorschrift ist es, den Mieter durch eine verbale Umschreibung mit ausreichender Klarheit darüber zu informieren, warum die Wohnung iSd § 16 Abs 4 erster Halbsatz MRG eine überdurchschnittliche Lage aufweist. Dazu genügt aber auch eine nicht unterschriebene Urkunde.",
+  "geladen": "2026-11-18"
+ },
+ "RS0131095": {
+  "id": "JJR_20160929_OGH0002_0050OB00071_16A0000_002",
+  "text": "Dem Schriftformgebot des § 16 Abs 4 zweiter Halbsatz MRG kann daher auch ohne Unterfertigung eines Schriftstücks entsprochen werden. Mit der Übergabe eines Exposés, das auf die einen Lagezuschlag rechtfertigenden maßgeblichen Umstände hinweist, ist das gesetzlich geforderte Schriftformgebot des § 16 Abs 4 zweiter Halbsatz MRG nach seinem dargestellten Zweck auch dann gewahrt, wenn das dem Mieter ausgehändigte Schriftstück nicht vom Vermieter, sondern von einem von diesem mit der Vermittlung der Wohnung beauftragten Immobilienmakler erstellt und übergeben wurde.",
+  "geladen": "2026-11-18"
+ },
  "RS0115345": {
   "id": "JJR_20010607_OGH0002_0020OB00136_01S0000_002",
   "text": "Der Kündigungsschutz an sich, geht durch den Erwerb eines Teils des gemieteten Grundstückes durch den Mieter nicht unter. Es fehlt jeder vernünftige Grund dafür, dass der Mieter durch den Kauf seine Rechtsstellung hinsichtlich der ursprünglich mitgemieteten aber später nicht unterworbenen Grundstücksfläche, welche mit der erworbenen Liegenschaft eine wirtschaftliche Einheit bildet, verschlechtern wollte.",
@@ -11024,42 +11085,6 @@
    "T3": "Der Vermieter hat gemäß § 33 Abs 1 MRG in der Kündigung die Kündigungsgründe kurz anzuführen."
   },
   "text": "Aus der in § 31 Abs 2 MRG normierten Möglichkeit eine (Teilkündigung) Kündigung (aus welchen Gründen immer) einzuschränken oder im Gegenstand zu verändern, ergibt sich für den Vermieter die Zulässigkeit von Teilkündigungen aus welchem Grund immer. Auch die von vornherein als Teilkündigung eingebrachte Aufkündigung ist daher hinsichtlich aller Kündigungsgründe zulässig.",
-  "geladen": "2026-11-18"
- },
- "RS0112447": {
-  "id": "JJR_19990914_OGH0002_0050OB00238_99G0000_002",
-  "t": {
-   "T1": "Für eine \"Bekanntgabe in Schriftform\" ist es notwendig, dass ein Schriftstück dem Mieter im Sinne des § 862a ABGB zugeht, das heißt, dass dieses in seinen Machtbereich gelangt ist. Erfolgt keine Zusendung per Post, kann von einem Zugang nur dann gesprochen werden, wenn das Schriftstück dem Mieter."
-  },
-  "text": "Für eine \"Bekanntgabe in Schriftform\" ist es notwendig, dass ein Schriftstück dem Mieter im Sinne des § 862a ABGB zugeht, das heißt, dass dieses in seinen Machtbereich gelangt ist. Erfolgt keine Zusendung per Post, kann von einem Zugang nur dann gesprochen werden, wenn das Schriftstück dem Mieter oder einer von ihm bevollmächtigten Person auch ausgehändigt wird.",
-  "geladen": "2026-11-18"
- },
- "RS0131095": {
-  "id": "JJR_20160929_OGH0002_0050OB00071_16A0000_002",
-  "text": "Dem Schriftformgebot des § 16 Abs 4 zweiter Halbsatz MRG kann daher auch ohne Unterfertigung eines Schriftstücks entsprochen werden. Mit der Übergabe eines Exposés, das auf die einen Lagezuschlag rechtfertigenden maßgeblichen Umstände hinweist, ist das gesetzlich geforderte Schriftformgebot des § 16 Abs 4 zweiter Halbsatz MRG nach seinem dargestellten Zweck auch dann gewahrt, wenn das dem Mieter ausgehändigte Schriftstück nicht vom Vermieter, sondern von einem von diesem mit der Vermittlung der Wohnung beauftragten Immobilienmakler erstellt und übergeben wurde.",
-  "geladen": "2026-11-18"
- },
- "RS0131094": {
-  "id": "JJR_20160929_OGH0002_0050OB00071_16A0000_001",
-  "text": "Das Schriftlichkeitsgebot des § 16 Abs 4 zweiter Halbsatz MRG verfolgt in erster Linie Informationszwecke. Der Zweck dieser Schutzvorschrift ist es, den Mieter durch eine verbale Umschreibung mit ausreichender Klarheit darüber zu informieren, warum die Wohnung iSd § 16 Abs 4 erster Halbsatz MRG eine überdurchschnittliche Lage aufweist. Dazu genügt aber auch eine nicht unterschriebene Urkunde.",
-  "geladen": "2026-11-18"
- },
- "RS0068994": {
-  "id": "JJR_19730607_OGH0002_0060OB00092_7300000_001",
-  "t": {
-   "T1": "Zur Wahrung der Schriftform ist aber nicht erforderlich, dass die Parteien ein und dieselbe Urkunde unterzeichnen. Es kann die Unterfertigung von Briefen genügen, auch wenn sie nicht gleich lauten, doch muss eine ausdrückliche Erklärung vorliegen, welche die erfolgte Willenseinigung klar und vollständig hervortreten lässt.",
-   "T2": "Zur Wirksamkeit einer solchen schriftlichen Vereinbarung bedarf es der Unterfertigung beider Parteien, denn der vom Gesetzgeber angestrebte Zweck ist nicht die Schaffung einer Beweisurkunde, sondern der Schutz des Mieters, dem die Bedeutung einer solchen Vereinbarung besonders augenscheinlich gemacht werden soll.",
-   "T3": "Hier: Schriftform zu § 23 Abs 1 MG.",
-   "T4": "Eine am Zweck der Formvorschrift orientierte Auslegung führt dahin, die Gültigkeit von dem Umfang des vereinbarten Kündigungsgrundes lediglich einschränkenden Abreden nicht von der Einhaltung der Schriftform abhängig zu machen.",
-   "T5": "Für die Vereinbarung einer bestimmten Tatsache als Kündigungsgrund oder Auflösungsgrund gilt das Erfordernis der Schriftform im Sinne des § 886 ABGB.",
-   "T6": "Hier: Zweck des Schriftlichkeitsgebots in § 29 Abs 1 MRG ist für den Mieter neben der Schaffung einer Beweisurkunde vor allem der Übereilungsschutz.",
-   "T7": "Eine Aussage, dass bei zweiseitig verbindlichen Verträgen, die dem Schriftlichkeitsgebot unterliegen, schlechthin von der Unterschrift einer Partei (sei es auch nur ihres Vertreters) abgesehen werden könne, wenn der Schutzzweck des Formgebotes vornehmlich dem anderen Vertragsteil gilt, enthält 1 Ob 569/94 nicht; sollte sie herauszulesen sein, wäre ihr nicht zu folgen.",
-   "T8": "Voraussetzung aller ausdrücklich vereinbarten durchsetzbaren Befristungen ist die Einhaltung der Schriftform. Demnach muss sich der Endtermin aus einer gemeinsamen, von allen Vertragspartnern unterfertigten Urkunde eindeutig entnehmen lassen, ohne dass auf Auslegungsregeln zurückgegriffen werden muss.",
-   "T9": "Den Anforderungen der Schriftlichkeit ist jedenfalls dort Genüge getan, wo dem von beiden Parteien unterschriebenen Mietvertrag unmittelbar ein Beiblatt angefügt ist, das die besonders vereinbarten Kündigungsgründe enthält, und zwar insbesondere dann, wenn sogar der Mieter das Beiblatt unterfertigt hat.",
-   "T10": "Eine in Form einer einfachen E‑Mail abgegebene Erklärung des Mieters entspricht nicht dem Zweck des Schriftformgebots des § 16 Abs 1 Z 5 MRG. Das Verfassen und Versenden einer einfachen, nicht mit einer qualifizierten elektronischen Signatur iSd § 4 Abs 1 SigG versehenen E-Mail bietet nämlich keinen der eigenhändigen Unterfertigung eines Schriftstücks gleichwertigen Übereilungsschutz, da es an einem Akt fehlt, der die Bedeutung der Vertragserklärung besonders augenscheinlich macht.",
-   "T11": "Hier: § 16 Abs 1 Z 5 MRG."
-  },
-  "text": "Für die Vereinbarung einer bestimmten Tatsache als Kündigungsgrund oder Auflösungsgrund gilt das Erfordernis der Schriftform im Sinne des § 886 ABGB. Zur Wirksamkeit einer solchen schriftlichen Vereinbarung bedarf es der Unterfertigung beider Parteien, denn der vom Gesetzgeber angestrebte Zweck ist nicht die Schaffung einer Beweisurkunde, sondern der Schutz des Mieters, dem die Bedeutung einer solchen Vereinbarung besonders augenscheinlich gemacht werden soll.",
   "geladen": "2026-11-18"
  },
  "RS0131042": {
@@ -11396,6 +11421,11 @@
   "text": "Das Günstigkeitsprinzip des § 21 Abs 1 Z 1 WGG 1979 ist - bezogen auf den Fall einer Preisvereinbarung nach § 15 WGG 1979 - so zu verstehen, dass die Vereinbarung nur dann und insoweit rechtsunwirksam ist, als der Gesamtpreis für die Einräumung von Wohnungseigentum den am Kostendeckungsprinzip orientierten Preisbildungsvorschriften des WGG 1979 widerspricht.",
   "geladen": "2026-11-18"
  },
+ "RS0130415": {
+  "id": "JJR_20151030_OGH0002_0050OB00006_15S0000_003",
+  "text": "Die Verpflichtungserklärung gemäß § 18a Abs 2 MRG kann wirksam auch durch einen mit Prozessvollmacht ausgestatteten Vertreter erfolgen.",
+  "geladen": "2026-11-18"
+ },
  "RS0130414": {
   "id": "JJR_20151030_OGH0002_0050OB00006_15S0000_002",
   "text": "Es steht im Verfahren nach § 18a MRG der Berücksichtigung möglicher Förderungsmittel bei Bestimmung des monatlichen Deckungserfordernisses im Rahmen der vorläufigen Mietzinserhöhung nicht entgegen, dass diese bloß in Aussicht gestellt aber noch nicht verbindlich zugesichert wurden. Anderes gilt allerdings im Verfahren nach § 18b MRG, in dem die Förderung von Sanierungsmaßnahmen durch das Wohnhaussanierungsgesetz Voraussetzung für deren Berücksichtigung als Erhaltungsarbeit ist.",
@@ -11406,19 +11436,14 @@
   "text": "Im Verfahren wegen Erhöhung der Hauptmietzinse gemäß § 37 Abs 1 Z 10 MRG ist vom Gericht nur zu prüfen, ob die gesetzlichen Voraussetzungen im Sinne der §§ 18, 18a, 18b und 19 MRG vorliegen. Allfällige (angeblich) der Durchführung von Erhaltungsarbeiten entgegenstehende privatrechtliche Vereinbarungen sind nicht zu prüfen (Würth/Zingher/Kovanyi, Miet‑ und Wohnrecht23 Band I § 37 MRG Rz 5). [hier: Mietermitbestimmungsstatut]",
   "geladen": "2026-11-18"
  },
- "RS0130415": {
-  "id": "JJR_20151030_OGH0002_0050OB00006_15S0000_003",
-  "text": "Die Verpflichtungserklärung gemäß § 18a Abs 2 MRG kann wirksam auch durch einen mit Prozessvollmacht ausgestatteten Vertreter erfolgen.",
+ "RS0130402": {
+  "id": "JJR_20151030_OGH0002_0050OB00099_15T0000_002",
+  "text": "Die Frage der Witterung hat bei der Beurteilung der Angemessenheit der Mängelbehebungsdauer Berücksichtigung zu finden, rechtfertigt als solche aber die Überschreitung der absoluten, selbst bei umfänglichen und/oder schwierigen Sanierungen nicht überschreitbaren Höchstfrist nicht.",
   "geladen": "2026-11-18"
  },
  "RS0130401": {
   "id": "JJR_20151030_OGH0002_0050OB00099_15T0000_001",
   "text": "Die Verweigerung oder gezielte Verzögerung notwendiger Terminvereinbarungen durch den Mieter ist einer Verweigerung des Zugangs zum Mietobjekt gleichzuhalten, sodass der auf ein solches Verhalten zurückzuführende Zeitverlust sowohl bei der Prüfung der zeitlichen Angemessenheit als auch der absoluten Frist einer Mängelbehebung zu berücksichtigen und zugunsten des Vermieters auszuklammern ist.",
-  "geladen": "2026-11-18"
- },
- "RS0130402": {
-  "id": "JJR_20151030_OGH0002_0050OB00099_15T0000_002",
-  "text": "Die Frage der Witterung hat bei der Beurteilung der Angemessenheit der Mängelbehebungsdauer Berücksichtigung zu finden, rechtfertigt als solche aber die Überschreitung der absoluten, selbst bei umfänglichen und/oder schwierigen Sanierungen nicht überschreitbaren Höchstfrist nicht.",
   "geladen": "2026-11-18"
  },
  "RS0069713": {
@@ -11477,14 +11502,14 @@
   "text": "Werden gegen die gerichtliche Aufkündigung eines Bestandsverhältnisses keine Einwendungen erhoben, wird mit Rechtskraftwirkung für Folgeprozesse nur über den Leistungsbefehl zur Übergabe des Bestandgegenstandes abgesprochen, nicht aber darüber, ob und welche Kündigungsgründe verwirklicht wurden.",
   "geladen": "2026-11-18"
  },
- "RS0070240": {
-  "id": "JJR_19870427_OGH0002_0010OB00566_8700000_006",
-  "text": "Die Mahnung kann nicht durch die Kündigung ersetzt werden.",
-  "geladen": "2026-11-18"
- },
  "RS0070235": {
   "id": "JJR_19870427_OGH0002_0010OB00566_8700000_004",
   "text": "Die Mahnung kann nur dann entfallen, wenn damit ein reiner Formalakt gesetzt würde, so etwa bei unbekanntem Aufenthalt des Mieters oder wenn der Mieter die Leistung ausdrücklich verweigert.",
+  "geladen": "2026-11-18"
+ },
+ "RS0070240": {
+  "id": "JJR_19870427_OGH0002_0010OB00566_8700000_006",
+  "text": "Die Mahnung kann nicht durch die Kündigung ersetzt werden.",
   "geladen": "2026-11-18"
  },
  "RS0069065": {
@@ -11715,20 +11740,6 @@
   "text": "Die Überweisung eines Begehrens vom außerstreitigen ins streitige Verfahren stellt keine strikte Rechtsschutzverweigerung dar; die rekursgerichtliche Bestätigung eines Ausspruches des Erstgerichtes, über einen Antrag sei im streitigen Verfahren zu verhandeln und zu entscheiden, ist unanfechtbar.",
   "geladen": "2026-11-18"
  },
- "RS0107074": {
-  "id": "JJR_19961217_OGH0002_0040OB02357_96P0000_001",
-  "t": {
-   "T1": "In all diesen Fällen würde der günstige Mietzins nur noch zu Lasten des Vermieters verwertet werden, weshalb in diesen Fällen die Anhebung auf einen angemessenen Zins gerechtfertigt ist.",
-   "T2": "Zweck der Regelung des § 12a Abs 3 MRG ist es, zu verhindern, dass durch gesellschaftsrechtliche Möglichkeiten mehrheitlich andere Personen als der bisherige Mieter von einem günstigen Mietrecht zum Nachteil des Vermieters profitieren.",
-   "T3": "Das Mietzinsanhebungsrecht ist ein Ausgleich für den dem Vermieter aufgezwungenen neuen Mieter (Unternehmenserwerber).",
-   "T4": "Hier: Im vorliegenden Fall wurde nicht von der Mieterin (Holding) selbst im Mietobjekt das Unternehmen betrieben, sondern von ihrer 100 %-igen \"Enkeltochter\".",
-   "T5": "Das für die Anwendung des § 12a MRG notwendige Erfordernis, dass das Unternehmen im Bestandobjekt vom Mieter betrieben werden muss, ist auch dadurch erfüllt, dass der Mieter das Bestandobjekt an eine zu 100 % abhängige Gesellschaft im Konzern untervermietet und nur diese das Unternehmen dort betreibt.",
-   "T6": "Tragender Gedanke dafür, dass der Vermieter den Mietzins auf den angemessenen Mietzins anheben kann, ist daher folgender: Der Vermieter soll nicht mehr an einen unangemessen niedrigen Mietzins gebunden bleiben, wenn sein Vertragspartner (Hauptmieter) das in den Mieträumen betriebene Unternehmen nicht mehr selbst auf eigene Rechnung führt und somit kein existenzielles, schützenswertes eigenes Unternehmerinteresse an der Beibehaltung des niedrigen Mietzinses haben kann.",
-   "T7": "Die Bestimmung des § 12a Abs 3 MRG enthält keine Diskriminierung des Erwerbs von Beteiligungen durch EU‑Ausländer. Auch sonst begründet § 12a Abs 3 MRG keine ‑ über das allgemeine Diskriminierungsverbot hinausgehende ‑ Beschränkung von durch den Vertrag garantierten Freiheiten, weil durch das dem Vermieter eingeräumte Recht zur Anhebung des bisherigen Mietzinses auf einen angemessenen ‑ marktkonformen ‑ Betrag keineswegs der Marktzugang erschwert oder weniger attraktiv gemacht wird."
-  },
-  "text": "Tragender Gedanke des Rechtes des Vermieters auf Mietzinserhöhung ist der Übergang von der kriegsbedingten und nachkriegsbedingten Wohnungsbewirtschaftung und Geschäftsraumbewirtschaftung zu einer marktwirtschaftlichen Ordnung des Mietwesens. In bestehende Vertragsverhältnisse wird jedoch nur eingegriffen, wenn die Person des bisherigen Mieters mit demjenigen, der das Unternehmen in den gemieteten Räumen nunmehr auf seine Rechnung betreibt, nicht mehr identisch ist, so dass der ursprüngliche Mieter kein existentielles, schützenswertes eigenes Unternehmerinteresse an der Beibehaltung des niedrigen Mietzinses haben kann. In all diesen Fällen würde der günstige Mietzins nur noch zu Lasten des Vermieters verwertet werden, weshalb in diesen Fällen die Anhebung auf einen angemessenen Zins gerechtfertigt ist (Reich-Rohrwig, Mietzinserhöhung bei Geschäftsraum-Hauptmiete, ecolex spezial, 20 f mwN, 68).",
-  "geladen": "2026-11-18"
- },
  "RS0117533": {
   "id": "JJR_20021217_OGH0002_0050OB00202_02W0000_002",
   "t": {
@@ -11743,6 +11754,20 @@
    "T1": "Reinigung der Dachrinne von Laub, Schutt und Taubenkot."
   },
   "text": "Unter \"Unratabfuhr\" ist in erster Linie die regelmäßige Beseitigung des Hausmülls, der sich gewöhnlich und im Betrieb einer Hauswirtschaft ergibt, zu verstehen. Aber auch sonstige Ablagerungen, die im Lauf der Zeit durch Reinigung des Bodens, des Hofes oder des Kellers entstehen, zählen dazu. Gerümpel, alte Gebrauchsgegenstände, Bauschutt oder Sperrmüll sind nicht ohne weiteres dem Begriff des Unrats zu subsumieren, weil die Kosten der Entfernung solcher Gegenstände grundsätzlich diejenigen Mieter treffen, von denen die Gegenstände herrühren. Nur dann, wenn sich die Herkunft des Gerümpels nicht mehr feststellen lässt, sind die Kosten seiner Wegschaffung als Betriebskosten anzusehen, wenn die Beseitigung im Interesse aller Hausbewohner gelegen ist oder aber die Entfernung, wie etwa bei Dachböden, behördlich angeordnet wird.",
+  "geladen": "2026-11-18"
+ },
+ "RS0107074": {
+  "id": "JJR_19961217_OGH0002_0040OB02357_96P0000_001",
+  "t": {
+   "T1": "In all diesen Fällen würde der günstige Mietzins nur noch zu Lasten des Vermieters verwertet werden, weshalb in diesen Fällen die Anhebung auf einen angemessenen Zins gerechtfertigt ist.",
+   "T2": "Zweck der Regelung des § 12a Abs 3 MRG ist es, zu verhindern, dass durch gesellschaftsrechtliche Möglichkeiten mehrheitlich andere Personen als der bisherige Mieter von einem günstigen Mietrecht zum Nachteil des Vermieters profitieren.",
+   "T3": "Das Mietzinsanhebungsrecht ist ein Ausgleich für den dem Vermieter aufgezwungenen neuen Mieter (Unternehmenserwerber).",
+   "T4": "Hier: Im vorliegenden Fall wurde nicht von der Mieterin (Holding) selbst im Mietobjekt das Unternehmen betrieben, sondern von ihrer 100 %-igen \"Enkeltochter\".",
+   "T5": "Das für die Anwendung des § 12a MRG notwendige Erfordernis, dass das Unternehmen im Bestandobjekt vom Mieter betrieben werden muss, ist auch dadurch erfüllt, dass der Mieter das Bestandobjekt an eine zu 100 % abhängige Gesellschaft im Konzern untervermietet und nur diese das Unternehmen dort betreibt.",
+   "T6": "Tragender Gedanke dafür, dass der Vermieter den Mietzins auf den angemessenen Mietzins anheben kann, ist daher folgender: Der Vermieter soll nicht mehr an einen unangemessen niedrigen Mietzins gebunden bleiben, wenn sein Vertragspartner (Hauptmieter) das in den Mieträumen betriebene Unternehmen nicht mehr selbst auf eigene Rechnung führt und somit kein existenzielles, schützenswertes eigenes Unternehmerinteresse an der Beibehaltung des niedrigen Mietzinses haben kann.",
+   "T7": "Die Bestimmung des § 12a Abs 3 MRG enthält keine Diskriminierung des Erwerbs von Beteiligungen durch EU‑Ausländer. Auch sonst begründet § 12a Abs 3 MRG keine ‑ über das allgemeine Diskriminierungsverbot hinausgehende ‑ Beschränkung von durch den Vertrag garantierten Freiheiten, weil durch das dem Vermieter eingeräumte Recht zur Anhebung des bisherigen Mietzinses auf einen angemessenen ‑ marktkonformen ‑ Betrag keineswegs der Marktzugang erschwert oder weniger attraktiv gemacht wird."
+  },
+  "text": "Tragender Gedanke des Rechtes des Vermieters auf Mietzinserhöhung ist der Übergang von der kriegsbedingten und nachkriegsbedingten Wohnungsbewirtschaftung und Geschäftsraumbewirtschaftung zu einer marktwirtschaftlichen Ordnung des Mietwesens. In bestehende Vertragsverhältnisse wird jedoch nur eingegriffen, wenn die Person des bisherigen Mieters mit demjenigen, der das Unternehmen in den gemieteten Räumen nunmehr auf seine Rechnung betreibt, nicht mehr identisch ist, so dass der ursprüngliche Mieter kein existentielles, schützenswertes eigenes Unternehmerinteresse an der Beibehaltung des niedrigen Mietzinses haben kann. In all diesen Fällen würde der günstige Mietzins nur noch zu Lasten des Vermieters verwertet werden, weshalb in diesen Fällen die Anhebung auf einen angemessenen Zins gerechtfertigt ist (Reich-Rohrwig, Mietzinserhöhung bei Geschäftsraum-Hauptmiete, ecolex spezial, 20 f mwN, 68).",
   "geladen": "2026-11-18"
  },
  "RS0034990": {
@@ -12172,16 +12197,6 @@
    "T2": "Hier: Beginn der Vorschussgewährung nach § 8 UVG."
   },
   "text": "Rechtzeitigkeit im Sinne des § 40 Abs 1 MRG ist gewahrt, wenn der an das unzuständige Gericht gerichtet (rechtzeitig verbesserte) und sodann gemäß § 44 JN an das zuständige Bezirksgericht überwiesene Antrag innerhalb von vierzehn Tagen ab Wirksamkeit der Zustellung der Entscheidung der Schlichtungsstelle zur Post gegeben worden ist.",
-  "geladen": "2026-11-18"
- },
- "RS0124342": {
-  "id": "JJR_20080924_OGH0002_0070OB00181_08F0000_001",
-  "t": {
-   "T1": "Das Schriftformerfordernis des § 16 Abs 1 Z 5 MRG dient vorrangig dem Übereilungsschutz des Mieters, aber auch der Beweissicherung.",
-   "T2": "Eine in Form einer einfachen E-Mail (ohne qualifizierte elektronische Signatur gemäß § 4 Abs 1 SigG) abgegebene Erklärung des Mieters erfüllt das Schriftlichkeitsgebot des § 16 Abs 1 Z 5 MRG nicht.",
-   "T3": "Hier: Schriftform nach § 156a Abs 2 IO: An eine solch qualifizierte Mahnung werden hohe Anforderungen gestellt, da der Normzweck darin besteht, den Schuldner eindringlich auf die drohenden schweren Folgen seines Verzugs hinzuweisen."
-  },
-  "text": "Zur Erfüllung des Formerfordernisses der Schriftlichkeit (das wohl in erster Linie dem Übereilungsschutz des Mieters, aber auch der Beweissicherung dient) ist die Unterschrift beider Vertragsteile auf der Vertragsurkunde (oder die Unterfertigung der Vertragsurkunde nur durch eine Partei mit schriftlicher Zustimmungserklärung der anderen) notwendig. Eine bloß konkludente Zustimmung des anderen Vertragspartners zu einer nur von einer Partei (hier: vom Mieter) unterfertigten Mietzinserhöhungsvereinbarung genügt daher nicht.",
   "geladen": "2026-11-18"
  },
  "RS0069681": {
@@ -12936,11 +12951,6 @@
   "text": "Die Vereinbarung in einem unbefristeten Mietvertrag, dass die Mieterin - entgegen der dispositiven Regelung des § 1109 ABGB - den Mietgegenstand neu ausgemalt und mit frisch versiegelten Böden zurückzustellen hat, ist auch im Vollanwendungsbereich des MRG zulässig.",
   "geladen": "2026-11-18"
  },
- "RS0127698": {
-  "id": "JJR_20120227_OGH0002_0020OB00215_10X0000_013",
-  "text": "Das Ausmalen eines Bestandobjekts oder die Wiederherstellung von Oberflächenbelägen als Maßnahmen einer Endrenovierung fallen weder im Vollanwendungsbereich, noch im Teil- und Nichtanwendungsbereich des MRG in die Erhaltungspflicht des Vermieters, sodass die Übertragung dieser Pflichten keinen Gewährleistungsausschluss bewirkt (§ 9 KSchG). In allen drei Anwendungsbereichen des MRG liegt somit bei Verbrauchergeschäften ebenso wie bei Verträgen zwischen Verbrauchern kein Hindernis zur Übertragung von „Endrenovierungspflichten“ auf den Mieter vor. Eine „Endrenovierungspflichten“ des Mieters vorsehende Klausel in Allgemeinen Geschäftsbedingungen unterliegt aber der Inhaltskontrolle nach § 879 Abs 3 ABGB.",
-  "geladen": "2026-11-18"
- },
  "RS0127697": {
   "id": "JJR_20120227_OGH0002_0020OB00215_10X0000_012",
   "t": {
@@ -12949,14 +12959,19 @@
   "text": "Eine Klausel in Allgemeinen Geschäftsbedingungen bzw Vertragsformblättern und Textbausteinen, wonach die vorhandenen Versorgungsleitungen nur in einem solchen Umfang in Anspruch genommen werden dürfen, dass keine Überlastung eintritt, erweckt bei „kundenfeindlichster“ Auslegung den Eindruck, dass sich der Mieter eben mit den „vorhandenen“ Versorgungsleitungen abfinden muss, selbst wenn diese schadhaft oder so veraltet wären, dass sie den ‑ zumindest bei einer Wohnungsmiete im Regelfall geschuldeten ‑ üblichen Gebrauch des Bestandobjekts nicht gewährleisten würden und lässt überdies die Deutung zu, dass dem Mieter die ihm in Form des Zinsminderungsrechts zur Verfügung stehenden Gewährleistungsrechte genommen werden sollen, und zwar gleichgültig, ob es sich um eine schon bei Übergabe vorhandene oder erst nach der Übergabe (auch durch Vernachlässigung der geschuldeten Erhaltungspflicht) eingetretene Gebrauchsbeeinträchtigung handelt. Diese Klausel verstößt daher gegen die zwingende gesetzliche Bestimmung des § 1096 Abs 1 zweiter und dritter Satz ABGB, weshalb sie im Vollanwendungsbereich wie im Teilanwendungsbereich des MRG, bei Verbrauchergeschäften iSd § 1 KSchG ebenso wie bei Geschäften zwischen Verbrauchern, unzulässig ist.",
   "geladen": "2026-11-18"
  },
- "RS0127700": {
-  "id": "JJR_20120227_OGH0002_0020OB00215_10X0000_015",
-  "text": "Sowohl im Vollausnahmebereich, als auch im Teil‑ und im Nichtanwendungsbereich des MRG sind Malerei‑, Tapezier‑, Fußbodenbelags‑ und Verfliesungsarbeiten idR als nicht anzeige‑ und genehmigungspflichtige unwesentliche Veränderungen zu qualifizieren.",
-  "geladen": "2026-11-18"
- },
  "RS0127699": {
   "id": "JJR_20120227_OGH0002_0020OB00215_10X0000_014",
   "text": "Bei bloß gewöhnlicher Abnutzung ist der Mieter grundsätzlich nicht verpflichtet, ein Bestandobjekt neu ausgemalt oder mit abgeschliffenen und neu versiegelten Holzböden zurückzustellen.",
+  "geladen": "2026-11-18"
+ },
+ "RS0127698": {
+  "id": "JJR_20120227_OGH0002_0020OB00215_10X0000_013",
+  "text": "Das Ausmalen eines Bestandobjekts oder die Wiederherstellung von Oberflächenbelägen als Maßnahmen einer Endrenovierung fallen weder im Vollanwendungsbereich, noch im Teil- und Nichtanwendungsbereich des MRG in die Erhaltungspflicht des Vermieters, sodass die Übertragung dieser Pflichten keinen Gewährleistungsausschluss bewirkt (§ 9 KSchG). In allen drei Anwendungsbereichen des MRG liegt somit bei Verbrauchergeschäften ebenso wie bei Verträgen zwischen Verbrauchern kein Hindernis zur Übertragung von „Endrenovierungspflichten“ auf den Mieter vor. Eine „Endrenovierungspflichten“ des Mieters vorsehende Klausel in Allgemeinen Geschäftsbedingungen unterliegt aber der Inhaltskontrolle nach § 879 Abs 3 ABGB.",
+  "geladen": "2026-11-18"
+ },
+ "RS0127700": {
+  "id": "JJR_20120227_OGH0002_0020OB00215_10X0000_015",
+  "text": "Sowohl im Vollausnahmebereich, als auch im Teil‑ und im Nichtanwendungsbereich des MRG sind Malerei‑, Tapezier‑, Fußbodenbelags‑ und Verfliesungsarbeiten idR als nicht anzeige‑ und genehmigungspflichtige unwesentliche Veränderungen zu qualifizieren.",
   "geladen": "2026-11-18"
  },
  "RS0116140": {
@@ -13013,14 +13028,14 @@
   "text": "Im Verfahren auf Beseitigung eines Mehrheitsbeschlusses führt das passive Verhalten der übrigen Mit‑ und Wohnungseigentümer nach Billigkeitserwägungen zu deren Kostenersatzpflicht.",
   "geladen": "2026-11-18"
  },
- "RS0127708": {
-  "id": "JJR_20111213_OGH0002_0050OB00117_11H0000_002",
-  "text": "Der Berechnung des zulässigen Entgelts sind neben den „eigentlichen“ Baukosten auch die „sonstigen Kosten“ des § 13 Abs 2 Z 3 WGG zugrunde zu legen. Unter diesem Aspekt ist eine behauptete Doppelverrechnung durch pauschal in Rechnung gestellte Bauverwaltungskosten, Planungskosten und Kosten örtlicher Bauaufsicht mit den Baukosten beachtlich. § 4 Abs 1 ERVO 1994 regelt nämlich in Ausführung des § 13 WGG, dass derartige Kosten (nur) insoweit zugrunde zu legen sind, als sie nicht schon bei den in §§ 1 bis 3 ERVO aufgezählten Kosten (etwa Baukosten) Berücksichtigung fanden. Technische Eigenleistungen (§ 4 Abs 5 Z 1 ERVO 1994) dürfen (nur) soweit der Entgeltbildung zu Grunde gelegt werden, als sie nicht durch Bauverwaltungskosten (§ 4 Abs 3 ERVO 1994) abgegolten sind.",
-  "geladen": "2026-11-18"
- },
  "RS0127707": {
   "id": "JJR_20111213_OGH0002_0050OB00117_11H0000_001",
   "text": "Ein Anspruch auf Legung von Einzelrechnungen und deren Überprüfbarkeit auf ihre Angemessenheit besteht nach dem Wesen eines Generalunternehmervertrags nicht, sodass nur qualitative und quantitative Minderleistungen im Verhältnis zum Leistungsverzeichnis eingewendet werden können.",
+  "geladen": "2026-11-18"
+ },
+ "RS0127708": {
+  "id": "JJR_20111213_OGH0002_0050OB00117_11H0000_002",
+  "text": "Der Berechnung des zulässigen Entgelts sind neben den „eigentlichen“ Baukosten auch die „sonstigen Kosten“ des § 13 Abs 2 Z 3 WGG zugrunde zu legen. Unter diesem Aspekt ist eine behauptete Doppelverrechnung durch pauschal in Rechnung gestellte Bauverwaltungskosten, Planungskosten und Kosten örtlicher Bauaufsicht mit den Baukosten beachtlich. § 4 Abs 1 ERVO 1994 regelt nämlich in Ausführung des § 13 WGG, dass derartige Kosten (nur) insoweit zugrunde zu legen sind, als sie nicht schon bei den in §§ 1 bis 3 ERVO aufgezählten Kosten (etwa Baukosten) Berücksichtigung fanden. Technische Eigenleistungen (§ 4 Abs 5 Z 1 ERVO 1994) dürfen (nur) soweit der Entgeltbildung zu Grunde gelegt werden, als sie nicht durch Bauverwaltungskosten (§ 4 Abs 3 ERVO 1994) abgegolten sind.",
   "geladen": "2026-11-18"
  },
  "RS0125911": {
@@ -13527,17 +13542,17 @@
   "text": "Obgleich für die Beherbergung von Fremden die nur vorübergehende Überlassung von Wohnräumen, oft in Verbindung mit bestimmten Dienstleistungen (wie Wartung und Reinigung der Räume und dergleichen), typisch ist, gibt es aber doch Zweige der Fremdenbeherbergung, in denen eine längere Dauer des Mietverhältnisses die Regel bildet. Dass das Mietverhältnis längere Zeit dauert und der Mietzins monatlich entrichtet wird, schließt also eine Anwendung des § 1 Abs 2 Z 1 MRG (früher: § 1 Abs 2 Z 3 MG) nicht von vornherein aus; wesentlich ist, dass die Vermietung im Betrieb des Fremdenbeherbergungsgewerbes erfolgt und die vermieteten Räume zu einem solchen Gewerbebetrieb gehören.",
   "geladen": "2026-11-18"
  },
+ "RS0069618": {
+  "id": "JJR_19891205_OGH0002_0040OB00606_8900000_004",
+  "text": "Die Benützung auf Grund eines Beherbergungsvertrages ist aber bei der Begründung eines Mietverhältnisses über Räume, die - auch für den Mieter klar erkennbar - zu einem Beherbergungsbetrieb gehören und einer mit dem Beherbergungszweck dieses Unternehmens in Einklang stehenden Nutzung zugeführt werden sollen, zu vermuten.",
+  "geladen": "2026-11-18"
+ },
  "RS0069631": {
   "id": "JJR_19891205_OGH0002_0040OB00606_8900000_007",
   "t": {
    "T1": "Die Frage, ob ein Mietobjekt im Rahmen des Betriebs eines Beherbergungsunternehmens vermietet wurde, lässt sich nur unter Bedachtnahme auf alle Umstände des Einzelfalls beantworten."
   },
   "text": "Ob eine Wohnung im Einzelfall tatsächlich \"im Rahmen des Betriebes eines Beherbergungsunternehmens\" vermietet worden ist, ist keine reine Beweisfrage, sondern im Wege einer rechtlichen Schlußfolgerung aus dem im einzelnen festzustellenden tatsächlichen Geschehen zu beantworten.",
-  "geladen": "2026-11-18"
- },
- "RS0069618": {
-  "id": "JJR_19891205_OGH0002_0040OB00606_8900000_004",
-  "text": "Die Benützung auf Grund eines Beherbergungsvertrages ist aber bei der Begründung eines Mietverhältnisses über Räume, die - auch für den Mieter klar erkennbar - zu einem Beherbergungsbetrieb gehören und einer mit dem Beherbergungszweck dieses Unternehmens in Einklang stehenden Nutzung zugeführt werden sollen, zu vermuten.",
   "geladen": "2026-11-18"
  },
  "RS0115002": {
@@ -13824,14 +13839,14 @@
   "text": "Zwar kommt der Eigentümergemeinschaft iSd § 4 Abs 1 WEG auch im Altmietverhältnis keine Vermieterposition zu, jedoch ist Vertragspartner hinsichtlich der Aufwendungen nach § 21 Abs 1 MRG die Eigentümergemeinschaft, nicht aber der einzelne Wohnungseigentümer. „Vom Vermieter aufgewendete Kosten“ iSd § 21 Abs 1 MRG sind notwendigerweise die von der Eigentümergemeinschaft als Wohnungseigentümergesamtheit aufgewendeten Kosten für den Betrieb des Hauses insoweit und in jenem Ausmaß, als sie auf den Mieter des einzelnen Wohnungseigentümers nach den allein maßgeblichen Bestimmungen des MRG überwälzt werden dürfen. Auch der einzelne Wohnungseigentümer ist Teil der Eigentümergemeinschaft und wird von dieser in Verwaltungsangelegenheiten repräsentiert. Jedenfalls für „Altmietverträge“, also solche, die vor Begründung von Wohnungseigentum geschlossen wurden, gilt im Hinblick auf die Bestimmung des § 4 Abs 3 WEG, dass die Betriebskosten nicht erst dann den einzelnen Wohnungseigentümern als „aufgewendet“ iSd § 21 Abs 1 MRG zuzurechnen sind, wenn sie von der Eigentümergemeinschaft auf jene überbunden werden. Ein neuer Fristenlauf für die Präklusion nach § 21 Abs 3 4. Satz MRG wird durch eine solche Überbindung nicht in Gang gesetzt.",
   "geladen": "2026-11-18"
  },
- "RS0126358": {
-  "id": "JJR_20101021_OGH0002_0020OB00050_10G0000_001",
-  "text": "Auch Optionsvereinbarungen können nicht zur Umgehung gesetzlicher Mietzinsbildungsvorschriften benutzt werden.",
-  "geladen": "2026-11-18"
- },
  "RS0126359": {
   "id": "JJR_20101021_OGH0002_0020OB00050_10G0000_002",
   "text": "Entspricht der vereinbarte Mietzins nicht dem gesetzmäßigen Mietzins, besteht insoferne Teilnichtigkeit.",
+  "geladen": "2026-11-18"
+ },
+ "RS0126358": {
+  "id": "JJR_20101021_OGH0002_0020OB00050_10G0000_001",
+  "text": "Auch Optionsvereinbarungen können nicht zur Umgehung gesetzlicher Mietzinsbildungsvorschriften benutzt werden.",
   "geladen": "2026-11-18"
  },
  "RS0126362": {
@@ -13853,14 +13868,14 @@
   "text": "Für die schriftliche Anzeige des Ersatzanspruches des Bestandnehmers reicht ein mit Telefax übermitteltes Schreiben, das nur den mit Maschinschrift geschriebenen Namen des Absenders enthält, nicht aus.",
   "geladen": "2026-11-18"
  },
- "RS0126243": {
-  "id": "JJR_20100923_OGH0002_0050OB00167_10K0000_001",
-  "text": "Es stellt keinen Verstoß gegen § 36 Abs 3 und 4 AußStrG dar, wenn das Tatsachenvorbringen die Behauptung enthalten hat, Räumlichkeiten seien „mitgemietet“ worden, und das Gericht daher die Umstände der Einräumung des Besitzes an diesen Räumlichkeiten beziehungsweise die Frage des Rechtsgrundes der Überlassung dieser Räumlichkeiten für aufklärungsbedürftig erachtete.",
-  "geladen": "2026-11-18"
- },
  "RS0126245": {
   "id": "JJR_20100923_OGH0002_0050OB00167_10K0000_003",
   "text": "Gegenstand des Verfahrens nach §§ 9, 37 Abs 1 Z 6 MRG ist die Prüfung aller positiven und negativen Voraussetzungen des § 9 MRG, die für eine Antragsstattgebung vorliegen müssen. Die Nichteinhaltung von Voraussetzungen des § 9 Abs 1 MRG kann daher nicht durch dem Spruch angefügte Auflagen oder Bedingungen beseitigt werden.",
+  "geladen": "2026-11-18"
+ },
+ "RS0126243": {
+  "id": "JJR_20100923_OGH0002_0050OB00167_10K0000_001",
+  "text": "Es stellt keinen Verstoß gegen § 36 Abs 3 und 4 AußStrG dar, wenn das Tatsachenvorbringen die Behauptung enthalten hat, Räumlichkeiten seien „mitgemietet“ worden, und das Gericht daher die Umstände der Einräumung des Besitzes an diesen Räumlichkeiten beziehungsweise die Frage des Rechtsgrundes der Überlassung dieser Räumlichkeiten für aufklärungsbedürftig erachtete.",
   "geladen": "2026-11-18"
  },
  "RS0069771": {
@@ -13884,11 +13899,6 @@
   "text": "Die eigentliche (volle) Mietzinserhöhung setzt nach dem Wortlaut des § 18 Abs 1 Z 6 und 7 MRG idF vor dem 3.WÄG voraus, dass das sogenannte monatliche Deckungserfordernis größer ist als die anrechenbaren monatlichen Hauptmietzinse (fiktiven Kategoriemietzinse) aller vermietbaren Mietgegenstände des Hauses, gleichgültig, ob diese vermietet sind, anders verwertet werden oder leer stehen. Darüberhinaus ergibt sich aus dem Einleitungssatz des § 18 Abs 1 MRG, dass auch die mögliche Deckung des monatlichen Deckungserfordernisses in den künftigen Hauptmietzinsen (die ja bei zulässig vereinbarten angemessenen Mietzinsen viel höher sein könnten als die \"anrechenbaren\") einer Mietzinserhöhung entgegensteht. Allfällige höhere Einnahmen nach einem bloß möglichen späteren Dachbodenausbau sind bei der Deckungsprüfung im Sinne des Einleitungssatzes des § 18 Abs 1 MRG nicht anzusetzen; für die Entscheidung maßgeblich sind insoweit die tatsächlichen Verhältnisse.",
   "geladen": "2026-11-18"
  },
- "RS0112054": {
-  "id": "JJR_19990526_OGH0002_0050OB00126_99M0000_003",
-  "text": "Zahlungen der Ersätze an den Hausbesorger gemäß § 17 Abs 2 HBG durch den Hauseigentümer sind Betriebskosten gemäß §§ 21 Abs 1 Z 8, 23 MRG. Sie sind daher in die Betriebskostenabrechnung aufzunehmen, die Belege hiefür sind den Mietern in der im Gesetz vorgesehenen Weise zugänglich zu machen und gegen Kostenersatz davon Ablichtungen für die Mieter herzustellen. Die von den Vertretern dem Hausbesorger ausgestellten Bestätigungen sind, weil sie rechtlich gesehen keine unmittelbare Zahlungspflicht des Hauseigentümers bewirken, hingegen nicht Teil der Belege der Betriebskostenabrechnung.",
-  "geladen": "2026-11-18"
- },
  "RS0112052": {
   "id": "JJR_19990526_OGH0002_0050OB00126_99M0000_001",
   "t": {
@@ -13896,6 +13906,11 @@
    "T2": "Materialkostenersatz ist kein Bestandteil des Entgelts (§ 8 letzter Satz HbG). Dasselbe gilt für das Lichtpauschale als Sachbezug."
   },
   "text": "Ersätze im Sinn des § 23 Abs 1 Z 1 MRG sind auch die als Ersatz konstruierten Entgelte des Vertreters bei Krankheit, Unfall und Urlaub des Hausbesorgers gemäß § 17 Abs 2 HBG.",
+  "geladen": "2026-11-18"
+ },
+ "RS0112054": {
+  "id": "JJR_19990526_OGH0002_0050OB00126_99M0000_003",
+  "text": "Zahlungen der Ersätze an den Hausbesorger gemäß § 17 Abs 2 HBG durch den Hauseigentümer sind Betriebskosten gemäß §§ 21 Abs 1 Z 8, 23 MRG. Sie sind daher in die Betriebskostenabrechnung aufzunehmen, die Belege hiefür sind den Mietern in der im Gesetz vorgesehenen Weise zugänglich zu machen und gegen Kostenersatz davon Ablichtungen für die Mieter herzustellen. Die von den Vertretern dem Hausbesorger ausgestellten Bestätigungen sind, weil sie rechtlich gesehen keine unmittelbare Zahlungspflicht des Hauseigentümers bewirken, hingegen nicht Teil der Belege der Betriebskostenabrechnung.",
   "geladen": "2026-11-18"
  },
  "RS0126241": {
@@ -14198,6 +14213,11 @@
   "text": "Gemäß § 16 Abs 3 MRG richtet sich die Ausstattungskategorie einer Wohnung nach deren Ausstattungszustand im Zeitpunkt des Abschlusses des Mietvertrages. Dieser Urkategorie ändert sich durch bloße Renovierungsmaßnahmen während der Dauer dieses Mietverhältnisses nicht, würde also nach rechtsdogmatischen Grundsätzen auch dann weitergelten, wenn ein Mieter kraft Gesetzes oder mit Zustimmung des Vermieters - im Wege der Vertragsübernahme - in den bestehenden Mietvertrag eintritt und auf diese Weise eine Wohnung mit objektiv höherwertigen Kategoriemerkmalen erhält. Diese dem allgemeinen Privatrecht entnommene Regel lässt sich freilich nicht generell auf den diffizilen Interessenausgleich im Bereich des Mieterschutzes übertragen. Der Gesetzgeber selbst hat Ausnahmen im MRG geschaffen, indem er etwa anordnete, dass beim Wohnungstausch (§ 13 Abs 3 Satz 2 MRG), beim Ermäßigungsbegehren des Hauptmieters (§ 44 Abs 2 Z 2 MRG) und beim Eintritt in einen bestehenden Mietvertrag gemäß § 46 Abs 2 MRG nachträgliche Änderungen der Ausstattungskategorie zu berücksichtigen sind. Unstrittig dabei ist, dass es sich beispielsweise beim Wohnungstausch um eine Vertragsübernahme handelt, die dem neuen Mieter die gesamte Rechtsposition des bisherigen Mieters verschafft. Die Bestimmung des § 16 Abs 3 MRG stellt nicht allein auf die formelle Beibehaltung beziehungsweise Änderung der Vertragskonstruktion ab, es ist vielmehr nach objektiven, allen Hauptmietern des Hauses einsichtigen Kriterien zu beurteilen, ob Veränderungen eines Mietverhältnisses so wesentlich sind, dass im Sinne des § 16 Abs 3 MRG vom Abschluss eines neuen Mietvertrages gesprochen werden kann.",
   "geladen": "2026-11-18"
  },
+ "RS0125899": {
+  "id": "JJR_20100325_OGH0002_0050OB00253_09F0000_001",
+  "text": "Für die Bestimmung der Kategorie nach § 20 Abs 1 Z 1 lit c MRG kommt es nicht auf den Zeitpunkt der Wohnungseigentumsbegründung an, sondern auf den Zeitpunkt der Begründung des aktuell maßgeblichen Dauerzustands, also den Abschluss des laufenden Mietvertrags oder den Beginn der Nutzung durch den Eigentümer.",
+  "geladen": "2026-11-18"
+ },
  "RS0125901": {
   "id": "JJR_20100325_OGH0002_0050OB00253_09F0000_003",
   "text": "Bei der Beurteilung, ob die Höhe der zu erwartenden tatsächlichen Hauptmietzinseinnahmen des projektierten Verteilungszeitraums nach § 18 Abs 1 erster Satz MRG einer Erhöhung der Hauptmietzinse entgegensteht, kommt es nicht darauf an, ob die Vermieter über ihre Einnahmen bei wirtschaftlicher Betrachtung frei verfügen können, oder ob sie damit Kredite für früher durchgeführte Verbesserungsarbeiten zurückzahlen.",
@@ -14206,11 +14226,6 @@
  "RS0125900": {
   "id": "JJR_20100325_OGH0002_0050OB00253_09F0000_002",
   "text": "Nur dann, wenn die Kosten einer Erhaltungsarbeit (die nicht mit dem Deckungserfordernis nach § 18 Abs 1 Z 1 ff zu verwechseln sind) inklusive Finanzierungskosten in der summierten Mietzinsreserve der letzten zehn Kalenderjahre und in den während des Verteilungszeitraums zu erwartenden Hauptmietzinseinnahmen keine Deckung finden, ist eine Erhöhung des Hauptmietzinses zulässig. Die „künftigen Hauptmietzinse“ im Sinn des § 18 Abs 1 1. Satz MRG sind nicht die „anrechenbaren“ fiktiven Beträge nach Z 6 leg cit, sondern die während des Verteilungszeitraums tatsächlich real zu erwartenden Hauptmietzinse.",
-  "geladen": "2026-11-18"
- },
- "RS0125899": {
-  "id": "JJR_20100325_OGH0002_0050OB00253_09F0000_001",
-  "text": "Für die Bestimmung der Kategorie nach § 20 Abs 1 Z 1 lit c MRG kommt es nicht auf den Zeitpunkt der Wohnungseigentumsbegründung an, sondern auf den Zeitpunkt der Begründung des aktuell maßgeblichen Dauerzustands, also den Abschluss des laufenden Mietvertrags oder den Beginn der Nutzung durch den Eigentümer.",
   "geladen": "2026-11-18"
  },
  "RS0070018": {
@@ -14231,14 +14246,14 @@
   "text": "Darüber, welchen Anteil an dem Gesamterfordernis ein Miteigentümer des Hauses im Verhältnis zu den anderen Miteigentümern des Hauses zu tragen hat, sagt die Entscheidung nach §§ 18 f MRG nichts aus. Dieser Anteil richtet sich daher bei Fehlen einer abweichenden Vereinbarung zwischen den Miteigentümern solange auch nicht an einer Wohnung des Hauses Wohnungseigentum grundbücherlich begründet wurde, nach § 839 Satz 1 ABGB.",
   "geladen": "2026-11-18"
  },
- "RS0125841": {
-  "id": "JJR_20100325_OGH0002_0050OB00055_10I0000_002",
-  "text": "Mit dem letzten Halbsatz des § 49d Abs 3 MRG ist klargestellt, dass ein „Verlangen“, wie es bisher der gesetzlichen Terminologie entsprach, nun automatisch als „Anhebungsbegehren“ iSd neuen § 45 MRG zu qualifizieren ist, es also keines neuerlichen Anhebungsbegehrens bedarf.",
-  "geladen": "2026-11-18"
- },
  "RS0125840": {
   "id": "JJR_20100325_OGH0002_0050OB00055_10I0000_001",
   "text": "Eine, wenn auch seinerzeit berechtigte Erhöhung des Hauptmietzinses gemäß § 45 MRG in der Fassung der MRN 2001 (allenfalls gemäß § 45 MRG in der Fassung des 3. WÄG in Verbindung mit § 49d Abs 3 MRG) verliert ihre gesetzliche Grundlage, wenn der Abbruch des Gebäudes bewilligt oder behördlich aufgetragen wird. Trotz einer seinerzeit zulässigen Anhebung des Hauptmietzinses erlischt die Berechtigung, die Erhöhung weiterhin zu verlangen, mit Bewirkung einer solchen Abbruchsbewilligung.",
+  "geladen": "2026-11-18"
+ },
+ "RS0125841": {
+  "id": "JJR_20100325_OGH0002_0050OB00055_10I0000_002",
+  "text": "Mit dem letzten Halbsatz des § 49d Abs 3 MRG ist klargestellt, dass ein „Verlangen“, wie es bisher der gesetzlichen Terminologie entsprach, nun automatisch als „Anhebungsbegehren“ iSd neuen § 45 MRG zu qualifizieren ist, es also keines neuerlichen Anhebungsbegehrens bedarf.",
   "geladen": "2026-11-18"
  },
  "RS0126083": {
@@ -15577,11 +15592,6 @@
   "text": "Die Wirksamkeit einer bedingten Zinsanpassungsklausel ist nach den im Zeitpunkt des Eintritts der Bedingung geltenden Vorschriften zu beurteilen.",
   "geladen": "2026-11-18"
  },
- "RS0127143": {
-  "id": "JJR_20080124_OGH0002_0020OB00245_07D0000_001",
-  "text": "Mit dem allgemein gehaltenen Vorbringen des Mieters, ihm drohe für den Fall einer Klagsstattgebung die Obdachlosigkeit, wird kein konkreter wichtiger Grund für eine Verlängerung der Räumungsfrist iSd § 34 Abs 1 MRG geltend gemacht.",
-  "geladen": "2026-11-18"
- },
  "RS0070761": {
   "id": "JJR_19891214_OGH0002_0070OB00691_8900000_001",
   "t": {
@@ -15590,6 +15600,11 @@
    "T3": "Den Anforderungen der Schriftlichkeit ist jedenfalls dort Genüge getan, wo dem von beiden Parteien unterschriebenen Mietvertrag unmittelbar ein Beiblatt angefügt ist, das die besonders vereinbarten Kündigungsgründe enthält, und zwar insbesondere dann, wenn sogar der Mieter das Beiblatt unterfertigt hat."
   },
   "text": "Der Zweck des Erfordernisses der Schriftlichkeit nach § 30 Abs 2 Z 13 MRG besteht für den Mieter darin, ihm die Bedeutung einer solchen Vereinbarung besonders augenscheinlich zu machen und ihn vor einer Übervorteilung zu schützen.",
+  "geladen": "2026-11-18"
+ },
+ "RS0127143": {
+  "id": "JJR_20080124_OGH0002_0020OB00245_07D0000_001",
+  "text": "Mit dem allgemein gehaltenen Vorbringen des Mieters, ihm drohe für den Fall einer Klagsstattgebung die Obdachlosigkeit, wird kein konkreter wichtiger Grund für eine Verlängerung der Räumungsfrist iSd § 34 Abs 1 MRG geltend gemacht.",
   "geladen": "2026-11-18"
  },
  "RS0102749": {
@@ -16070,16 +16085,6 @@
    "T4": "Die bloße Kenntnisnahme der Unternehmensübertragung durch den Vermieter ist jedenfalls noch keine konkludente Zustimmung zu einer Mietvertragsübernahme oder einem Vertragsbeitritt."
   },
   "text": "Eine schrittweise Mietzinsanhebung setzt voraus, dass es weder bei der Unternehmensveräußerung noch später (losgelöst von einer Mietzinserhöhung nach § 46a Abs 5 MRG) zu einem Eintritt des Unternehmenserwerbers in den Hauptmietvertrag gekommen ist (gespaltenes Mietverhältnis). Dass für eine solche Vertragsüberbindung ein konkludent erklärtes Einverständnis des Vermieters genügt, ergibt sich aus allgemeinen Vertragsgrundsätzen.",
-  "geladen": "2026-11-18"
- },
- "RS0111097": {
-  "id": "JJR_19981124_OGH0002_0050OB00304_98M0000_001",
-  "t": {
-   "T1": "Maßgeblich für die Angemessenheitsprüfung sind nicht die mietzinsbestimmenden Faktoren im Zeitpunkt der jeweils erreichten Zinsstaffel, sondern jene im Zeitpunkt des Abschlusses des Mietvertrages bzw der Mietzinsvereinbarung.",
-   "T2": "\"Staffelzins\".",
-   "T3": "Maßgeblich für die Angemessenheitsprüfung sind die mietzinsbestimmenden Faktoren im Zeitpunkt des Abschlusses der Mietzinsvereinbarung."
-  },
-  "text": "Was Staffelmietzinse bei Mietzinsbildung gemäß § 16 Abs 1 MRG anlangt, so ist die Vereinbarung verschieden hoher Mietzinse für verschiedene Zeiträume zulässig, sofern dabei die Angemessenheitsgrenze nicht überschritten wird. Die Angemessenheit bildet die Obergrenze für die einzelnen Staffelbeträge.",
   "geladen": "2026-11-18"
  },
  "RS0112443": {

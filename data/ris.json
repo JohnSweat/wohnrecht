@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02",
+ "stand": "2026-12-07",
  "quelle": "Rechtsinformationssystem des Bundes (RIS), CC BY 4.0",
  "aufbau": "Entscheidungen aus den Ketten der Rechtssätze",
  "normen": [
@@ -5685,23 +5685,23 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20060829_OGH0002_0050OB00182_06K0000_000",
    "normen": [
-    "MRG §16",
-    "MRG idF 3. WÄG §16 Abs8",
-    "MRG §26 Abs4",
     "MRG §15a",
+    "MRG §16",
     "WWFSG 1989 §64 Abs2 Satz2",
-    "MRG §16 Abs1"
+    "MRG §16 Abs1",
+    "MRG idF 3. WÄG §16 Abs8",
+    "MRG §26 Abs4"
    ],
    "rs": [
-    "RS0070132",
-    "RS0112326",
     "RS0119201",
-    "RS0111097"
+    "RS0111097",
+    "RS0070132",
+    "RS0112326"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0070132": "Vgl; nur T1",
-    "RS0111097": "Beis wie T1"
+    "RS0111097": "Beis wie T1",
+    "RS0070132": "Vgl; nur T1"
    },
    "neu_ab": "2006-08-29",
    "veroeffentlicht": null
@@ -7714,23 +7714,23 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20070327_OGH0002_0010OB00241_06G0000_000",
    "normen": [
+    "MRG §21 Abs1",
     "KSchG §6 Abs3",
-    "MRG §21 Abs1 Z6",
-    "MRG §21 Abs1"
+    "MRG §21 Abs1 Z6"
    ],
    "rs": [
-    "RS0122134",
     "RS0069690",
+    "RS0122134",
     "RS0122133"
    ],
    "schlagworte": null,
+   "rsa": {
+    "RS0069690": "Vgl; Beisatz: Hier: Klausel in Mietvertrags-Formblättern, die im Hinblick auf § 21 Abs 1 Z 6 MRG gegen das Transparenzgebot des § 6 Abs 3 KSchG verstößt. (T5)"
+   },
    "rss": [
     "RS0122134",
     "RS0122133"
    ],
-   "rsa": {
-    "RS0069690": "Vgl; Beisatz: Hier: Klausel in Mietvertrags-Formblättern, die im Hinblick auf § 21 Abs 1 Z 6 MRG gegen das Transparenzgebot des § 6 Abs 3 KSchG verstößt. (T5)"
-   },
    "neu_ab": "2007-03-27",
    "veroeffentlicht": "2026-06-17"
   },
@@ -14272,22 +14272,22 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20080826_OGH0002_0050OB00145_08X0000_000",
    "normen": [
-    "MRG §37 Abs1",
-    "MRG §39",
     "AußStrG §2 Abs2 Z5 F2",
-    "MRG §16 Abs8",
-    "MRG §37 Abs1 Z8",
+    "AußStrG §2 Abs2 Z6 G",
     "AußStrG 2005 §13",
     "AußStrG 2005 §31",
-    "FBG §15 Abs1",
+    "FBG §24",
+    "MG §26",
     "MRG §37",
     "WEG 2002 §52",
+    "MRG §37 Abs1",
+    "MRG §39",
+    "MRG §16 Abs8",
+    "MRG §37 Abs1 Z8",
+    "FBG §15 Abs1",
     "AußStrG 2005 §13 Abs1",
     "AußStrG 2005 §16 Abs1",
     "IO §254 Abs5",
-    "AußStrG §2 Abs2 Z6 G",
-    "FBG §24",
-    "MG §26",
     "MRG 37 Abs1 Z8",
     "MRG §37 Abs3 Z1",
     "MRG §37 Abs3 Z2",
@@ -14297,25 +14297,25 @@
     "MRG §45 Abs2"
    ],
    "rs": [
+    "RS0069653",
     "RS0109931",
     "RS0006307",
     "RS0116684",
     "RS0029344",
     "RS0070480",
     "RS0083783",
-    "RS0069653",
     "RS0040981",
     "RS0070597"
    ],
    "schlagworte": null,
    "rsa": {
+    "RS0069653": "Vgl auch; Beisatz: Wenn sich ein Antragsteller im kontradiktorischen außerstreitigen Verfahren nach Erörterung einer konkreten, sachentscheidenden Frage vor Wirksamwerden des Neuerungsverbots nicht bereit findet, seine Ausführungen den konkreten Beweisergebnissen anzupassen, sondern wie hier, weiterhin auf den Sachverhaltselementen der Unbrauchbarkeit der Wohnung beharrt, verbietet sich auch im Außerstreitverfahren eine amtswegige Ermittlung des wahren Sachverhalts, weil das Verfahren der Dispositionsbefugnis der Parteien unterliegt. (T4)<br/>Beisatz: Hier: Verfahren nach § 37 Abs 1 Z 8, Z 9, Z 12 MRG. (T5)",
     "RS0109931": "Beis wie T1; Beisatz: Nicht nur die Änderung des Begehrens selbst, sondern auch eine Erweiterung des vor der Schlichtungsstelle vorgebrachten anspruchsbegründenden Sachverhalts vor Gericht ist damit unzulässig. (T3)",
     "RS0006307": "Vgl; Beis wie T11; Beisatz: Nicht nur die Änderung des Begehrens selbst, sondern auch eine Erweiterung des vor der Schlichtungsstelle vorgebrachten anspruchsbegründenden Sachverhalts vor Gericht ist damit unzulässig. (T14)",
     "RS0116684": "Auch; Beisatz: Ein Antrag auf Feststellung der Unzulässigkeit einer Mietzinsvorschreibung beinhaltet auch das Begehren auf Feststellung einer nur teilweisen Unzulässigkeit, wenn hervorkommt, dass die Einstufung in eine höhere Ausstattungskategorie eben nur eine Teilunzulässigkeit der Vorschreibung nach sich zöge. (T1); Beisatz: Allerdings muss entsprechendes Vorbringen noch vor Wirksamwerden des auch im außerstreitigen Verfahren herrschenden Neuerungsverbots erstattet werden. (T2)",
     "RS0029344": "Vgl auch; Beisatz: Wenn sich ein Antragsteller im kontradiktorischen außerstreitigen Verfahren nach Erörterung einer konkreten, sachentscheidenden Frage vor Wirksamwerden des Neuerungsverbots nicht bereit findet, seine Ausführungen den konkreten Beweisergebnissen anzupassen, sondern wie hier, weiterhin auf den Sachverhaltselementen der Unbrauchbarkeit der Wohnung beharrt, verbietet sich auch im Außerstreitverfahren eine amtswegige Ermittlung des wahren Sachverhalts, weil das Verfahren der Dispositionsbefugnis der Parteien unterliegt. (T2)",
     "RS0070480": "Vgl; Beisatz: Wenn sich ein Antragsteller im kontradiktorischen außerstreitigen Verfahren nach Erörterung einer konkreten, sachentscheidenden Frage vor Wirksamwerden des Neuerungsverbots nicht bereit findet, seine Ausführungen den konkreten Beweisergebnissen anzupassen, sondern wie hier, weiterhin auf den Sachverhaltselementen der Unbrauchbarkeit der Wohnung beharrt, verbietet sich auch im Außerstreitverfahren eine amtswegige Ermittlung des wahren Sachverhalts, weil das Verfahren der Dispositionsbefugnis der Parteien unterliegt. (T12)",
     "RS0083783": "Vgl auch; Beisatz: Wenn sich ein Antragsteller im kontradiktorischen außerstreitigen Verfahren nach Erörterung einer konkreten, sachentscheidenden Frage vor Wirksamwerden des Neuerungsverbots nicht bereit findet, seine Ausführungen den konkreten Beweisergebnissen anzupassen, sondern wie hier, weiterhin auf den Sachverhaltselementen der Unbrauchbarkeit der Wohnung beharrt, verbietet sich auch im Außerstreitverfahren eine amtswegige Ermittlung des wahren Sachverhalts, weil das Verfahren der Dispositionsbefugnis der Parteien unterliegt. (T9)",
-    "RS0069653": "Vgl auch; Beisatz: Wenn sich ein Antragsteller im kontradiktorischen außerstreitigen Verfahren nach Erörterung einer konkreten, sachentscheidenden Frage vor Wirksamwerden des Neuerungsverbots nicht bereit findet, seine Ausführungen den konkreten Beweisergebnissen anzupassen, sondern wie hier, weiterhin auf den Sachverhaltselementen der Unbrauchbarkeit der Wohnung beharrt, verbietet sich auch im Außerstreitverfahren eine amtswegige Ermittlung des wahren Sachverhalts, weil das Verfahren der Dispositionsbefugnis der Parteien unterliegt. (T4)<br/>Beisatz: Hier: Verfahren nach § 37 Abs 1 Z 8, Z 9, Z 12 MRG. (T5)",
     "RS0040981": "Auch; Beisatz: Ein Antrag auf Feststellung der Unzulässigkeit einer Mietzinsvorschreibung beinhaltet auch das Begehren auf Feststellung einer nur teilweisen Unzulässigkeit, wenn hervorkommt, dass die Einstufung in eine höhere Ausstattungskategorie eben nur eine Teilunzulässigkeit der Vorschreibung nach sich zöge. (T2); Beisatz: Allerdings muss entsprechendes Vorbringen noch vor Wirksamwerden des auch im außerstreitigen Verfahren herrschenden Neuerungsverbots erstattet werden. (T3)",
     "RS0070597": "nur T1"
    },
@@ -17845,8 +17845,8 @@
     "RS0124813",
     "RS0124812",
     "RS0124817",
-    "RS0124814",
     "RS0124816",
+    "RS0124814",
     "RS0124815"
    ],
    "schlagworte": null,
@@ -17858,8 +17858,8 @@
     "RS0124813",
     "RS0124812",
     "RS0124817",
-    "RS0124814",
     "RS0124816",
+    "RS0124814",
     "RS0124815"
    ],
    "neu_ab": "2009-04-14",
@@ -17962,18 +17962,18 @@
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20090422_OGH0002_0030OB00028_09B0000_000",
    "normen": [
     "AußStrG §2 Abs2 Z5 F2",
+    "AußStrG §2 Abs2 Z6 G",
     "AußStrG 2005 §13",
     "AußStrG 2005 §31",
-    "FBG §15 Abs1",
-    "MRG §37",
-    "AußStrG §2 Abs2 Z6 G",
     "FBG §24",
     "MG §26",
-    "WEG 2002 §52"
+    "MRG §37",
+    "WEG 2002 §52",
+    "FBG §15 Abs1"
    ],
    "rs": [
-    "RS0029344",
-    "RS0069653"
+    "RS0069653",
+    "RS0029344"
    ],
    "schlagworte": null,
    "rsa": {
@@ -19594,8 +19594,8 @@
     "RS0070461",
     "RS0124813",
     "RS0124812",
-    "RS0124814",
     "RS0124816",
+    "RS0124814",
     "RS0050060"
    ],
    "schlagworte": null,
@@ -19603,8 +19603,8 @@
     "RS0070461": "Vgl; Beis ähnlich wie T2",
     "RS0124813": "Vgl; Beisatz: Stets ist die Prämisse zu beachten, dass die Höchstgrenze für die Überwälzbarkeit als Betriebskosten iSd § 21 MRG in jedem Fall die Angemessenheit der Hausbetreuungskosten bildet. (T2)",
     "RS0124812": "Beisatz: Die Kernelemente der zu erbringenden Leistungen bilden daher die Reinhaltung, Wartung und Beaufsichtigung des Hauses bezogen auf Arbeiten an allgemeinen Teilen der Liegenschaft und die Betreuungspflicht des Liegenschaftseigentümers gemäß § 93 StVO für die Gehsteige (so schon 5 Ob 99/06d, 5 Ob 193/07d). (T1)",
-    "RS0124814": "Beisatz: Die Zulässigkeit einer solchen Mischform steht unter der stets zu beachtenden Prämisse, dass die Höchstgrenze für die Überwälzbarkeit als Betriebskosten iSd § 21 MRG in jedem Fall die Angemessenheit der Hausbetreuungskosten bildet. (T1)",
     "RS0124816": "Vgl; Beisatz: Auch Energiekosten, die in den als Arbeitsplatz für Hausbetreuer bereitgestellten Räumlichkeiten auflaufen, und die durch diese Einrichtung verursachten Kommunikationskosten sind nicht überwälzbar. (T1)",
+    "RS0124814": "Beisatz: Die Zulässigkeit einer solchen Mischform steht unter der stets zu beachtenden Prämisse, dass die Höchstgrenze für die Überwälzbarkeit als Betriebskosten iSd § 21 MRG in jedem Fall die Angemessenheit der Hausbetreuungskosten bildet. (T1)",
     "RS0050060": "nur T2"
    },
    "neu_ab": "2009-09-01",
@@ -19714,8 +19714,8 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20090901_OGH0002_0050OB00143_09D0000_000",
    "normen": [
-    "MRG §24",
     "MRG §21 Abs1",
+    "MRG §24",
     "MRG §21 Abs1 Z2",
     "MG §2 Abs2 Z6 C6",
     "MRG §24 Abs2",
@@ -19724,8 +19724,8 @@
     "WGG §14a Abs2 Z3"
    ],
    "rs": [
-    "RS0070271",
     "RS0069690",
+    "RS0070271",
     "RS0115191",
     "RS0067249",
     "RS0070313",
@@ -19733,8 +19733,8 @@
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0070271": "Vgl auch; Beisatz: Bei Grünanlagen ist der Begriff „Betrieb\" als Betreuung im Sinn ihrer laufenden Pflege zu verstehen. Auf diese Art ist die Abgrenzung zwischen Betriebs- und Erhaltungsaufwand vorzunehmen. (T2)",
     "RS0069690": "Beis wie T1; Beis wie T7",
+    "RS0070271": "Vgl auch; Beisatz: Bei Grünanlagen ist der Begriff „Betrieb\" als Betreuung im Sinn ihrer laufenden Pflege zu verstehen. Auf diese Art ist die Abgrenzung zwischen Betriebs- und Erhaltungsaufwand vorzunehmen. (T2)",
     "RS0115191": "Vgl; Beis wie T1 nur: Schädlinge sind Lebewesen (tierische Organismen), von denen eine Gefahr der Beschädigung des Hauses oder eine Gesundheitsgefahr für dessen Bewohner ausgeht, worunter - jedenfalls im Stadtgebiet - auch Tauben zu zählen sind. (T2)",
     "RS0067249": "Vgl; Beis wie T2; Beisatz: Hier: Die Kosten für die Anbringung eines Taubennetzes sind nicht als Betriebskosten anzuerkennen. (T4)",
     "RS0070313": "Vgl auch; Beisatz: Bei Grünanlagen ist der Begriff „Betrieb\" als Betreuung im Sinn ihrer laufenden Pflege zu verstehen. Auf diese Art ist die Abgrenzung zwischen Betriebs- und Erhaltungsaufwand vorzunehmen. (T1)",
@@ -21227,30 +21227,30 @@
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20091215_OGH0002_0050OB00190_09S0000_000",
    "normen": [
     "AußStrG §2 Abs2 Z5 F2",
+    "AußStrG §2 Abs2 Z6 G",
     "AußStrG 2005 §13",
     "AußStrG 2005 §31",
-    "FBG §15 Abs1",
+    "FBG §24",
+    "MG §26",
     "MRG §37",
     "WEG 2002 §52",
+    "FBG §15 Abs1",
     "AußStrG 2005 §13 Abs1",
     "AußStrG 2005 §16 Abs1",
-    "IO §254 Abs5",
-    "AußStrG §2 Abs2 Z6 G",
-    "FBG §24",
-    "MG §26"
+    "IO §254 Abs5"
    ],
    "rs": [
+    "RS0069653",
     "RS0029344",
     "RS0070480",
-    "RS0083783",
-    "RS0069653"
+    "RS0083783"
    ],
    "schlagworte": null,
    "rsa": {
+    "RS0069653": "Auch; Bem: Hier: Verfahren nach § 52 WEG 2002. (T7)",
     "RS0029344": "Auch; Bem: Hier: Verfahren nach § 52 WEG 2002. (T3)",
     "RS0070480": "Auch; Bem: Hier: Verfahren nach § 52 WEG 2002. (T13)",
-    "RS0083783": "Auch; Bem: Hier: Verfahren nach § 52 WEG 2002. (T11)",
-    "RS0069653": "Auch; Bem: Hier: Verfahren nach § 52 WEG 2002. (T7)"
+    "RS0083783": "Auch; Bem: Hier: Verfahren nach § 52 WEG 2002. (T11)"
    },
    "neu_ab": "2009-12-15",
    "veroeffentlicht": "2010-01-14"
@@ -21524,6 +21524,7 @@
    "normen": [
     "ABGB §879 Abs3 E",
     "MRG §30 Abs2 Z13",
+    "MRG §21 Abs1",
     "ABGB §1096 A2",
     "MG §19 Abs2 Z4 Aa",
     "MRG §30 Abs2 Z3 B",
@@ -21532,7 +21533,6 @@
     "WEG 2002 §29 Abs1",
     "KSchG §6 Abs3",
     "MRG §21 Abs1 Z6",
-    "MRG §21 Abs1",
     "ABGB §1295 IIa2",
     "MRG §3 Abs2 Z2",
     "MRG §8 Abs1",
@@ -21543,10 +21543,10 @@
    ],
    "rs": [
     "RS0070712",
+    "RS0069690",
     "RS0021148",
     "RS0069976",
     "RS0122134",
-    "RS0069690",
     "RS0114553",
     "RS0125597",
     "RS0121431",
@@ -21558,10 +21558,10 @@
    "schlagworte": null,
    "rsa": {
     "RS0070712": "Vgl; Beisatz: Hier: Eine Mietvertragsklausel, welche nach dem Wortlaut dem Vermieter die Möglichkeit der Beendigung des Bestandverhältnisses bei Begründung von Wohnungseigentum einräumt, ist unzulässig, weil damit der Kündigungsschutz unterlaufen würde. (T5)",
+    "RS0069690": "Auch; Beis wie T5; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T8)",
     "RS0021148": "Auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T1)",
     "RS0069976": "Auch; Beis wie T5; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T7)",
     "RS0122134": "Vgl auch; Beisatz: Hier: Eine Mietvertragsklausel, welche die Überwälzung der Kosten für eine Glasbruch- und Sturmschadenversicherung vorsieht, verstößt im Hinblick auf § 21 Abs 1 Z 6 MRG gegen das Transparenzgebot. (T1)",
-    "RS0069690": "Auch; Beis wie T5; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T8)",
     "RS0114553": "Auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T3)",
     "RS0121431": "Vgl; Bem: Hier: Mietvertragsklausel, bei welcher insbesondere durch die zweimalige Verwendung des Wortes „etc\" unklar bleibt, welche Aufwendungen „Bewirtschaftskosten\" darstellen. (T1)",
     "RS0069807": "Auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T2)",
@@ -21585,23 +21585,23 @@
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20091218_OGH0002_0060OB00238_09G0000_000",
    "normen": [
     "AußStrG §2 Abs2 Z5 F2",
+    "AußStrG §2 Abs2 Z6 G",
     "AußStrG 2005 §13",
     "AußStrG 2005 §31",
-    "FBG §15 Abs1",
-    "MRG §37",
-    "AußStrG §2 Abs2 Z6 G",
     "FBG §24",
     "MG §26",
-    "WEG 2002 §52"
+    "MRG §37",
+    "WEG 2002 §52",
+    "FBG §15 Abs1"
    ],
    "rs": [
-    "RS0029344",
-    "RS0069653"
+    "RS0069653",
+    "RS0029344"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0029344": "Vgl auch",
-    "RS0069653": "Vgl auch"
+    "RS0069653": "Vgl auch",
+    "RS0029344": "Vgl auch"
    },
    "neu_ab": "2009-12-18",
    "veroeffentlicht": null
@@ -23002,8 +23002,8 @@
    "rs": [
     "RS0125842",
     "RS0116236",
-    "RS0125841",
-    "RS0125840"
+    "RS0125840",
+    "RS0125841"
    ],
    "schlagworte": null,
    "rsa": {
@@ -23012,8 +23012,8 @@
    },
    "rss": [
     "RS0125842",
-    "RS0125841",
-    "RS0125840"
+    "RS0125840",
+    "RS0125841"
    ],
    "neu_ab": "2010-03-25",
    "veroeffentlicht": "2010-06-10"
@@ -23094,9 +23094,9 @@
     "MRG §16 Abs2",
     "MRG §13 Abs3 Satz2",
     "MRG §46 Abs2",
-    "MRG §18 Abs1",
     "MRG §15a",
     "MRG §20 Abs1 Z1 litc",
+    "MRG §18 Abs1",
     "MRG §18 ff",
     "MRG §37 Abs3 Z3",
     "WEG 2002 §32"
@@ -23108,9 +23108,9 @@
     "RS0070204",
     "RS0069757",
     "RS0069638",
+    "RS0125899",
     "RS0125901",
     "RS0125900",
-    "RS0125899",
     "RS0070018",
     "RS0070031"
    ],
@@ -23126,9 +23126,9 @@
     "RS0070031": "Vgl; Beis ähnlich wie T1"
    },
    "rss": [
+    "RS0125899",
     "RS0125901",
-    "RS0125900",
-    "RS0125899"
+    "RS0125900"
    ],
    "neu_ab": "2010-03-25",
    "veroeffentlicht": "2010-06-13"
@@ -23815,30 +23815,30 @@
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20100527_OGH0002_0050OB00004_10I0000_000",
    "normen": [
     "AußStrG §2 Abs2 Z5 F2",
+    "AußStrG §2 Abs2 Z6 G",
     "AußStrG 2005 §13",
     "AußStrG 2005 §31",
-    "FBG §15 Abs1",
+    "FBG §24",
+    "MG §26",
     "MRG §37",
     "WEG 2002 §52",
+    "FBG §15 Abs1",
     "AußStrG 2005 §13 Abs1",
     "AußStrG 2005 §16 Abs1",
-    "IO §254 Abs5",
-    "AußStrG §2 Abs2 Z6 G",
-    "FBG §24",
-    "MG §26"
+    "IO §254 Abs5"
    ],
    "rs": [
+    "RS0069653",
     "RS0029344",
     "RS0070480",
-    "RS0083783",
-    "RS0069653"
+    "RS0083783"
    ],
    "schlagworte": null,
    "rsa": {
+    "RS0069653": "Auch; Beisatz: Die Gerichte haben die im Rahmen des geltend gemachten Beschlussanfechtungsgrundes gewonnene Sachverhaltsgrundlage zu berücksichtigen. (T8)",
     "RS0029344": "Auch; Beisatz: Die Gerichte haben die im Rahmen des geltend gemachten Beschlussanfechtungsgrundes gewonnene Sachverhaltsgrundlage zu berücksichtigen. (T4)",
     "RS0070480": "Auch; Beisatz: Die Gerichte haben die im Rahmen des geltend gemachten Beschlussanfechtungsgrundes gewonnene Sachverhaltsgrundlage zu berücksichtigen. (T14)",
-    "RS0083783": "Auch; Beisatz: Die Gerichte haben die im Rahmen des geltend gemachten Beschlussanfechtungsgrundes gewonnene Sachverhaltsgrundlage zu berücksichtigen. (T12)",
-    "RS0069653": "Auch; Beisatz: Die Gerichte haben die im Rahmen des geltend gemachten Beschlussanfechtungsgrundes gewonnene Sachverhaltsgrundlage zu berücksichtigen. (T8)"
+    "RS0083783": "Auch; Beisatz: Die Gerichte haben die im Rahmen des geltend gemachten Beschlussanfechtungsgrundes gewonnene Sachverhaltsgrundlage zu berücksichtigen. (T12)"
    },
    "neu_ab": "2010-05-27",
    "veroeffentlicht": "2010-07-19"
@@ -25068,10 +25068,10 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20100923_OGH0002_0050OB00087_10W0000_000",
    "normen": [
+    "HbG §7 Abs2",
     "HBG §17 Abs2",
     "MRG §21 Abs1 Z8",
     "MRG §23 Abs1 Z1",
-    "HbG §7 Abs2",
     "ASVG §49 Abs3 Z1",
     "HbG §7",
     "HbG §17 Abs2",
@@ -25080,8 +25080,8 @@
     "MRG idF vor der WRN 2000 §23 Abs1 Z3"
    ],
    "rs": [
-    "RS0112054",
     "RS0112052",
+    "RS0112054",
     "RS0126241"
    ],
    "schlagworte": null,
@@ -25175,37 +25175,37 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20100923_OGH0002_0050OB00133_10K0000_000",
    "normen": [
+    "ABGB §886",
+    "MRG §16 Abs1 Z5",
+    "MRG §29 Abs1 Z3",
+    "MG §19 Abs6 B",
+    "MRG §29 Abs1",
+    "MRG §30 Abs2 Z13",
     "AußStrG 2005 §62 Abs1 B1b",
     "AußStrG 2005 §62 Abs1 B1d10",
     "ZPO §528 A",
     "MRG §16 Abs2",
     "MRG §16",
-    "MRG §16 Abs1 Z5",
     "MRG §29 Abs1 Z3 lita",
-    "ABGB §886",
-    "MRG §29 Abs1 Z3",
-    "MG §19 Abs6 B",
-    "MRG §29 Abs1",
-    "MRG §30 Abs2 Z13",
     "MRG §10 Abs4 Z1"
    ],
    "rs": [
-    "RS0116132",
-    "RS0117881",
-    "RS0112243",
     "RS0101797",
     "RS0068994",
     "RS0124342",
+    "RS0116132",
+    "RS0117881",
+    "RS0112243",
     "RS0017223"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0116132": "Vgl; Beis wie T2",
-    "RS0117881": "Beis wie T1",
-    "RS0112243": "Vgl; Beisatz: Hier: § 16 Abs 1 Z 5 MRG. (T1)",
     "RS0101797": "Vgl; Beisatz: Hier: § 16 Abs 1 Z 5 MRG. (T2)",
     "RS0068994": "Vgl; Beisatz: Eine in Form einer einfachen E‑Mail abgegebene Erklärung des Mieters entspricht nicht dem Zweck des Schriftformgebots des § 16 Abs 1 Z 5 MRG. Das Verfassen und Versenden einer einfachen, nicht mit einer qualifizierten elektronischen Signatur iSd § 4 Abs 1 SigG versehenen E-Mail bietet nämlich keinen der eigenhändigen Unterfertigung eines Schriftstücks gleichwertigen Übereilungsschutz, da es an einem Akt fehlt, der die Bedeutung der Vertragserklärung besonders augenscheinlich macht. (T10)",
     "RS0124342": "Vgl auch; Beisatz: Das Schriftformerfordernis des § 16 Abs 1 Z 5 MRG dient vorrangig dem Übereilungsschutz des Mieters, aber auch der Beweissicherung. (T1); Beisatz: Eine in Form einer einfachen E-Mail (ohne qualifizierte elektronische Signatur gemäß § 4 Abs 1 SigG) abgegebene Erklärung des Mieters erfüllt das Schriftlichkeitsgebot des § 16 Abs 1 Z 5 MRG nicht. (T2)",
+    "RS0116132": "Vgl; Beis wie T2",
+    "RS0117881": "Beis wie T1",
+    "RS0112243": "Vgl; Beisatz: Hier: § 16 Abs 1 Z 5 MRG. (T1)",
     "RS0017223": "Vgl aber; Beisatz: Eine in Form einer einfachen E-Mail (ohne qualifizierte elektronische Signatur gemäß § 4 Abs 1 SigG) abgegebene Erklärung des Mieters erfüllt das Schriftlichkeitsgebot des § 16 Abs 1 Z 5 MRG nicht. (T2)"
    },
    "neu_ab": "2010-09-23",
@@ -25231,15 +25231,15 @@
     "MRG §9",
     "WEG §16 Abs2 Z2",
     "MRG §39",
+    "AußStrG 2005 §36",
+    "MRG §37 Abs1 Z6",
     "AußStrG 2005 §36 Abs3",
     "AußStrG 2005 §36 Abs4",
     "AußStrG 2005 §57 Z4",
     "AußStrG 2005 §66 Abs1 Z2 AIIA2",
     "MRG §37",
     "WEG 2002 §52",
-    "WGG 1979 §22",
-    "AußStrG 2005 §36",
-    "MRG §37 Abs1 Z6"
+    "WGG 1979 §22"
    ],
    "rs": [
     "RS0113606",
@@ -25250,8 +25250,8 @@
     "RS0126244",
     "RS0070401",
     "RS0069704",
-    "RS0126243",
     "RS0126245",
+    "RS0126243",
     "RS0069771"
    ],
    "schlagworte": null,
@@ -25268,8 +25268,8 @@
    },
    "rss": [
     "RS0126244",
-    "RS0126243",
-    "RS0126245"
+    "RS0126245",
+    "RS0126243"
    ],
    "neu_ab": "2010-09-23",
    "veroeffentlicht": "2010-11-26"
@@ -25547,17 +25547,17 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20101021_OGH0002_0020OB00050_10G0000_000",
    "normen": [
-    "ABGB §936 III",
-    "MRG §16 Abs8"
+    "MRG §16 Abs8",
+    "ABGB §936 III"
    ],
    "rs": [
-    "RS0126358",
-    "RS0126359"
+    "RS0126359",
+    "RS0126358"
    ],
    "schlagworte": null,
    "rss": [
-    "RS0126358",
-    "RS0126359"
+    "RS0126359",
+    "RS0126358"
    ],
    "neu_ab": "2010-10-21",
    "veroeffentlicht": "2010-06-25"
@@ -26480,12 +26480,12 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20101220_OGH0002_0050OB00208_10I0000_000",
    "normen": [
-    "MRG §16",
+    "ABGB §886",
     "MRG §16 Abs1 Z5",
+    "MRG §29 Abs1 Z3",
+    "MRG §16",
     "MRG §29 Abs1 Z3 lita",
     "MRG §16 Abs8",
-    "ABGB §886",
-    "MRG §29 Abs1 Z3",
     "ABGB §1115",
     "ZPO §569",
     "ABGB §1005",
@@ -26495,10 +26495,10 @@
     "MRG §37 Abs4"
    ],
    "rs": [
+    "RS0101797",
     "RS0117881",
     "RS0112243",
     "RS0119647",
-    "RS0101797",
     "RS0126514",
     "RS0030289",
     "RS0017983",
@@ -26511,9 +26511,9 @@
    ],
    "schlagworte": null,
    "rsa": {
+    "RS0101797": "Vgl auch",
     "RS0117881": "nur: Mit der in § 16 Abs 2 MRG geforderten Orientierung an der allgemeinen Verkehrsauffassung und Erfahrung des täglichen Lebens ist es unvereinbar, alle (auch die winzigsten) Ausstattungsdetails gesondert zu bewerten und die so gewonnenen Zuschläge einfach zusammenzuzählen. Geboten ist vielmehr eine Gesamtschau, da ja auch der Wert einer Wohnung nur insgesamt erfassbar ist bzw erlebt wird. Die Auflistung und Bewertung einzelner Fakten kann nur ein Kontrollinstrument sein. (T2)",
     "RS0112243": "Vgl; Beisatz: Auch Verlängerungsvereinbarungen unterliegen dem Schriftformgebot. (T2)",
-    "RS0101797": "Vgl auch",
     "RS0030289": "Beis wie T2; Beisatz: Auch Verlängerungsvereinbarungen unterliegen dem Schriftformgebot. (T4)<br/>Beisatz: Die Formvorschrift des § 29 MRG darf nicht zum Selbstzweck (zur „Schikane“) degradiert werden. Ausschlaggebend ist, ob die Unterfertigungen der Parteien dem Normzweck genügen. (T5)<br/>Bem: Hier: Unterfertigung des Mieters auf der ersten und der letzten Seite, aber Unterfertigung für den Vermieter bloß auf der ersten Seite. (T6)",
     "RS0017983": "Beisatz: Für den nach § 29 Abs 1 Z 3 MRG wirksamen Abschluss einer Befristungsvereinbarung durch einen Vertreter des Vermieters reicht eine mündliche Vollmachtserteilung aus. (T1)",
     "RS0068954": "Vgl aber; Beisatz: Für den nach § 29 Abs 1 Z 3 MRG wirksamen Abschluss einer Befristungsvereinbarung durch einen Vertreter des Vermieters reicht eine mündliche Vollmachtserteilung aus. (T3)",
@@ -27175,16 +27175,16 @@
     "RS0115001",
     "RS0110431",
     "RS0069610",
-    "RS0069631",
     "RS0069618",
+    "RS0069631",
     "RS0115002"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0110431": "Teilweise gegenteilig; Beisatz: Der Ausnahmetatbestand des § 1 Abs 2 Z 1 MRG ist keineswegs schon allein deshalb zu verneinen, weil der Gewerbebetrieb (noch) ohne Gewerbeberechtigung geführt wird, falls die übrigen Merkmale einer Vermietung im Rahmen des Betriebs eines Beherbergungsunternehmens gegeben sind. (T2)",
     "RS0069610": "Auch; nur: Wesentlich ist, dass die Vermietung im Betrieb des Fremdenbeherbergungsgewerbes erfolgt und die vermieteten Räume zu einem solchen Gewerbebetrieb gehören. (T3); Beisatz: Auch eine längere Dauer der Vermietung schließt eine Anwendung der Ausnahmebestimmung des § 1 Abs 2 Z 1 MRG nicht aus. (T4)",
-    "RS0069631": "Auch; Beisatz: Die Frage, ob ein Mietobjekt im Rahmen des Betriebs eines Beherbergungsunternehmens vermietet wurde, lässt sich nur unter Bedachtnahme auf alle Umstände des Einzelfalls beantworten. (T1)",
     "RS0069618": "Auch",
+    "RS0069631": "Auch; Beisatz: Die Frage, ob ein Mietobjekt im Rahmen des Betriebs eines Beherbergungsunternehmens vermietet wurde, lässt sich nur unter Bedachtnahme auf alle Umstände des Einzelfalls beantworten. (T1)",
     "RS0115002": "Auch; nur: Ein Indiz für die Vermietung im Rahmen eines Beherbergungsunternehmens liegt im Einschluss der Betriebskosten in das Entgelt. (T1)"
    },
    "neu_ab": "2011-02-16",
@@ -27430,47 +27430,47 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20110308_OGH0002_0050OB00166_10P0000_000",
    "normen": [
+    "ABGB §886",
+    "MRG §16 Abs1 Z5",
+    "MRG §29 Abs1 Z3",
+    "MG §19 Abs6 B",
+    "MRG §29 Abs1",
+    "MRG §30 Abs2 Z13",
     "MRG §16 Abs8",
     "MRG §26 Abs4",
     "3.WÄG ArtII AbschnII Z5",
     "MRG idF 3. WÄG §16 Abs8",
-    "MRG §16 Abs1 Z5",
     "MRG §29 Abs1 Z3 lita",
     "MRG §16 Abs1",
     "MRG §37 Abs1 Z8",
     "MRG idF 3.WÄG §16 Abs8",
     "MRG idF 3.WÄG §26 Abs3",
     "MRG idF WRN 2000 §26 Abs4",
-    "ABGB §886",
-    "MRG §29 Abs1 Z3",
-    "MG §19 Abs6 B",
-    "MRG §29 Abs1",
-    "MRG §30 Abs2 Z13",
     "MRG §16 Abs8 Satz2"
    ],
    "rs": [
+    "RS0101797",
+    "RS0068994",
+    "RS0124342",
     "RS0083814",
     "RS0112180",
     "RS0112243",
     "RS0069523",
     "RS0109837",
     "RS0112326",
-    "RS0101797",
-    "RS0068994",
-    "RS0124342",
     "RS0126754"
    ],
    "schlagworte": null,
    "rsa": {
+    "RS0101797": "Vgl auch; Beis wie T2; Veröff: SZ 2011/29",
+    "RS0068994": "Vgl auch; Beisatz: Hier: § 16 Abs 1 Z 5 MRG. (T11); Veröff: SZ 2011/29",
+    "RS0124342": "Beis wie T1; Veröff: SZ 2011/29",
     "RS0083814": "Auch; Veröff: SZ 2011/29",
     "RS0112180": "Auch; nur T3; Veröff: SZ 2011/29",
     "RS0112243": "Vgl; Beis wie T1; Veröff: SZ 2011/29",
     "RS0069523": "Vgl; Beisatz: Hier: § 16 Abs 1 Z 5 MRG; Beurteilung bloß mündlicher Mietzinsvereinbarungen als Vorfrage. (T12)<br/>Veröff: SZ 2011/29",
     "RS0109837": "Vgl auch; Veröff: SZ 2011/29",
     "RS0112326": "Auch; Veröff: SZ 2011/29",
-    "RS0101797": "Vgl auch; Beis wie T2; Veröff: SZ 2011/29",
-    "RS0068994": "Vgl auch; Beisatz: Hier: § 16 Abs 1 Z 5 MRG. (T11); Veröff: SZ 2011/29",
-    "RS0124342": "Beis wie T1; Veröff: SZ 2011/29",
     "RS0126754": "Veröff: SZ 2011/29"
    },
    "rss": [
@@ -31162,21 +31162,21 @@
    "normen": [
     "WGG 1979 §13 Abs1",
     "WGG 1979 §14",
-    "ERVO §4",
     "WGG §13",
     "WGG §22 Abs2a",
+    "ERVO §4",
     "WGG 1979 §13 Abs2, WGG 1979 §22 Abs1 Z6, WGG 1979 §22 Abs2"
    ],
    "rs": [
     "RS0083326",
-    "RS0127708",
     "RS0127707",
+    "RS0127708",
     "RS0125911"
    ],
    "schlagworte": null,
    "rss": [
-    "RS0127708",
-    "RS0127707"
+    "RS0127707",
+    "RS0127708"
    ],
    "rsa": {
     "RS0125911": "Beisatz: Hier: § 22 Abs 2a WGG. (T1)"
@@ -32130,15 +32130,15 @@
     "MRG §35 Abs1",
     "ABGB §1041 CIII",
     "ABGB §879 BIIg",
-    "KSchG §9",
     "ABGB §1096 Abs1 Satz2 A2",
     "ABGB §1096 Abs1 Satz2 C",
     "ABGB §1096 Abs1 Satz3 A2",
     "ABGB §1096 Abs1 Satz3 C",
     "KSchG §28 Abs1",
-    "ABGB §1098 IIb",
     "ABGB §1098 IId",
     "MRG §9",
+    "KSchG §9",
+    "ABGB §1098 IIb",
     "WEG 1975 §14 Abs1 Z1"
    ],
    "rs": [
@@ -32158,10 +32158,10 @@
     "RS0127703",
     "RS0030286",
     "RS0122542",
-    "RS0127698",
     "RS0127697",
-    "RS0127700",
     "RS0127699",
+    "RS0127698",
+    "RS0127700",
     "RS0116140"
    ],
    "schlagworte": null,
@@ -32182,19 +32182,19 @@
     "RS0127703": "Veröff: SZ 2012/20",
     "RS0030286": "Vgl; Beisatz: Kommt die Fiktion gemäß § 34 Abs 2, § 35 Abs 1 MRG zum Tragen, hat der Vermieter für deren Dauer weiterhin Anspruch auf den vertraglichen Mietzins, für die Zeit einer allfälligen weiteren titellosen Benützung auf Zahlung eines auf § 1041 ABGB gestützten Benützungsentgelts. (T2); Auch Beis wie T1<br/>Veröff: SZ 2012/20",
     "RS0122542": "Vgl aber; Vgl Beis wie T2<br/>Veröff: SZ 2012/20",
-    "RS0127698": "Veröff: SZ 2012/20",
     "RS0127697": "Beisatz: Da die Klausel ‑ bei „kundenfeindlichster“ Auslegung - auch eine Einschränkung der Erhaltungspflicht des Vermieters im Vollanwendungsbereich enthält, verstößt sie zusätzlich gegen § 3 Abs 2 Z 1 MRG. (T1)<br/>Bem: Klausel 18. (T2)<br/>Veröff: SZ 2012/20",
-    "RS0127700": "Veröff: SZ 2012/20",
     "RS0127699": "Veröff: SZ 2012/20",
+    "RS0127698": "Veröff: SZ 2012/20",
+    "RS0127700": "Veröff: SZ 2012/20",
     "RS0116140": "Auch<br/>Veröff: SZ 2012/20"
    },
    "rss": [
     "RS0127701",
     "RS0127703",
-    "RS0127698",
     "RS0127697",
-    "RS0127700",
-    "RS0127699"
+    "RS0127699",
+    "RS0127698",
+    "RS0127700"
    ],
    "neu_ab": "2012-02-27",
    "veroeffentlicht": "2026-06-17"
@@ -38095,30 +38095,30 @@
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20130920_OGH0002_0050OB00048_13I0000_000",
    "normen": [
     "AußStrG §2 Abs2 Z5 F2",
+    "AußStrG §2 Abs2 Z6 G",
     "AußStrG 2005 §13",
     "AußStrG 2005 §31",
-    "FBG §15 Abs1",
+    "FBG §24",
+    "MG §26",
     "MRG §37",
     "WEG 2002 §52",
+    "FBG §15 Abs1",
     "AußStrG 2005 §13 Abs1",
     "AußStrG 2005 §16 Abs1",
-    "IO §254 Abs5",
-    "AußStrG §2 Abs2 Z6 G",
-    "FBG §24",
-    "MG §26"
+    "IO §254 Abs5"
    ],
    "rs": [
+    "RS0069653",
     "RS0029344",
     "RS0070480",
-    "RS0083783",
-    "RS0069653"
+    "RS0083783"
    ],
    "schlagworte": null,
    "rsa": {
+    "RS0069653": "Auch; Beisatz: Hier: Beschlussanfechtung nach § 29 WEG 2002. (T11)",
     "RS0029344": "Auch; Beisatz: Hier: Beschlussanfechtung nach § 29 WEG 2002. (T5)",
     "RS0070480": "Vgl auch; Beisatz: Hier: Beschlussanfechtung nach § 29 WEG 2002. (T15)",
-    "RS0083783": "Auch; Beisatz: Hier: Beschlussanfechtung nach § 29 WEG 2002. (T13)",
-    "RS0069653": "Auch; Beisatz: Hier: Beschlussanfechtung nach § 29 WEG 2002. (T11)"
+    "RS0083783": "Auch; Beisatz: Hier: Beschlussanfechtung nach § 29 WEG 2002. (T13)"
    },
    "neu_ab": "2013-09-20",
    "veroeffentlicht": "2013-11-22"
@@ -39562,22 +39562,22 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20140123_OGH0002_0010OB00237_13D0000_000",
    "normen": [
-    "MRG §16 Abs1 Z5",
-    "MRG §29 Abs1 Z3 lita",
     "ABGB §886",
+    "MRG §16 Abs1 Z5",
     "MRG §29 Abs1 Z3",
+    "MRG §29 Abs1 Z3 lita",
     "ABGB §1115",
     "ZPO §569"
    ],
    "rs": [
-    "RS0112243",
     "RS0101797",
+    "RS0112243",
     "RS0030289"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0112243": "Auch; Beisatz: Bei einem schriftlichen Offert bedarf es einer schriftlichen Annahmeerklärung, die dem Offerenten zukommen muss. (T4)",
     "RS0101797": "Auch; nur T1; Beisatz: Bei einem schriftlichen Offert bedarf es einer schriftlichen Annahmeerklärung, die dem Offerenten zukommen muss. (T3)",
+    "RS0112243": "Auch; Beisatz: Bei einem schriftlichen Offert bedarf es einer schriftlichen Annahmeerklärung, die dem Offerenten zukommen muss. (T4)",
     "RS0030289": "Auch"
    },
    "neu_ab": "2014-01-23",
@@ -44645,30 +44645,30 @@
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20150127_OGH0002_0050OB00080_14X0000_000",
    "normen": [
     "AußStrG §2 Abs2 Z5 F2",
+    "AußStrG §2 Abs2 Z6 G",
     "AußStrG 2005 §13",
     "AußStrG 2005 §31",
-    "FBG §15 Abs1",
+    "FBG §24",
+    "MG §26",
     "MRG §37",
     "WEG 2002 §52",
+    "FBG §15 Abs1",
     "AußStrG 2005 §13 Abs1",
     "AußStrG 2005 §16 Abs1",
-    "IO §254 Abs5",
-    "AußStrG §2 Abs2 Z6 G",
-    "FBG §24",
-    "MG §26"
+    "IO §254 Abs5"
    ],
    "rs": [
+    "RS0069653",
     "RS0029344",
     "RS0070480",
-    "RS0083783",
-    "RS0069653"
+    "RS0083783"
    ],
    "schlagworte": null,
    "rsa": {
+    "RS0069653": "Auch",
     "RS0029344": "Auch",
     "RS0070480": "Auch",
-    "RS0083783": "Auch",
-    "RS0069653": "Auch"
+    "RS0083783": "Auch"
    },
    "neu_ab": "2015-01-27",
    "veroeffentlicht": "2015-04-02"
@@ -47739,8 +47739,8 @@
     "RS0070229",
     "RS0070282",
     "RS0070232",
-    "RS0070240",
     "RS0070235",
+    "RS0070240",
     "RS0069065"
    ],
    "schlagworte": null,
@@ -48262,25 +48262,25 @@
     "MRG §18a",
     "MRG §19 Abs3",
     "MRG §18",
+    "MRG §18a Abs2",
     "MRG §18b",
-    "MRG §37 Abs1 Z10",
-    "MRG §18a Abs2"
+    "MRG §37 Abs1 Z10"
    ],
    "rs": [
     "RS0070476",
     "RS0070224",
+    "RS0130415",
     "RS0130414",
-    "RS0130413",
-    "RS0130415"
+    "RS0130413"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0070476": "Auch; Beis wie T13"
    },
    "rss": [
+    "RS0130415",
     "RS0130414",
-    "RS0130413",
-    "RS0130415"
+    "RS0130413"
    ],
    "neu_ab": "2015-10-30",
    "veroeffentlicht": "2015-12-19"
@@ -48303,20 +48303,20 @@
     "RS0111820",
     "RS0111201",
     "RS0114796",
-    "RS0130401",
-    "RS0130402"
+    "RS0130402",
+    "RS0130401"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0111820": "Auch; Beis wie T2; Veröff: SZ 2015/122",
     "RS0111201": "Auch; Veröff: SZ 2015/122",
     "RS0114796": "Veröff: SZ 2015/122",
-    "RS0130401": "Veröff: SZ 2015/122",
-    "RS0130402": "Veröff: SZ 2015/122"
+    "RS0130402": "Veröff: SZ 2015/122",
+    "RS0130401": "Veröff: SZ 2015/122"
    },
    "rss": [
-    "RS0130401",
-    "RS0130402"
+    "RS0130402",
+    "RS0130401"
    ],
    "neu_ab": "2015-10-30",
    "veroeffentlicht": "2015-12-01"
@@ -51404,37 +51404,37 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20160929_OGH0002_0050OB00071_16A0000_000",
    "normen": [
-    "MRG idF 3.WÄG §16 Abs3",
-    "MRG idF 3.WÄG §16 Abs4",
-    "MRG idF 3. WÄG §16 Abs4",
-    "MRG §16 Abs4 2.Halbsatz",
     "MG §19 Abs6 B",
     "MRG §16 Abs1 Z5",
     "MRG §29 Abs1",
-    "MRG §30 Abs2 Z13"
+    "MRG §30 Abs2 Z13",
+    "MRG idF 3.WÄG §16 Abs3",
+    "MRG idF 3.WÄG §16 Abs4",
+    "MRG idF 3. WÄG §16 Abs4",
+    "MRG §16 Abs4 2.Halbsatz"
    ],
    "rs": [
+    "RS0068994",
     "RS0111820",
     "RS0111201",
     "RS0114796",
     "RS0112447",
-    "RS0131095",
     "RS0131094",
-    "RS0068994"
+    "RS0131095"
    ],
    "schlagworte": null,
    "rsa": {
+    "RS0068994": "Vgl auch; Beis wie T6; Beis wie T8; Veröff: SZ 2016/105",
     "RS0111820": "Vgl auch; Beis wie T2; Beis wie T3; Veröff: SZ 2016/105",
     "RS0111201": "Vgl auch; Beis wie T2; Veröff: SZ 2016/105",
     "RS0114796": "Veröff: SZ 2016/105",
     "RS0112447": "nur: Für eine \"Bekanntgabe in Schriftform\" ist es notwendig, dass ein Schriftstück dem Mieter im Sinne des § 862a ABGB zugeht, das heißt, dass dieses in seinen Machtbereich gelangt ist. Erfolgt keine Zusendung per Post, kann von einem Zugang nur dann gesprochen werden, wenn das Schriftstück dem Mieter. (T1); Veröff: SZ 2016/105",
-    "RS0131095": "Veröff: SZ 2016/105",
     "RS0131094": "Veröff: SZ 2016/105",
-    "RS0068994": "Vgl auch; Beis wie T6; Beis wie T8; Veröff: SZ 2016/105"
+    "RS0131095": "Veröff: SZ 2016/105"
    },
    "rss": [
-    "RS0131095",
-    "RS0131094"
+    "RS0131094",
+    "RS0131095"
    ],
    "neu_ab": "2016-09-29",
    "veroeffentlicht": "2017-03-31"
@@ -51610,19 +51610,19 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20161024_OGH0002_0060OB00185_16Y0000_000",
    "normen": [
-    "MRG §16 Abs1 Z5",
-    "MRG §29 Abs1 Z3 lita",
     "ABGB §886",
-    "MRG §29 Abs1 Z3"
+    "MRG §16 Abs1 Z5",
+    "MRG §29 Abs1 Z3",
+    "MRG §29 Abs1 Z3 lita"
    ],
    "rs": [
-    "RS0112243",
-    "RS0101797"
+    "RS0101797",
+    "RS0112243"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0112243": "Beisatz: Eine im Korrespondenzweg dokumentierte, jedoch nur mündlich getroffene (und nicht von beiden Parteien unterfertigte) Verlängerungsvereinbarung genügt dem Schriftlichkeitsgebot des § 29 Abs 1 Z 3 lit a MRG nicht. (T5)",
-    "RS0101797": "Auch; Beisatz: Eine im Korrespondenzweg dokumentierte, jedoch nur mündlich getroffene (und nicht von beiden Parteien unterfertigte) Verlängerungsvereinbarung genügt dem Schriftlichkeitsgebot des § 29 Abs 1 Z 3 lit a MRG nicht. (T4)"
+    "RS0101797": "Auch; Beisatz: Eine im Korrespondenzweg dokumentierte, jedoch nur mündlich getroffene (und nicht von beiden Parteien unterfertigte) Verlängerungsvereinbarung genügt dem Schriftlichkeitsgebot des § 29 Abs 1 Z 3 lit a MRG nicht. (T4)",
+    "RS0112243": "Beisatz: Eine im Korrespondenzweg dokumentierte, jedoch nur mündlich getroffene (und nicht von beiden Parteien unterfertigte) Verlängerungsvereinbarung genügt dem Schriftlichkeitsgebot des § 29 Abs 1 Z 3 lit a MRG nicht. (T5)"
    },
    "neu_ab": "2016-10-24",
    "veroeffentlicht": "2016-11-25"
@@ -55230,23 +55230,23 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20171023_OGH0002_0050OB00169_17I0000_000",
    "normen": [
+    "MRG §21 Abs1",
     "MRG §3 Abs2 Z3",
     "MRG §24 Abs1",
     "WEG 2002 §32",
     "WEG §32 Abs1",
-    "WEG §32 Abs5",
-    "MRG §21 Abs1"
+    "WEG §32 Abs5"
    ],
    "rs": [
+    "RS0069690",
     "RS0069987",
-    "RS0070297",
-    "RS0069690"
+    "RS0070297"
    ],
    "schlagworte": null,
    "rsa": {
+    "RS0069690": "Beis wie T1",
     "RS0069987": "Auch; Beisatz: Eine Gassteigleitung, die Heiz‑ und/oder Warmwasseraufbereitungszwecken in den Mietobjekten dient, ist keine Gemeinschaftsanlage iSd § 24 MRG. (T25)",
-    "RS0070297": "Auch; Beisatz: Eine Gassteigleitung, die Heiz‑ und/oder Warmwasseraufbereitungszwecken in den Mietobjekten dient, ist keine Gemeinschaftsanlage iSd § 24 MRG. (T14)",
-    "RS0069690": "Beis wie T1"
+    "RS0070297": "Auch; Beisatz: Eine Gassteigleitung, die Heiz‑ und/oder Warmwasseraufbereitungszwecken in den Mietobjekten dient, ist keine Gemeinschaftsanlage iSd § 24 MRG. (T14)"
    },
    "neu_ab": "2017-10-23",
    "veroeffentlicht": "2017-12-14"
@@ -56229,11 +56229,11 @@
     "RS0124813",
     "RS0124812",
     "RS0124817",
-    "RS0131879",
     "RS0131878",
+    "RS0131879",
     "RS0111508",
-    "RS0124814",
     "RS0124816",
+    "RS0124814",
     "RS0069997"
    ],
    "schlagworte": null,
@@ -56242,16 +56242,16 @@
     "RS0124813": "Veröff: SZ 2017/147",
     "RS0124812": "Veröff: SZ 2017/147",
     "RS0124817": "Veröff: SZ 2017/147",
-    "RS0131879": "Veröff: SZ 2017/147",
     "RS0131878": "Veröff: SZ 2017/147",
+    "RS0131879": "Veröff: SZ 2017/147",
     "RS0111508": "Auch; Veröff: SZ 2017/147",
-    "RS0124814": "Veröff: SZ 2017/147",
     "RS0124816": "Veröff: SZ 2017/147",
+    "RS0124814": "Veröff: SZ 2017/147",
     "RS0069997": "Auch; Veröff: SZ 2017/147"
    },
    "rss": [
-    "RS0131879",
-    "RS0131878"
+    "RS0131878",
+    "RS0131879"
    ],
    "neu_ab": "2017-12-21",
    "veroeffentlicht": "2018-03-11"
@@ -56873,8 +56873,8 @@
     "RS0070593",
     "RS0068242",
     "RS0131980",
-    "RS0131982",
     "RS0131981",
+    "RS0131982",
     "RS0070671",
     "RS0070452"
    ],
@@ -56884,15 +56884,15 @@
     "RS0070593": "Beisatz: Hier: 2 getrennte Untermietverträge  (T8)<br/>Veröff: SZ 2018/14",
     "RS0068242": "Beis wie T2; Veröff: SZ 2018/14",
     "RS0131980": "Veröff: SZ 2018/14",
-    "RS0131982": "Veröff: SZ 2018/14",
     "RS0131981": "Veröff: SZ 2018/14",
+    "RS0131982": "Veröff: SZ 2018/14",
     "RS0070671": "Auch; Veröff: SZ 2018/14",
     "RS0070452": "Veröff: SZ 2018/14"
    },
    "rss": [
     "RS0131980",
-    "RS0131982",
-    "RS0131981"
+    "RS0131981",
+    "RS0131982"
    ],
    "neu_ab": "2018-02-21",
    "veroeffentlicht": "2018-03-07"
@@ -61919,23 +61919,23 @@
     "MRG §27",
     "VersVG §165a",
     "MRG §27 Abs1 Z5",
-    "MRG 27",
     "MRG §27 Abs2 litb",
+    "MRG 27",
     "MRG §27 Abs1 Z1"
    ],
    "rs": [
     "RS0033737",
     "RS0079716",
     "RS0079715",
-    "RS0079718",
     "RS0079717",
+    "RS0079718",
     "RS0069951"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0033737": "Beis wie T6; Beis wie T7; Beis wie T11",
-    "RS0079718": "Vgl",
     "RS0079717": "Auch",
+    "RS0079718": "Vgl",
     "RS0069951": "Vgl aber; nur T1"
    },
    "neu_ab": "2019-04-25",
@@ -65519,20 +65519,20 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20200722_OGH0002_0010OB00064_20Y0000_000",
    "normen": [
-    "ABGB §1104",
-    "MRG §7",
     "ABGB §1112 A",
-    "MRG §29 Abs1 Z2"
+    "MRG §7",
+    "MRG §29 Abs1 Z2",
+    "ABGB §1104"
    ],
    "rs": [
-    "RS0020787",
     "RS0069313",
+    "RS0020787",
     "RS0118607"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0020787": "Beisatz: Vgl auch 5 Ob 304/05z. (T1)<br/>Beisatz: Zur Frage, inwieweit bei einer unzureichenden Versicherungsleistung eine zumindest teilweise Wiederherstellung des Mietobjekts zu erfolgen hat.(T2)<br/>Beisatz: Hier: Möglichkeit der (teilweisen) Wiederherstellung des vollständig abgebrannten Wohnhauses unter Schaffung einer verkleinerten Wohneinheit des Mieters. Abweisung des Feststellungsbegehrens, dass das Mietverhältnis mangels (jedweder) Wiederherstellungspflicht des Vermieters erloschen ist. (T3)<br/>Anm.: \tMit historischer Betrachtung des § 7 Abs 1 MRG als Nachfolgebestimmung des § 10 MG und mit eingehender Darstellung der bisherigen Judikatur und Literatur.(T4)",
     "RS0069313": "Beisatz: Hier zur Frage, ob der Mietvertrag nach § 29 Abs 1 Z 2 MRG mangels (jedweder) Wiederherstellungspflicht des Vermieters nach § 7 Abs 1 MRG aufgelöst wurde und inwieweit bei einer unzureichenden Versicherungsleistung eine zumindest teilweise (verkleinerte) Wiederherstellung des Mietobjekts zu erfolgen hat. (T1)<br/>Anm.: \tMit historischer Betrachtung des § 7 Abs 1 MRG als Nachfolgebestimmung des § 10 MG und mit eingehender Darstellung der bisherigen Judikatur und Literatur.(T2)",
+    "RS0020787": "Beisatz: Vgl auch 5 Ob 304/05z. (T1)<br/>Beisatz: Zur Frage, inwieweit bei einer unzureichenden Versicherungsleistung eine zumindest teilweise Wiederherstellung des Mietobjekts zu erfolgen hat.(T2)<br/>Beisatz: Hier: Möglichkeit der (teilweisen) Wiederherstellung des vollständig abgebrannten Wohnhauses unter Schaffung einer verkleinerten Wohneinheit des Mieters. Abweisung des Feststellungsbegehrens, dass das Mietverhältnis mangels (jedweder) Wiederherstellungspflicht des Vermieters erloschen ist. (T3)<br/>Anm.: \tMit historischer Betrachtung des § 7 Abs 1 MRG als Nachfolgebestimmung des § 10 MG und mit eingehender Darstellung der bisherigen Judikatur und Literatur.(T4)",
     "RS0118607": "Vgl; Beisatz: Hier zur Frage, ob der Mietvertrag nach § 29 Abs 1 Z 2 MRG mangels (jedweder) Wiederherstellungspflicht des Vermieters nach § 7 Abs 1 MRG aufgelöst wurde und inwieweit bei einer unzureichenden Versicherungsleistung eine zumindest teilweise (verkleinerte) Wiederherstellung des Mietobjekts zu erfolgen hat. (T1)<br/>Anm.: \tMit historischer Betrachtung des § 7 Abs 1 MRG als Nachfolgebestimmung des § 10 MG und mit eingehender Darstellung der bisherigen Judikatur und Literatur. (T2)<br/>"
    },
    "neu_ab": "2020-07-22",
@@ -68589,28 +68589,28 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20210614_OGH0002_0050OB00068_21T0000_000",
    "normen": [
-    "AußStrG 2005 §13 Abs1",
-    "AußStrG 2005 §16 Abs1",
-    "AußStrG 2005 §31",
-    "MRG §37 Abs3 Z12",
-    "WEG 2002 §52",
-    "MRG §9 Abs1 Z2",
-    "WEG 1975 §13 Abs2 Z2",
-    "WEG 2002 §16 Abs2 Z2",
-    "WEG §16 Abs2 Z2",
-    "MRG §37",
     "AußStrG §2 Abs2 Z5 F2",
     "AußStrG §2 Abs2 Z6 G",
     "AußStrG 2005 §13",
+    "AußStrG 2005 §31",
     "FBG §24",
-    "MG §26"
+    "MG §26",
+    "MRG §37",
+    "WEG 2002 §52",
+    "AußStrG 2005 §13 Abs1",
+    "AußStrG 2005 §16 Abs1",
+    "MRG §37 Abs3 Z12",
+    "MRG §9 Abs1 Z2",
+    "WEG 1975 §13 Abs2 Z2",
+    "WEG 2002 §16 Abs2 Z2",
+    "WEG §16 Abs2 Z2"
    ],
    "rs": [
+    "RS0069653",
     "RS0070415",
     "RS0083341",
     "RS0126244",
-    "RS0070480",
-    "RS0069653"
+    "RS0070480"
    ],
    "schlagworte": null,
    "rsa": {
@@ -70383,18 +70383,18 @@
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20220131_OGH0002_0050OB00027_21P0000_000",
    "normen": [
     "AußStrG §2 Abs2 Z5 F2",
+    "AußStrG §2 Abs2 Z6 G",
+    "AußStrG 2005 §13",
+    "AußStrG 2005 §31",
+    "FBG §24",
+    "MG §26",
+    "MRG §37",
+    "WEG 2002 §52",
+    "MRG §21 Abs1",
     "MRG §39",
     "AußStrG 2005 §13 Abs1",
     "AußStrG 2005 §16 Abs1",
-    "AußStrG 2005 §31",
-    "MRG §37",
-    "WEG 2002 §52",
     "IO §254 Abs5",
-    "AußStrG §2 Abs2 Z6 G",
-    "AußStrG 2005 §13",
-    "FBG §24",
-    "MG §26",
-    "MRG §21 Abs1",
     "MRG §21 Abs1 Z2",
     "MRG §18",
     "MRG §19",
@@ -70403,10 +70403,10 @@
     "MRG §21 Abs3"
    ],
    "rs": [
-    "RS0006307",
-    "RS0083783",
     "RS0069653",
     "RS0069690",
+    "RS0006307",
+    "RS0083783",
     "RS0115191",
     "RS0069720",
     "RS0070462",
@@ -70415,10 +70415,10 @@
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0006307": "Vgl; Beis wie T2; nur T3; Beis wie T4; nur T8; Beis wie T14",
-    "RS0083783": "nur T2; nur T5",
     "RS0069653": "Beis wie T6",
     "RS0069690": "Beis wie T1",
+    "RS0006307": "Vgl; Beis wie T2; nur T3; Beis wie T4; nur T8; Beis wie T14",
+    "RS0083783": "nur T2; nur T5",
     "RS0115191": "Vgl; Beis wie T2; Beisatz: Hier: Wespen. (T3)",
     "RS0069720": "Vgl; nur T1",
     "RS0070462": "Vgl",
@@ -72103,70 +72103,6 @@
    "veroeffentlicht": "2022-10-07"
   },
   {
-   "id": "JJT_20220822_OGH0002_0050OB00120_22S0000_000",
-   "gz": [
-    "5 Ob 120/22s"
-   ],
-   "datum": "2022-08-22",
-   "art": "Ordentliche Erledigung (Sachentscheidung)",
-   "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20220822_OGH0002_0050OB00120_22S0000_000",
-   "normen": [
-    "MRG §37 Abs3 Z2",
-    "MRG §37 Abs3 Z3",
-    "WGG 1979 §22 Abs4 Z1",
-    "MRG §37 Abs1 Z6",
-    "WGG 1979 §22 Abs1 Z1",
-    "MRG §3 Abs2 Z3",
-    "MRG §24 Abs1",
-    "WEG 2002 §32",
-    "WEG §32 Abs1",
-    "WEG §32 Abs5",
-    "MRG §17 Abs1",
-    "MRG §21 Abs1",
-    "MRG §21, MRG §22, MRG §23",
-    "MRG §21 Abs1 Z2",
-    "AußStrG 2005 §62 Abs1 B1b",
-    "AußStrG 2005 §62 Abs1 B1d10",
-    "MRG §21 Abs1 Z8 idF WRN 2000",
-    "MRG §23 idF WRN 2000",
-    "MG §2 Abs2 Z6 C6",
-    "WGG 1979 §22 Abs1 Z10",
-    "WGG 1979 §22 Abs4 Z2"
-   ],
-   "rs": [
-    "RS0070366",
-    "RS0070534",
-    "RS0069987",
-    "RS0070297",
-    "RS0069913",
-    "RS0069690",
-    "RS0134223",
-    "RS0115191",
-    "RS0124813",
-    "RS0124812",
-    "RS0067249",
-    "RS0083730"
-   ],
-   "schlagworte": null,
-   "rsa": {
-    "RS0070366": "Beisatz: Hier: Verfahren nach § 22 Abs 1 Z 10 WGG. (T12)",
-    "RS0070534": "Vgl; Beis wie T5; Beis wie T6; Beisatz: Hier: Verfahren nach § 22 Abs 1 Z 10 WGG. (T7)",
-    "RS0069987": "Vgl; Beis wie T17",
-    "RS0070297": "Vgl; Beis wie T6; Beis wie T10",
-    "RS0069913": "Vgl",
-    "RS0069690": "Beis wie T1; Beisatz: Hier: Legionellenprüfungskosten. (T9)",
-    "RS0115191": "nur: Unter \"Schädlingen\", deren Bekämpfung gemäß § 21 Abs 1 Z 2 MRG als Betriebskosten verrechnet werden darf, sind nur tierische Schädlinge, nicht aber pflanzliche Organismen oder Viren zu verstehen. (T4)<br/>Beisatz: Hier: Legionellenprüfungskosten. (T5)",
-    "RS0124812": "Beis wie T1",
-    "RS0067249": "nur: Die als Betriebskosten verrechenbaren Auslagen sind im Gesetz taxativ aufgezählt. (T6)<br/>Beisatz: Hier: Legionellenprüfungskosten. (T5)<br/>Beisatz: Nur unmittelbar der Vertilgung von Schädlingen dienende Maßnahmen, nicht aber vorbeugende Maßnahmen sind Betriebskosten im Sinn des § 21 Abs 1 Z 2 MRG, selbst wenn sie durch Schädlingsplage notwendig geworden sind und deren künftiger Abwehr dienen. (T7)",
-    "RS0083730": "Vgl"
-   },
-   "rss": [
-    "RS0134223"
-   ],
-   "neu_ab": "2022-08-22",
-   "veroeffentlicht": "2022-10-08"
-  },
-  {
    "id": "JJT_20220829_OGH0002_0050OB00036_22P0000_000",
    "gz": [
     "5 Ob 36/22p"
@@ -73095,6 +73031,69 @@
    },
    "neu_ab": "2022-11-22",
    "veroeffentlicht": "2022-12-21"
+  },
+  {
+   "id": "JJT_20221124_OGH0002_0050OB00120_22S0000_000",
+   "gz": [
+    "5 Ob 120/22s"
+   ],
+   "datum": "2022-11-24",
+   "art": null,
+   "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20221124_OGH0002_0050OB00120_22S0000_000",
+   "normen": [
+    "MRG §21 Abs1",
+    "MRG §37 Abs3 Z2",
+    "MRG §37 Abs3 Z3",
+    "WGG 1979 §22 Abs4 Z1",
+    "MRG §37 Abs1 Z6",
+    "WGG 1979 §22 Abs1 Z1",
+    "MRG §3 Abs2 Z3",
+    "MRG §24 Abs1",
+    "WEG 2002 §32",
+    "WEG §32 Abs1",
+    "WEG §32 Abs5",
+    "MRG §17 Abs1",
+    "MRG §21, MRG §22, MRG §23",
+    "MRG §21 Abs1 Z2",
+    "AußStrG 2005 §62 Abs1 B1b",
+    "AußStrG 2005 §62 Abs1 B1d10",
+    "MRG §21 Abs1 Z8 idF WRN 2000",
+    "MRG §23 idF WRN 2000",
+    "MG §2 Abs2 Z6 C6",
+    "WGG 1979 §22 Abs1 Z10",
+    "WGG 1979 §22 Abs4 Z2"
+   ],
+   "rs": [
+    "RS0069690",
+    "RS0070366",
+    "RS0070534",
+    "RS0069987",
+    "RS0070297",
+    "RS0069913",
+    "RS0134223",
+    "RS0115191",
+    "RS0124813",
+    "RS0124812",
+    "RS0067249",
+    "RS0083730"
+   ],
+   "schlagworte": null,
+   "rsa": {
+    "RS0069690": "Beis wie T1; Beisatz: Hier: Legionellenprüfungskosten. (T9)",
+    "RS0070366": "Beisatz: Hier: Verfahren nach § 22 Abs 1 Z 10 WGG. (T12)",
+    "RS0070534": "Vgl; Beis wie T5; Beis wie T6; Beisatz: Hier: Verfahren nach § 22 Abs 1 Z 10 WGG. (T7)",
+    "RS0069987": "Vgl; Beis wie T17",
+    "RS0070297": "Vgl; Beis wie T6; Beis wie T10",
+    "RS0069913": "Vgl",
+    "RS0115191": "nur: Unter \"Schädlingen\", deren Bekämpfung gemäß § 21 Abs 1 Z 2 MRG als Betriebskosten verrechnet werden darf, sind nur tierische Schädlinge, nicht aber pflanzliche Organismen oder Viren zu verstehen. (T4)<br/>Beisatz: Hier: Legionellenprüfungskosten. (T5)",
+    "RS0124812": "Beis wie T1",
+    "RS0067249": "nur: Die als Betriebskosten verrechenbaren Auslagen sind im Gesetz taxativ aufgezählt. (T6)<br/>Beisatz: Hier: Legionellenprüfungskosten. (T5)<br/>Beisatz: Nur unmittelbar der Vertilgung von Schädlingen dienende Maßnahmen, nicht aber vorbeugende Maßnahmen sind Betriebskosten im Sinn des § 21 Abs 1 Z 2 MRG, selbst wenn sie durch Schädlingsplage notwendig geworden sind und deren künftiger Abwehr dienen. (T7)",
+    "RS0083730": "Vgl"
+   },
+   "rss": [
+    "RS0134223"
+   ],
+   "neu_ab": "2026-12-07"
   },
   {
    "id": "JJT_20221124_OGH0002_0090OB00089_22M0000_000",
@@ -74916,21 +74915,21 @@
    "art": "Ordentliche Erledigung (Sachentscheidung)",
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20230704_OGH0002_0050OB00089_23H0000_000",
    "normen": [
+    "MRG §15a",
+    "MRG §16",
+    "WWFSG 1989 §64 Abs2 Satz2",
     "ABGB §1094",
     "ABGB §1100 A",
     "MRG §16 Abs1",
     "MRG §37 Abs1 Z8",
     "MRG idF 3. WÄG §16 Abs8",
-    "MRG §26 Abs4",
-    "MRG §15a",
-    "MRG §16",
-    "WWFSG 1989 §64 Abs2 Satz2"
+    "MRG §26 Abs4"
    ],
    "rs": [
+    "RS0119201",
     "RS0020426",
     "RS0069523",
-    "RS0112326",
-    "RS0119201"
+    "RS0112326"
    ],
    "schlagworte": null,
    "rsa": {
@@ -82732,22 +82731,22 @@
    "art": "Ordentliche Erledigung (Sachentscheidung)",
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20251218_OGH0002_0050OB00127_25Z0000_000",
    "normen": [
-    "MRG §16 Abs8",
-    "MRG §16 Abs9",
-    "MRG §37 Abs1 Z8",
-    "MRG §16 Abs6",
-    "3. WÄG ArtII AbschnII Z5",
     "ZPO §500 Abs2 Z1 IIB2",
+    "MRG §37 Abs1 Z8",
     "MRG §37 Abs4",
     "AußStrG 2005 §59 Abs2",
     "AußStrG 2005 §59 Abs3",
-    "AußStrG 2005 §59 Abs4 Satz1"
+    "AußStrG 2005 §59 Abs4 Satz1",
+    "MRG §16 Abs8",
+    "MRG §16 Abs9",
+    "MRG §16 Abs6",
+    "3. WÄG ArtII AbschnII Z5"
    ],
    "rs": [
+    "RS0110735",
     "RS0135378",
     "RS0069723",
-    "RS0069701",
-    "RS0110735"
+    "RS0069701"
    ],
    "schlagworte": null,
    "rsa": {
@@ -85188,6 +85187,29 @@
    "veroeffentlicht": "2026-11-06"
   },
   {
+   "id": "JJT_20261001_OGH0002_0050OB00079_26T0000_000",
+   "gz": [
+    "5 Ob 79/26t"
+   ],
+   "datum": "2026-10-01",
+   "art": "Zurückweisung mangels erheblicher Rechtsfrage",
+   "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20261001_OGH0002_0050OB00079_26T0000_000",
+   "normen": [
+    "MRG §21 Abs1",
+    "WGG 1979 §22 Abs1 Z6"
+   ],
+   "rs": [
+    "RS0069690",
+    "RS0118030"
+   ],
+   "schlagworte": null,
+   "rsa": {
+    "RS0069690": "Beisatz: Hier: Kosten für die Versorgung eines Mietobjekts mit Wärme. (T10)"
+   },
+   "neu_ab": "2026-12-07",
+   "veroeffentlicht": "2026-12-06"
+  },
+  {
    "id": "JJT_20261001_OGH0002_0050OB00105_26S0000_000",
    "gz": [
     "5 Ob 105/26s"
@@ -85253,6 +85275,32 @@
    "veroeffentlicht": "2026-11-06"
   },
   {
+   "id": "JJT_20261001_OGH0002_0050OB00130_26T0000_000",
+   "gz": [
+    "5 Ob 130/26t"
+   ],
+   "datum": "2026-10-01",
+   "art": null,
+   "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20261001_OGH0002_0050OB00130_26T0000_000",
+   "normen": [
+    "ZPO §500 Abs2 Z1 IIB2",
+    "MRG §37 Abs1 Z8",
+    "MRG §37 Abs4",
+    "AußStrG 2005 §59 Abs2",
+    "AußStrG 2005 §59 Abs3",
+    "AußStrG 2005 §59 Abs4 Satz1"
+   ],
+   "rs": [
+    "RS0110735"
+   ],
+   "schlagworte": null,
+   "rsa": {
+    "RS0110735": "vgl"
+   },
+   "neu_ab": "2026-12-07",
+   "veroeffentlicht": "2026-12-05"
+  },
+  {
    "id": "JJT_20261020_OGH0002_0060OB00032_26P0000_000",
    "gz": [
     "6 Ob 32/26p"
@@ -85277,6 +85325,64 @@
    },
    "neu_ab": "2026-12-02",
    "veroeffentlicht": "2026-11-13"
+  },
+  {
+   "id": "JJT_20261020_OGH0002_0060OB00134_26P0000_000",
+   "gz": [
+    "6 Ob 134/26p"
+   ],
+   "datum": "2026-10-20",
+   "art": "Zurückweisung mangels erheblicher Rechtsfrage",
+   "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20261020_OGH0002_0060OB00134_26P0000_000",
+   "normen": [
+    "AußStrG §2 Abs2 Z5 F2",
+    "AußStrG §2 Abs2 Z6 G",
+    "AußStrG 2005 §13",
+    "AußStrG 2005 §31",
+    "FBG §24",
+    "MG §26",
+    "MRG §37",
+    "WEG 2002 §52"
+   ],
+   "rs": [
+    "RS0069653"
+   ],
+   "schlagworte": null,
+   "rsa": {
+    "RS0069653": "nur T9"
+   },
+   "neu_ab": "2026-12-07",
+   "veroeffentlicht": "2026-11-13"
+  },
+  {
+   "id": "JJT_20261022_OGH0002_0050OB00106_26P0000_000",
+   "gz": [
+    "5 Ob 106/26p"
+   ],
+   "datum": "2026-10-22",
+   "art": "Zurückweisung mangels erheblicher Rechtsfrage",
+   "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20261022_OGH0002_0050OB00106_26P0000_000",
+   "normen": [
+    "ABGB §886",
+    "MRG §16 Abs1 Z5",
+    "MRG §29 Abs1 Z3",
+    "MG §19 Abs6 B",
+    "MRG §29 Abs1",
+    "MRG §30 Abs2 Z13"
+   ],
+   "rs": [
+    "RS0101797",
+    "RS0068994",
+    "RS0124342"
+   ],
+   "schlagworte": null,
+   "rsa": {
+    "RS0101797": "vgl; Beisatz wie T2; Beisatz wie T4",
+    "RS0068994": "vgl; Beisatz wie T11",
+    "RS0124342": "Beisatz nur wie T1"
+   },
+   "neu_ab": "2026-12-07",
+   "veroeffentlicht": "2026-11-20"
   },
   {
    "id": "JJT_20261028_OGH0002_0030OB00171_26G0000_000",
@@ -85304,6 +85410,32 @@
    },
    "neu_ab": "2026-12-02",
    "veroeffentlicht": "2026-11-23"
+  },
+  {
+   "id": "JJT_20261104_OGH0002_0010OB00145_26V0000_000",
+   "gz": [
+    "1 Ob 145/26v"
+   ],
+   "datum": "2026-11-04",
+   "art": "Zurückweisung mangels erheblicher Rechtsfrage",
+   "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20261104_OGH0002_0010OB00145_26V0000_000",
+   "normen": [
+    "MRG §15a",
+    "MRG §16",
+    "WWFSG 1989 §64 Abs2 Satz2",
+    "MRG §16 Abs1"
+   ],
+   "rs": [
+    "RS0119201",
+    "RS0111097"
+   ],
+   "schlagworte": null,
+   "rsa": {
+    "RS0119201": "Beisatz: Hier: Zur Frage der Anwendbarkeit des § 6 Abs 1 Z 5 KSchG auf die Vereinbarung eines Staffelmietzinses. (T1)",
+    "RS0111097": "vgl; Beisatz: Hier: Zur Frage der Anwendbarkeit des § 6 Abs 1 Z 5 KSchG auf die Vereinbarung eines Staffelmietzinses. (T4)"
+   },
+   "neu_ab": "2026-12-07",
+   "veroeffentlicht": "2026-12-01"
   }
  ]
 }

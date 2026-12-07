@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02",
+ "stand": "2026-12-07",
  "quelle": "data.gv.at (Stadt Wien, Veröffentlichungen nach dem Informationsfreiheitsgesetz)",
  "parser_version": 3,
  "traeger": [
@@ -10985,15 +10985,6 @@
     "dist": "TOS (716801-2025)"
    },
    {
-    "id": "6d249a58-d914-4c03-b8b7-4473d0d46c43",
-    "titel": "Förderzusage für Totalsanierung (809154-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-03",
-    "link": "https://www.data.gv.at/datasets/6d249a58-d914-4c03-b8b7-4473d0d46c43?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NGQ1NWVlNjYtNzc5MS00ZTYwLWJlZjEtM2RhOTFlNjAxYzc2LWE1YTczODZlLWI4NzMtNDBiZS1hOTI2LWYzOWUwZDZkZmVkZA",
-    "dist": "TOS/FSTP (809154-2025)"
-   },
-   {
     "id": "0baede8a-7c9c-444d-85e6-33a24c952163",
     "titel": "Förderzusage für Sockelsanierung (1348857-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
@@ -11001,6 +10992,15 @@
     "link": "https://www.data.gv.at/datasets/0baede8a-7c9c-444d-85e6-33a24c952163?locale=de",
     "share": "https://dms.wien.gv.at/share/ifg/ZDQ3NTY1OWYtNTJjYi00Mzk1LWFiNDgtODZlMDE4YmIzM2VmLTRlYTQ5N2EzLWRiNzEtNDdlOS1hYjk0LTY2NjJkYmMxYTc1YQ",
     "dist": "SOS (1348857-2025)"
+   },
+   {
+    "id": "6d249a58-d914-4c03-b8b7-4473d0d46c43",
+    "titel": "Förderzusage für Totalsanierung (809154-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-04-03",
+    "link": "https://www.data.gv.at/datasets/6d249a58-d914-4c03-b8b7-4473d0d46c43?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NGQ1NWVlNjYtNzc5MS00ZTYwLWJlZjEtM2RhOTFlNjAxYzc2LWE1YTczODZlLWI4NzMtNDBiZS1hOTI2LWYzOWUwZDZkZmVkZA",
+    "dist": "TOS/FSTP (809154-2025)"
    },
    {
     "id": "46f5fb6d-68de-4ab6-b325-d7b94243f252",
