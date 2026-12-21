@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14",
+ "stand": "2026-12-21",
  "quelle": "data.gv.at (Stadt Wien, Veröffentlichungen nach dem Informationsfreiheitsgesetz)",
  "parser_version": 3,
  "traeger": [
@@ -281,6 +281,12 @@
    "pruefberichte": [],
    "btvg": [
     {
+     "titel": "\"Heimbau\" Gemeinnützige Bau-, Wohnungs- u. Siedlungsgenossenschaft registrierte Genossenschaft mit beschränkter Haftung - Bescheinigung § 7 Abs 6 Z 3 lit c BTVG (1480454-2026)",
+     "datum": "2026-12-18",
+     "link": "https://www.data.gv.at/datasets/51b9b22d-a53d-4c79-8d41-00b25d2d6d6b?locale=de",
+     "share": "https://dms.wien.gv.at/share/ifg/MDFlODI0MjUtYmEwOS00YjQ3LWI1MDYtNzZiMWJjZDUyNzA5LTVlYjU3MDM1LWUwOWUtNDZmMi1hOThjLTdmZjc0ZTUwMTIwMw"
+    },
+    {
      "titel": "\"Heimbau\" Gemeinnützige Bau-, Wohnungs- u. Siedlungsgenossenschaft registrierte Genossenschaft mit beschränkter Haftung - Bescheinigung § 7 Abs 6 Z 3 lit c BTVG (1207564-2026)",
      "datum": "2026-11-12",
      "link": "https://www.data.gv.at/datasets/14866aeb-af6d-42a0-aae7-db50a76573a3?locale=de",
@@ -425,7 +431,14 @@
    "summe_nicht_rueckzahlbar": 0,
    "summe_darlehen": 2101435.7,
    "pruefberichte": [],
-   "btvg": [],
+   "btvg": [
+    {
+     "titel": "Wohnbauvereinigung für Privatangestellte Gemeinnützige Gesellschaft mit beschränkter Haftung - Bescheinigung § 7 Abs 6 Z 3 lit c BTVG (616110-2026)",
+     "datum": "2026-12-18",
+     "link": "https://www.data.gv.at/datasets/f92f154e-54df-4b53-99b4-9ab08d0c5c94?locale=de",
+     "share": "https://dms.wien.gv.at/share/ifg/NjFhZWIxYzYtZTFiYy00MzQ1LWE5NmMtZTMyMjQxMmRjM2M4LWEwZDg4MmE5LTliMTYtNDUzZC1iYzI4LWMyMTk5NjE2ZmNjMQ"
+    }
+   ],
    "sonstige": []
   },
   {
@@ -842,7 +855,14 @@
    "summe_nicht_rueckzahlbar": 0,
    "summe_darlehen": 112782.0,
    "pruefberichte": [],
-   "btvg": [],
+   "btvg": [
+    {
+     "titel": "Gemeinnützige Ein- und Mehrfamilienhäuser Baugenossenschaft, registrierte Genossenschaft mit beschränkter Haftung - Bescheinigung § 7 Abs. 6 Z 3 lit. c BTVG (905351-2026)",
+     "datum": "2026-12-18",
+     "link": "https://www.data.gv.at/datasets/d7cb24a5-e1a6-442c-8672-efce236261fe?locale=de",
+     "share": "https://dms.wien.gv.at/share/ifg/MWEyOThkMGItMjBjYS00OTE2LWJjYWUtZWFkNDUyOThhN2ZjLThmZDc0YTA5LTcxMjYtNGQxOC04YzRlLWM1ZjhjOTNiM2E3Mg"
+    }
+   ],
    "sonstige": []
   },
   {
@@ -12483,6 +12503,15 @@
     "dist": "G-119- (268639-2026)"
    },
    {
+    "id": "f92f154e-54df-4b53-99b4-9ab08d0c5c94",
+    "titel": "Wohnbauvereinigung für Privatangestellte Gemeinnützige Gesellschaft mit beschränkter Haftung - Bescheinigung § 7 Abs 6 Z 3 lit c BTVG (616110-2026)",
+    "beschreibung": "Die Bescheinigung gemäß § 7 Abs 6 Z 3 lit c BTVG wird jährlich durch den Abschlussprüfer, einen Revisionsverband oder den Revisor des Bauträgers bis zum vereinbarten Bezugstermin für das oder mehrere Bauvorhaben ausgestellt und bestätigt, dass für den fristgerecht erstellten Jahresabschluss ein uneingeschränkter Bestätigungsvermerk erteilt wurde sowie dass allfällige Rückforderungsansprüche der Er",
+    "datum": "2026-12-18",
+    "link": "https://www.data.gv.at/datasets/f92f154e-54df-4b53-99b4-9ab08d0c5c94?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NjFhZWIxYzYtZTFiYy00MzQ1LWE5NmMtZTMyMjQxMmRjM2M4LWEwZDg4MmE5LTliMTYtNDUzZC1iYzI4LWMyMTk5NjE2ZmNjMQ",
+    "dist": "Wohnbauvereinigung für Privatangestellte Gemeinnützige Gesellschaft mit beschränkter Haftung - Bescheinigung § 7 Abs 6 Z 3 lit c BTVG (616110-2026)"
+   },
+   {
     "id": "14866aeb-af6d-42a0-aae7-db50a76573a3",
     "titel": "\"Heimbau\" Gemeinnützige Bau-, Wohnungs- u. Siedlungsgenossenschaft registrierte Genossenschaft mit beschränkter Haftung - Bescheinigung § 7 Abs 6 Z 3 lit c BTVG (1207564-2026)",
     "beschreibung": "Die Bescheinigung gemäß § 7 Abs 6 Z 3 lit c BTVG wird jährlich durch den Abschlussprüfer, einen Revisionsverband oder den Revisor des Bauträgers bis zum vereinbarten Bezugstermin für das oder mehrere Bauvorhaben ausgestellt und bestätigt, dass für den fristgerecht erstellten Jahresabschluss ein uneingeschränkter Bestätigungsvermerk erteilt wurde sowie dass allfällige Rückforderungsansprüche der Er",
@@ -12490,6 +12519,24 @@
     "link": "https://www.data.gv.at/datasets/14866aeb-af6d-42a0-aae7-db50a76573a3?locale=de",
     "share": "https://dms.wien.gv.at/share/ifg/MzhjNTcyODYtMTVjZS00NGQ2LTk0OTgtYzg4Nzc5NWY4MWE1LTBlOWExMjBlLTBiMjMtNDEwZS1iMDBkLWQxZWFlMzg0MTdlMA",
     "dist": "G-43- (1207564-2026)"
+   },
+   {
+    "id": "51b9b22d-a53d-4c79-8d41-00b25d2d6d6b",
+    "titel": "\"Heimbau\" Gemeinnützige Bau-, Wohnungs- u. Siedlungsgenossenschaft registrierte Genossenschaft mit beschränkter Haftung - Bescheinigung § 7 Abs 6 Z 3 lit c BTVG (1480454-2026)",
+    "beschreibung": "Die Bescheinigung gemäß § 7 Abs 6 Z 3 lit c BTVG wird jährlich durch den Abschlussprüfer, einen Revisionsverband oder den Revisor des Bauträgers bis zum vereinbarten Bezugstermin für das oder mehrere Bauvorhaben ausgestellt und bestätigt, dass für den fristgerecht erstellten Jahresabschluss ein uneingeschränkter Bestätigungsvermerk erteilt wurde sowie dass allfällige Rückforderungsansprüche der Er",
+    "datum": "2026-12-18",
+    "link": "https://www.data.gv.at/datasets/51b9b22d-a53d-4c79-8d41-00b25d2d6d6b?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MDFlODI0MjUtYmEwOS00YjQ3LWI1MDYtNzZiMWJjZDUyNzA5LTVlYjU3MDM1LWUwOWUtNDZmMi1hOThjLTdmZjc0ZTUwMTIwMw",
+    "dist": "\"Heimbau\" Gemeinnützige Bau-, Wohnungs- u. Siedlungsgenossenschaft registrierte Genossenschaft mit beschränkter Haftung - Bescheinigung § 7 Abs 6 Z 3 lit c BTVG (1480454-2026)"
+   },
+   {
+    "id": "d7cb24a5-e1a6-442c-8672-efce236261fe",
+    "titel": "Gemeinnützige Ein- und Mehrfamilienhäuser Baugenossenschaft, registrierte Genossenschaft mit beschränkter Haftung - Bescheinigung § 7 Abs. 6 Z 3 lit. c BTVG (905351-2026)",
+    "beschreibung": "Die Bescheinigung gemäß § 7 Abs 6 Z 3 lit c BTVG wird jährlich durch den Abschlussprüfer, einen Revisionsverband oder den Revisor des Bauträgers bis zum vereinbarten Bezugstermin für das oder mehrere Bauvorhaben ausgestellt und bestätigt, dass für den fristgerecht erstellten Jahresabschluss ein uneingeschränkter Bestätigungsvermerk erteilt wurde sowie dass allfällige Rückforderungsansprüche der Er",
+    "datum": "2026-12-18",
+    "link": "https://www.data.gv.at/datasets/d7cb24a5-e1a6-442c-8672-efce236261fe?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MWEyOThkMGItMjBjYS00OTE2LWJjYWUtZWFkNDUyOThhN2ZjLThmZDc0YTA5LTcxMjYtNGQxOC04YzRlLWM1ZjhjOTNiM2E3Mg",
+    "dist": "Gemeinnützige Ein- und Mehrfamilienhäuser Baugenossenschaft, registrierte Genossenschaft mit beschränkter Haftung - Bescheinigung § 7 Abs. 6 Z 3 lit. c BTVG (905351-2026)"
    }
   ],
   "sonstige": [

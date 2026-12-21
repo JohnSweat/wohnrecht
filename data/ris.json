@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14",
+ "stand": "2026-12-21",
  "quelle": "Rechtsinformationssystem des Bundes (RIS), CC BY 4.0",
  "aufbau": "Entscheidungen aus den Ketten der Rechtssätze",
  "normen": [
@@ -1721,13 +1721,13 @@
     "MRG §24 Abs1"
    ],
    "rs": [
-    "RS0101592",
-    "RS0070297"
+    "RS0070297",
+    "RS0101592"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0101592": "Vgl auch; Beis wie T3",
-    "RS0070297": "nur T3"
+    "RS0070297": "nur T3",
+    "RS0101592": "Vgl auch; Beis wie T3"
    },
    "neu_ab": "2005-07-12",
    "veroeffentlicht": "2005-08-11"
@@ -5352,8 +5352,8 @@
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20060711_OGH0002_0050OB00157_06H0000_000",
    "normen": [
     "MRG §16",
-    "MRG §58 Abs4",
-    "RBG 1971 allg",
+    "MRG §53",
+    "RBG 1971 §12 Abs3",
     "WWG §15 Abs9",
     "WWG §15 Abs10",
     "WWG §15 Abs11",
@@ -5361,12 +5361,12 @@
     "WWG §15 Abs13",
     "WWG §15 Abs14",
     "WWG §15 Abs15",
-    "MRG §53",
-    "RBG 1971 §12 Abs3"
+    "MRG §58 Abs4",
+    "RBG 1971 allg"
    ],
    "rs": [
-    "RS0069995",
-    "RS0069952"
+    "RS0069952",
+    "RS0069995"
    ],
    "schlagworte": null,
    "neu_ab": "2006-07-11",
@@ -12939,24 +12939,24 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20080514_OGH0002_0050OB00287_07B0000_000",
    "normen": [
-    "MRG §24 Abs1",
     "MRG §3 Abs2 Z3",
+    "MRG §24 Abs1",
     "WEG 2002 §32",
     "WEG §32 Abs1",
     "WEG §32 Abs5"
    ],
    "rs": [
-    "RS0101592",
-    "RS0109557",
     "RS0069987",
-    "RS0070297"
+    "RS0070297",
+    "RS0101592",
+    "RS0109557"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0101592": "Vgl auch; Beisatz: Nach herrschender Ansicht setzt das Vorliegen einer Gemeinschaftsanlage im Sinn des § 24 Abs 1 MRG voraus, dass es jedem Mieter rechtlich freisteht, sie - gegen Beteiligung an den Kosten des Betriebs - zu benützen. (T4)<br/>Beisatz: Es darf also kein Mieter rechtlich von der Benützung der Gemeinschaftsanlage ausgeschlossen sein. (T5)",
-    "RS0109557": "Vgl auch; Beisatz: Der Aspekt der objektiven Nutzungsmöglichkeit kann als ein Korrektiv für Fälle erkannt werden, in denen die Wahrnehmung eines eingeräumten Rechts - unter verständiger Berücksichtigung der bestehenden Sach- und Vertragslage - praktisch zwangsläufig an faktischen Umständen scheitern muss. (T2)",
     "RS0069987": "Auch; Beis ähnlich wie T10; Beisatz: Es darf also kein Mieter rechtlich von der Benützung der Gemeinschaftsanlage ausgeschlossen sein. (T12)<br/>Beisatz: Liegt eine solche Gemeinschaftsanlage vor, dann dürfen (ausschließlich) die Gesamtkosten des Betriebs auf die zur Benützung berechtigten Mieter überwälzt werden, während der Erhaltungsaufwand, also die Kosten für Arbeiten, die zur Aufrechterhaltung des Betriebs auflaufen, aus den Hauptmietzins(reserv)en zu decken sind. (T13)<br/>Beisatz: Liegt dagegen keine Gemeinschaftsanlage vor, sind die Kosten für Instandhaltung nach der Vereinbarung zu tragen, die der Vermieter mit den Mitgliedern der Nutzungsgemeinschaft abgeschlossen hat. (T14)<br/>Beisatz: Der Aspekt der objektiven Nutzungsmöglichkeit kann als ein Korrektiv für Fälle erkannt werden, in denen die Wahrnehmung eines eingeräumten Rechts - unter verständiger Berücksichtigung der bestehenden Sach- und Vertragslage - praktisch zwangsläufig an faktischen Umständen scheitern muss. (T15)<br/>Bem: Zur objektiven Nutzungsmöglichkeit siehe RS0109557. (T16)",
-    "RS0070297": "Vgl; Beisatz: Nach herrschender Ansicht setzt das Vorliegen einer Gemeinschaftsanlage im Sinn des § 24 Abs 1 MRG voraus, dass es jedem Mieter rechtlich freisteht, sie - gegen Beteiligung an den Kosten des Betriebs - zu benützen. (T4)<br/>Beisatz: Es darf also kein Mieter rechtlich von der Benützung der Gemeinschaftsanlage ausgeschlossen sein. (T5)<br/>Beisatz: Liegt eine solche Gemeinschaftsanlage vor, dann dürfen (ausschließlich) die Gesamtkosten des Betriebs auf die zur Benützung berechtigten Mieter überwälzt werden, während der Erhaltungsaufwand, also die Kosten für Arbeiten, die zur Aufrechterhaltung des Betriebs auflaufen, aus den Hauptmietzins(reserv)en zu decken sind. (T6)<br/>Beisatz: Liegt dagegen keine Gemeinschaftsanlage vor, sind die Kosten für Instandhaltung nach der Vereinbarung zu tragen, die der Vermieter mit den Mitgliedern der Nutzungsgemeinschaft abgeschlossen hat. (T7)<br/>Beisatz: Der Aspekt der objektiven Nutzungsmöglichkeit kann als ein Korrektiv für Fälle erkannt werden, in denen die Wahrnehmung eines eingeräumten Rechts - unter verständiger Berücksichtigung der bestehenden Sach- und Vertragslage - praktisch zwangsläufig an faktischen Umständen scheitern muss. (T8)<br/>Bem: Zur objektiven Nutzungsmöglichkeit siehe RS0109557. (T9)"
+    "RS0070297": "Vgl; Beisatz: Nach herrschender Ansicht setzt das Vorliegen einer Gemeinschaftsanlage im Sinn des § 24 Abs 1 MRG voraus, dass es jedem Mieter rechtlich freisteht, sie - gegen Beteiligung an den Kosten des Betriebs - zu benützen. (T4)<br/>Beisatz: Es darf also kein Mieter rechtlich von der Benützung der Gemeinschaftsanlage ausgeschlossen sein. (T5)<br/>Beisatz: Liegt eine solche Gemeinschaftsanlage vor, dann dürfen (ausschließlich) die Gesamtkosten des Betriebs auf die zur Benützung berechtigten Mieter überwälzt werden, während der Erhaltungsaufwand, also die Kosten für Arbeiten, die zur Aufrechterhaltung des Betriebs auflaufen, aus den Hauptmietzins(reserv)en zu decken sind. (T6)<br/>Beisatz: Liegt dagegen keine Gemeinschaftsanlage vor, sind die Kosten für Instandhaltung nach der Vereinbarung zu tragen, die der Vermieter mit den Mitgliedern der Nutzungsgemeinschaft abgeschlossen hat. (T7)<br/>Beisatz: Der Aspekt der objektiven Nutzungsmöglichkeit kann als ein Korrektiv für Fälle erkannt werden, in denen die Wahrnehmung eines eingeräumten Rechts - unter verständiger Berücksichtigung der bestehenden Sach- und Vertragslage - praktisch zwangsläufig an faktischen Umständen scheitern muss. (T8)<br/>Bem: Zur objektiven Nutzungsmöglichkeit siehe RS0109557. (T9)",
+    "RS0101592": "Vgl auch; Beisatz: Nach herrschender Ansicht setzt das Vorliegen einer Gemeinschaftsanlage im Sinn des § 24 Abs 1 MRG voraus, dass es jedem Mieter rechtlich freisteht, sie - gegen Beteiligung an den Kosten des Betriebs - zu benützen. (T4)<br/>Beisatz: Es darf also kein Mieter rechtlich von der Benützung der Gemeinschaftsanlage ausgeschlossen sein. (T5)",
+    "RS0109557": "Vgl auch; Beisatz: Der Aspekt der objektiven Nutzungsmöglichkeit kann als ein Korrektiv für Fälle erkannt werden, in denen die Wahrnehmung eines eingeräumten Rechts - unter verständiger Berücksichtigung der bestehenden Sach- und Vertragslage - praktisch zwangsläufig an faktischen Umständen scheitern muss. (T2)"
    },
    "neu_ab": "2008-05-14",
    "veroeffentlicht": "2008-06-13"
@@ -14050,36 +14050,36 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20080826_OGH0002_0050OB00087_08T0000_000",
    "normen": [
+    "MRG §3 Abs2 Z3",
+    "MRG §24 Abs1",
+    "WEG 2002 §32",
+    "WEG §32 Abs1",
+    "WEG §32 Abs5",
     "MRG §18",
     "MRG §18a",
     "MRG §37 Abs3 Z11 idF WohnAußStrBeglG",
     "MRG §39 Abs1",
     "AußStrG §2 Abs2 Z5 F2",
-    "MRG §39",
-    "MRG §24 Abs1",
-    "MRG §3 Abs2 Z3",
-    "WEG 2002 §32",
-    "WEG §32 Abs1",
-    "WEG §32 Abs5"
+    "MRG §39"
    ],
    "rs": [
+    "RS0069987",
+    "RS0070297",
     "RS0070055",
     "RS0006307",
     "RS0101592",
     "RS0109557",
-    "RS0097525",
-    "RS0069987",
-    "RS0070297"
+    "RS0097525"
    ],
    "schlagworte": null,
    "rsa": {
+    "RS0069987": "Beisatz: Nach herrschender Auffassung besteht das Wesen einer Gemeinschaftsanlage im Sinn des § 24 Abs 1 MRG darin, dass es jedem Mieter rechtlich (= vereinbarungsgemäß) freisteht, sie gegen Beteiligung an den Kosten des Betriebs zu benützen. (T17)<br/>Beisatz: Kein Mieter, für den eine Benützung des Aufzugs sinnvoll ist, darf vertraglich von der Benützung ausgeschlossen sein. (T18)<br/>Beisatz: Wenn also der Bestandgeber dem Rechnung trägt und jenen Mietern, für die eine sinnhafte Aufzugsbenützung und damit Betriebskostentragung nicht in Betracht kommt, ein Benützungsrecht gar nicht erst einräumt, entsteht dadurch keine Sondervereinbarung mit den übrigen Mietern, die vereinbarungsgemäß gegen anteilige Tragung der Betriebskosten zur Benützung berechtigt sind. (T19)",
+    "RS0070297": "Vgl; Beisatz: Nach herrschender Auffassung besteht das Wesen einer Gemeinschaftsanlage im Sinn des § 24 Abs 1 MRG darin, dass es jedem Mieter rechtlich (= vereinbarungsgemäß) freisteht, sie gegen Beteiligung an den Kosten des Betriebs zu benützen. (T10)<br/>Beisatz: Kein Mieter, für den eine Benützung des Aufzugs sinnvoll ist, darf vertraglich von der Benützung ausgeschlossen sein. (T11) Beisatz: Wenn also der Bestandgeber dem Rechnung trägt und jenen Mietern, für die eine sinnhafte Aufzugsbenützung und damit Betriebskostentragung nicht in Betracht kommt, ein Benützungsrecht gar nicht erst einräumt, entsteht dadurch keine Sondervereinbarung mit den übrigen Mietern, die vereinbarungsgemäß gegen anteilige Tragung der Betriebskosten zur Benützung berechtigt sind. (T12)",
     "RS0070055": "Vgl; Beisatz: Die zwingende Prozessvoraussetzung des § 39 Abs 1 MRG ist durch die Anrufung der Schlichtungsstelle seitens der Antragstellerin gewährleistet, weil es ausreicht, dass „die Sache vorher bei der Gemeinde anhängig gemacht worden ist\". Selbst wenn die Verwaltungsbehörde eine Einstellung des Verfahrens unrichtigerweise verfügte, weil nur eine wirksame Anrufung des Gerichts gemäß § 40 Abs 2 MRG eine Einstellung gerechtfertigt hätte und sich die Fortsetzung des Verwaltungsverfahrens über Antrag der Antragstellerin ebenfalls als unrichtige Vorgangsweise darstellte, würden allfällige Verfahrensfehler im vorgeschalteten Verwaltungsverfahren nicht auf das gerichtliche Verfahren durchschlagen. Es wäre damit jeder der Parteien freigestanden, gemäß § 40 Abs 2 MRG ohne Fristbindung durch (neuerliche) Anrufung des Gerichts den Zuständigkeitsübergang an das Gericht zu bewirken. (T7)<br/>Beisatz: Eine allfällige Mangelhaftigkeit oder sogar Nichtigkeit des Verfahrens oder der Entscheidung der Schlichtungsstelle ist bedeutungslos, tritt doch durch die Anrufung des Gerichts die Entscheidung der Gemeinde jedenfalls außer Kraft. (T8)",
     "RS0006307": "Vgl; Beisatz: Eine allfällige Mangelhaftigkeit oder sogar Nichtigkeit des Verfahrens oder der Entscheidung der Schlichtungsstelle ist bedeutungslos, tritt doch durch die Anrufung des Gerichts die Entscheidung der Gemeinde jedenfalls außer Kraft. (T13)",
     "RS0101592": "Vgl auch; Beisatz: Eine sogenannte „Aufzugsgemeinschaft\", als Summe aus den aus einer Sondernutzungsvereinbarung Berechtigten und dem Bestandgeber, entsteht nur durch die Vereinbarung, dass nur bestimmten Mietern, die sich (in der Regel) an den Errichtungskosten beteiligt haben, die Sondernutzung am Aufzug zusteht und weiteren Mietern nur zu bestimmten Bedingungen ein Benützungsrecht eingeräumt werden darf (gegen Zahlung eines über die Kosten des Betriebs hinausgehenden Entgelts). (T6)",
     "RS0109557": "Vgl; Beisatz: Wenn also der Bestandgeber dem Rechnung trägt und jenen Mietern, für die eine sinnhafte Aufzugsbenützung und damit Betriebskostentragung nicht in Betracht kommt, ein Benützungsrecht gar nicht erst einräumt, entsteht dadurch keine Sondervereinbarung mit den übrigen Mietern, die vereinbarungsgemäß gegen anteilige Tragung der Betriebskosten zur Benützung berechtigt sind. (T3)",
-    "RS0097525": "Vgl auch; Beisatz: Eine sogenannte „Aufzugsgemeinschaft\", als Summe aus den aus einer Sondernutzungsvereinbarung Berechtigten und dem Bestandgeber, entsteht nur durch die Vereinbarung, dass nur bestimmten Mietern, die sich (in der Regel) an den Errichtungskosten beteiligt haben, die Sondernutzung am Aufzug zusteht und weiteren Mietern nur zu bestimmten Bedingungen ein Benützungsrecht eingeräumt werden darf (gegen Zahlung eines über die Kosten des Betriebs hinausgehenden Entgelts). (T4)",
-    "RS0069987": "Beisatz: Nach herrschender Auffassung besteht das Wesen einer Gemeinschaftsanlage im Sinn des § 24 Abs 1 MRG darin, dass es jedem Mieter rechtlich (= vereinbarungsgemäß) freisteht, sie gegen Beteiligung an den Kosten des Betriebs zu benützen. (T17)<br/>Beisatz: Kein Mieter, für den eine Benützung des Aufzugs sinnvoll ist, darf vertraglich von der Benützung ausgeschlossen sein. (T18)<br/>Beisatz: Wenn also der Bestandgeber dem Rechnung trägt und jenen Mietern, für die eine sinnhafte Aufzugsbenützung und damit Betriebskostentragung nicht in Betracht kommt, ein Benützungsrecht gar nicht erst einräumt, entsteht dadurch keine Sondervereinbarung mit den übrigen Mietern, die vereinbarungsgemäß gegen anteilige Tragung der Betriebskosten zur Benützung berechtigt sind. (T19)",
-    "RS0070297": "Vgl; Beisatz: Nach herrschender Auffassung besteht das Wesen einer Gemeinschaftsanlage im Sinn des § 24 Abs 1 MRG darin, dass es jedem Mieter rechtlich (= vereinbarungsgemäß) freisteht, sie gegen Beteiligung an den Kosten des Betriebs zu benützen. (T10)<br/>Beisatz: Kein Mieter, für den eine Benützung des Aufzugs sinnvoll ist, darf vertraglich von der Benützung ausgeschlossen sein. (T11) Beisatz: Wenn also der Bestandgeber dem Rechnung trägt und jenen Mietern, für die eine sinnhafte Aufzugsbenützung und damit Betriebskostentragung nicht in Betracht kommt, ein Benützungsrecht gar nicht erst einräumt, entsteht dadurch keine Sondervereinbarung mit den übrigen Mietern, die vereinbarungsgemäß gegen anteilige Tragung der Betriebskosten zur Benützung berechtigt sind. (T12)"
+    "RS0097525": "Vgl auch; Beisatz: Eine sogenannte „Aufzugsgemeinschaft\", als Summe aus den aus einer Sondernutzungsvereinbarung Berechtigten und dem Bestandgeber, entsteht nur durch die Vereinbarung, dass nur bestimmten Mietern, die sich (in der Regel) an den Errichtungskosten beteiligt haben, die Sondernutzung am Aufzug zusteht und weiteren Mietern nur zu bestimmten Bedingungen ein Benützungsrecht eingeräumt werden darf (gegen Zahlung eines über die Kosten des Betriebs hinausgehenden Entgelts). (T4)"
    },
    "neu_ab": "2008-08-26",
    "veroeffentlicht": "2008-09-25"
@@ -17845,8 +17845,8 @@
     "RS0124813",
     "RS0124812",
     "RS0124817",
-    "RS0124814",
     "RS0124816",
+    "RS0124814",
     "RS0124815"
    ],
    "schlagworte": null,
@@ -17858,8 +17858,8 @@
     "RS0124813",
     "RS0124812",
     "RS0124817",
-    "RS0124814",
     "RS0124816",
+    "RS0124814",
     "RS0124815"
    ],
    "neu_ab": "2009-04-14",
@@ -19594,8 +19594,8 @@
     "RS0070461",
     "RS0124813",
     "RS0124812",
-    "RS0124814",
     "RS0124816",
+    "RS0124814",
     "RS0050060"
    ],
    "schlagworte": null,
@@ -19603,8 +19603,8 @@
     "RS0070461": "Vgl; Beis ähnlich wie T2",
     "RS0124813": "Vgl; Beisatz: Stets ist die Prämisse zu beachten, dass die Höchstgrenze für die Überwälzbarkeit als Betriebskosten iSd § 21 MRG in jedem Fall die Angemessenheit der Hausbetreuungskosten bildet. (T2)",
     "RS0124812": "Beisatz: Die Kernelemente der zu erbringenden Leistungen bilden daher die Reinhaltung, Wartung und Beaufsichtigung des Hauses bezogen auf Arbeiten an allgemeinen Teilen der Liegenschaft und die Betreuungspflicht des Liegenschaftseigentümers gemäß § 93 StVO für die Gehsteige (so schon 5 Ob 99/06d, 5 Ob 193/07d). (T1)",
-    "RS0124814": "Beisatz: Die Zulässigkeit einer solchen Mischform steht unter der stets zu beachtenden Prämisse, dass die Höchstgrenze für die Überwälzbarkeit als Betriebskosten iSd § 21 MRG in jedem Fall die Angemessenheit der Hausbetreuungskosten bildet. (T1)",
     "RS0124816": "Vgl; Beisatz: Auch Energiekosten, die in den als Arbeitsplatz für Hausbetreuer bereitgestellten Räumlichkeiten auflaufen, und die durch diese Einrichtung verursachten Kommunikationskosten sind nicht überwälzbar. (T1)",
+    "RS0124814": "Beisatz: Die Zulässigkeit einer solchen Mischform steht unter der stets zu beachtenden Prämisse, dass die Höchstgrenze für die Überwälzbarkeit als Betriebskosten iSd § 21 MRG in jedem Fall die Angemessenheit der Hausbetreuungskosten bildet. (T1)",
     "RS0050060": "nur T2"
    },
    "neu_ab": "2009-09-01",
@@ -19716,29 +19716,29 @@
    "normen": [
     "MRG §21 Abs1",
     "MRG §24",
-    "MRG §21 Abs1 Z2",
-    "MG §2 Abs2 Z6 C6",
     "MRG §24 Abs2",
     "WGG §14 Abs1 Z5",
     "WGG §14 Abs1 Z7",
-    "WGG §14a Abs2 Z3"
+    "WGG §14a Abs2 Z3",
+    "MRG §21 Abs1 Z2",
+    "MG §2 Abs2 Z6 C6"
    ],
    "rs": [
     "RS0069690",
     "RS0070271",
+    "RS0105720",
     "RS0115191",
     "RS0067249",
-    "RS0070313",
-    "RS0105720"
+    "RS0070313"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0069690": "Beis wie T1; Beis wie T7",
     "RS0070271": "Vgl auch; Beisatz: Bei Grünanlagen ist der Begriff „Betrieb\" als Betreuung im Sinn ihrer laufenden Pflege zu verstehen. Auf diese Art ist die Abgrenzung zwischen Betriebs- und Erhaltungsaufwand vorzunehmen. (T2)",
+    "RS0105720": "Vgl; Beisatz: Bei Grünanlagen ist der Begriff „Betrieb\" als Betreuung im Sinn ihrer laufenden Pflege zu verstehen. Auf diese Art ist die Abgrenzung zwischen Betriebs- und Erhaltungsaufwand vorzunehmen. (T1); Beisatz: Zur laufenden Pflege einer Grünfläche könnte allenfalls die jahreszeitlich bedingte oder sonst regelmäßig notwendige Erneuerung von (Klein-)Pflanzen gerechnet werden, die Entfernung eines abgestorbenen Baumes, eine deshalb erforderliche Ersatzbepflanzung und die erstmalige (neue) Anpflanzung bisher nicht vorhandener Gartenpflanzen sind aber schon ihrer Art nach Maßnahmen, die über die bloß regelmäßige Gartenbetreuung hinausgehen und daher - unabhängig von der Höhe dieser Aufwendungen - nicht mehr zu den Betriebskosten zu rechnen. (T2)",
     "RS0115191": "Vgl; Beis wie T1 nur: Schädlinge sind Lebewesen (tierische Organismen), von denen eine Gefahr der Beschädigung des Hauses oder eine Gesundheitsgefahr für dessen Bewohner ausgeht, worunter - jedenfalls im Stadtgebiet - auch Tauben zu zählen sind. (T2)",
     "RS0067249": "Vgl; Beis wie T2; Beisatz: Hier: Die Kosten für die Anbringung eines Taubennetzes sind nicht als Betriebskosten anzuerkennen. (T4)",
-    "RS0070313": "Vgl auch; Beisatz: Bei Grünanlagen ist der Begriff „Betrieb\" als Betreuung im Sinn ihrer laufenden Pflege zu verstehen. Auf diese Art ist die Abgrenzung zwischen Betriebs- und Erhaltungsaufwand vorzunehmen. (T1)",
-    "RS0105720": "Vgl; Beisatz: Bei Grünanlagen ist der Begriff „Betrieb\" als Betreuung im Sinn ihrer laufenden Pflege zu verstehen. Auf diese Art ist die Abgrenzung zwischen Betriebs- und Erhaltungsaufwand vorzunehmen. (T1); Beisatz: Zur laufenden Pflege einer Grünfläche könnte allenfalls die jahreszeitlich bedingte oder sonst regelmäßig notwendige Erneuerung von (Klein-)Pflanzen gerechnet werden, die Entfernung eines abgestorbenen Baumes, eine deshalb erforderliche Ersatzbepflanzung und die erstmalige (neue) Anpflanzung bisher nicht vorhandener Gartenpflanzen sind aber schon ihrer Art nach Maßnahmen, die über die bloß regelmäßige Gartenbetreuung hinausgehen und daher - unabhängig von der Höhe dieser Aufwendungen - nicht mehr zu den Betriebskosten zu rechnen. (T2)"
+    "RS0070313": "Vgl auch; Beisatz: Bei Grünanlagen ist der Begriff „Betrieb\" als Betreuung im Sinn ihrer laufenden Pflege zu verstehen. Auf diese Art ist die Abgrenzung zwischen Betriebs- und Erhaltungsaufwand vorzunehmen. (T1)"
    },
    "neu_ab": "2009-09-01",
    "veroeffentlicht": "2009-11-02"
@@ -21525,14 +21525,14 @@
     "ABGB §879 Abs3 E",
     "MRG §30 Abs2 Z13",
     "MRG §21 Abs1",
+    "KSchG §6 Abs3",
+    "MRG §21 Abs1 Z6",
     "ABGB §1096 A2",
     "MG §19 Abs2 Z4 Aa",
     "MRG §30 Abs2 Z3 B",
     "MRG §3 Abs2 Z1",
     "WEG 2002 §28 Abs1 Z1",
     "WEG 2002 §29 Abs1",
-    "KSchG §6 Abs3",
-    "MRG §21 Abs1 Z6",
     "ABGB §1295 IIa2",
     "MRG §3 Abs2 Z2",
     "MRG §8 Abs1",
@@ -21544,30 +21544,30 @@
    "rs": [
     "RS0070712",
     "RS0069690",
+    "RS0122134",
     "RS0021148",
     "RS0069976",
-    "RS0122134",
     "RS0114553",
     "RS0125597",
     "RS0121431",
     "RS0069807",
     "RS0069698",
-    "RS0070703",
-    "RS0070742"
+    "RS0070742",
+    "RS0070703"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0070712": "Vgl; Beisatz: Hier: Eine Mietvertragsklausel, welche nach dem Wortlaut dem Vermieter die Möglichkeit der Beendigung des Bestandverhältnisses bei Begründung von Wohnungseigentum einräumt, ist unzulässig, weil damit der Kündigungsschutz unterlaufen würde. (T5)",
     "RS0069690": "Auch; Beis wie T5; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T8)",
+    "RS0122134": "Vgl auch; Beisatz: Hier: Eine Mietvertragsklausel, welche die Überwälzung der Kosten für eine Glasbruch- und Sturmschadenversicherung vorsieht, verstößt im Hinblick auf § 21 Abs 1 Z 6 MRG gegen das Transparenzgebot. (T1)",
     "RS0021148": "Auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T1)",
     "RS0069976": "Auch; Beis wie T5; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T7)",
-    "RS0122134": "Vgl auch; Beisatz: Hier: Eine Mietvertragsklausel, welche die Überwälzung der Kosten für eine Glasbruch- und Sturmschadenversicherung vorsieht, verstößt im Hinblick auf § 21 Abs 1 Z 6 MRG gegen das Transparenzgebot. (T1)",
     "RS0114553": "Auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T3)",
     "RS0121431": "Vgl; Bem: Hier: Mietvertragsklausel, bei welcher insbesondere durch die zweimalige Verwendung des Wortes „etc\" unklar bleibt, welche Aufwendungen „Bewirtschaftskosten\" darstellen. (T1)",
     "RS0069807": "Auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T2)",
     "RS0069698": "Auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T4)",
-    "RS0070703": "Vgl auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T1)",
-    "RS0070742": "Vgl auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T1)"
+    "RS0070742": "Vgl auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T1)",
+    "RS0070703": "Vgl auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T1)"
    },
    "rss": [
     "RS0125597"
@@ -21730,18 +21730,18 @@
     "MG §19 Abs2 Z11 A",
     "MG §19 Abs2 Z11 D1",
     "MRG §30 Abs2 Z5 A",
-    "ABGB §92 B",
+    "ABGB §97",
     "MRG §30 Abs2 Z4 Fall1 D",
     "MRG §30 Abs2 Z4 Fall1 E",
-    "ABGB §97"
+    "ABGB §92 B"
    ],
    "rs": [
     "RS0069957",
     "RS0042789",
     "RS0068181",
     "RS0069751",
-    "RS0074969",
-    "RS0074968"
+    "RS0074968",
+    "RS0074969"
    ],
    "schlagworte": null,
    "rsa": {
@@ -23002,8 +23002,8 @@
    "rs": [
     "RS0125842",
     "RS0116236",
-    "RS0125840",
-    "RS0125841"
+    "RS0125841",
+    "RS0125840"
    ],
    "schlagworte": null,
    "rsa": {
@@ -23012,8 +23012,8 @@
    },
    "rss": [
     "RS0125842",
-    "RS0125840",
-    "RS0125841"
+    "RS0125841",
+    "RS0125840"
    ],
    "neu_ab": "2010-03-25",
    "veroeffentlicht": "2010-06-10"
@@ -23108,9 +23108,9 @@
     "RS0070204",
     "RS0069757",
     "RS0069638",
-    "RS0125900",
-    "RS0125899",
     "RS0125901",
+    "RS0125899",
+    "RS0125900",
     "RS0070018",
     "RS0070031"
    ],
@@ -23126,9 +23126,9 @@
     "RS0070031": "Vgl; Beis ähnlich wie T1"
    },
    "rss": [
-    "RS0125900",
+    "RS0125901",
     "RS0125899",
-    "RS0125901"
+    "RS0125900"
    ],
    "neu_ab": "2010-03-25",
    "veroeffentlicht": "2010-06-13"
@@ -23888,24 +23888,24 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20100527_OGH0002_0050OB00064_10P0000_000",
    "normen": [
+    "KSchG §6 Abs3",
+    "MRG §21 Abs1 Z6",
     "MRG §37 Abs3 Z16",
     "WEG §26 Abs2",
     "ZPO §506 Abs1 Z5 F",
     "ZPO §528 Abs3 K",
     "AußStrG 2005 §65 Abs3 Z6",
-    "KSchG §6 Abs3",
-    "MRG §21 Abs1 Z6",
     "MRG allg"
    ],
    "rs": [
-    "RS0043644",
     "RS0122134",
+    "RS0043644",
     "RS0121431"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0043644": "Auch; Beis wie T3",
     "RS0122134": "Vgl; Beis wie T1; Beisatz: Das Transparenzgebot verlangt nicht nur formale Verständlichkeit im Sinn von Lesbarkeit, sondern auch, dass Inhalt und Tragweite für den Verbraucher durchschaubar sind, dass dem Kunden die wirtschaftliche Tragweite der Bestimmung oder die Tatsache, dass ihm künftig entstehende Kosten aufgebürdet worden werden, nicht verschleiert wird. (T2)",
+    "RS0043644": "Auch; Beis wie T3",
     "RS0121431": "Beisatz: Das KSchG ist auch im Anwendungsbereich des MRG anzuwenden. (T2)"
    },
    "neu_ab": "2010-05-27",
@@ -25068,10 +25068,10 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20100923_OGH0002_0050OB00087_10W0000_000",
    "normen": [
+    "HbG §7 Abs2",
     "HBG §17 Abs2",
     "MRG §21 Abs1 Z8",
     "MRG §23 Abs1 Z1",
-    "HbG §7 Abs2",
     "ASVG §49 Abs3 Z1",
     "HbG §7",
     "HbG §17 Abs2",
@@ -25080,8 +25080,8 @@
     "MRG idF vor der WRN 2000 §23 Abs1 Z3"
    ],
    "rs": [
-    "RS0112054",
     "RS0112052",
+    "RS0112054",
     "RS0126241"
    ],
    "schlagworte": null,
@@ -25231,15 +25231,15 @@
     "MRG §9",
     "WEG §16 Abs2 Z2",
     "MRG §39",
+    "AußStrG 2005 §36",
+    "MRG §37 Abs1 Z6",
     "AußStrG 2005 §36 Abs3",
     "AußStrG 2005 §36 Abs4",
     "AußStrG 2005 §57 Z4",
     "AußStrG 2005 §66 Abs1 Z2 AIIA2",
     "MRG §37",
     "WEG 2002 §52",
-    "WGG 1979 §22",
-    "AußStrG 2005 §36",
-    "MRG §37 Abs1 Z6"
+    "WGG 1979 §22"
    ],
    "rs": [
     "RS0113606",
@@ -25250,8 +25250,8 @@
     "RS0126244",
     "RS0070401",
     "RS0069704",
-    "RS0126243",
     "RS0126245",
+    "RS0126243",
     "RS0069771"
    ],
    "schlagworte": null,
@@ -25268,8 +25268,8 @@
    },
    "rss": [
     "RS0126244",
-    "RS0126243",
-    "RS0126245"
+    "RS0126245",
+    "RS0126243"
    ],
    "neu_ab": "2010-09-23",
    "veroeffentlicht": "2010-11-26"
@@ -26127,7 +26127,6 @@
     "MRG §9 Abs1 Z5",
     "MRG §9 Abs1 Z6",
     "MRG §9 Abs2 Z5",
-    "MRG §9 Abs1",
     "EG Amsterdam Art28",
     "EG Amsterdam Art49",
     "EGV Maastricht Art30",
@@ -26135,19 +26134,20 @@
     "MRG §9",
     "MRK Art10 II4",
     "MRG allg",
-    "GRC Art11"
+    "GRC Art11",
+    "MRG §9 Abs1"
    ],
    "rs": [
     "RS0113606",
     "RS0069725",
-    "RS0118671",
     "RS0118670",
+    "RS0118671",
     "RS0109368"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0118671": "Beisatz: Die Rechtsprechung (5 Ob 199/03f) anerkennt das Grundrecht auf Informationsfreiheit ganz allgemein, sodass nicht nur „Zuwanderern“ oder Personen, die sich eine für den Beruf angeeignete besondere Bildung nach ihrer Pensionierung erhalten wollen, ein gegenüber dem Hauseigentümer durchsetzbares Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne zu gewähren ist. (T1); Beisatz: Ob die Voraussetzungen für die Duldungspflicht des Vermieters gegeben sind, hängt von den besonderen Umständen des Einzelfalls ab. (T2)",
     "RS0118670": "Vgl; Beisatz: Die Rechtsprechung (5 Ob 199/03f) anerkennt das Grundrecht auf Informationsfreiheit ganz allgemein, sodass nicht nur „Zuwanderern“ oder Personen, die sich eine für den Beruf angeeignete besondere Bildung nach ihrer Pensionierung erhalten wollen, ein gegenüber dem Hauseigentümer durchsetzbares Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne zu gewähren ist. (T1); Beisatz: Ob die Voraussetzungen für die Duldungspflicht des Vermieters gegeben sind, hängt von den besonderen Umständen des Einzelfalls ab. (T2)",
+    "RS0118671": "Beisatz: Die Rechtsprechung (5 Ob 199/03f) anerkennt das Grundrecht auf Informationsfreiheit ganz allgemein, sodass nicht nur „Zuwanderern“ oder Personen, die sich eine für den Beruf angeeignete besondere Bildung nach ihrer Pensionierung erhalten wollen, ein gegenüber dem Hauseigentümer durchsetzbares Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne zu gewähren ist. (T1); Beisatz: Ob die Voraussetzungen für die Duldungspflicht des Vermieters gegeben sind, hängt von den besonderen Umständen des Einzelfalls ab. (T2)",
     "RS0109368": "Beis wie T3 nur: Die Errichtung einer Satellitenempfangsanlage kann einem Mieter nicht allein mit dem Argument verwehrt werden, ihm stehe ohnehin die Möglichkeit des Anschlusses an ein im Haus bereits vorhandenes Telekabel offen. (T4); Beisatz: Die Rechtsprechung (5 Ob 199/03f) anerkennt das Grundrecht auf Informationsfreiheit ganz allgemein, sodass nicht nur „Zuwanderern“ oder Personen, die sich eine für den Beruf angeeignete besondere Bildung nach ihrer Pensionierung erhalten wollen, ein gegenüber dem Hauseigentümer durchsetzbares Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne zu gewähren ist. (T5); Beisatz: Ob die Voraussetzungen für die Duldungspflicht des Vermieters gegeben sind, hängt von den besonderen Umständen des Einzelfalls ab. (T6)"
    },
    "neu_ab": "2010-11-16",
@@ -27115,23 +27115,23 @@
     "WEG 2002 §52 Abs2",
     "WGG 1979 §22 Abs4",
     "ZPO §52 Abs1",
-    "MRG §17",
-    "MRG §17 Abs2"
+    "MRG §17 Abs2",
+    "MRG §17"
    ],
    "rs": [
     "RS0123011",
-    "RS0126602",
-    "RS0126601"
+    "RS0126601",
+    "RS0126602"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0123011": "Vgl; Beis wie T1; Veröff: SZ 2011/15",
-    "RS0126602": "Veröff: SZ 2011/15",
-    "RS0126601": "Veröff: SZ 2011/15"
+    "RS0126601": "Veröff: SZ 2011/15",
+    "RS0126602": "Veröff: SZ 2011/15"
    },
    "rss": [
-    "RS0126602",
-    "RS0126601"
+    "RS0126601",
+    "RS0126602"
    ],
    "neu_ab": "2011-02-09",
    "veroeffentlicht": "2011-03-07"
@@ -27175,16 +27175,16 @@
     "RS0115001",
     "RS0110431",
     "RS0069610",
-    "RS0069631",
     "RS0069618",
+    "RS0069631",
     "RS0115002"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0110431": "Teilweise gegenteilig; Beisatz: Der Ausnahmetatbestand des § 1 Abs 2 Z 1 MRG ist keineswegs schon allein deshalb zu verneinen, weil der Gewerbebetrieb (noch) ohne Gewerbeberechtigung geführt wird, falls die übrigen Merkmale einer Vermietung im Rahmen des Betriebs eines Beherbergungsunternehmens gegeben sind. (T2)",
     "RS0069610": "Auch; nur: Wesentlich ist, dass die Vermietung im Betrieb des Fremdenbeherbergungsgewerbes erfolgt und die vermieteten Räume zu einem solchen Gewerbebetrieb gehören. (T3); Beisatz: Auch eine längere Dauer der Vermietung schließt eine Anwendung der Ausnahmebestimmung des § 1 Abs 2 Z 1 MRG nicht aus. (T4)",
-    "RS0069631": "Auch; Beisatz: Die Frage, ob ein Mietobjekt im Rahmen des Betriebs eines Beherbergungsunternehmens vermietet wurde, lässt sich nur unter Bedachtnahme auf alle Umstände des Einzelfalls beantworten. (T1)",
     "RS0069618": "Auch",
+    "RS0069631": "Auch; Beisatz: Die Frage, ob ein Mietobjekt im Rahmen des Betriebs eines Beherbergungsunternehmens vermietet wurde, lässt sich nur unter Bedachtnahme auf alle Umstände des Einzelfalls beantworten. (T1)",
     "RS0115002": "Auch; nur: Ein Indiz für die Vermietung im Rahmen eines Beherbergungsunternehmens liegt im Einschluss der Betriebskosten in das Entgelt. (T1)"
    },
    "neu_ab": "2011-02-16",
@@ -27216,8 +27216,8 @@
     "RS0124474",
     "RS0070470",
     "RS0110522",
-    "RS0126630",
-    "RS0126629"
+    "RS0126629",
+    "RS0126630"
    ],
    "schlagworte": null,
    "rsa": {
@@ -27226,12 +27226,12 @@
     "RS0124474": "nur T2; Veröff: SZ 2011/20",
     "RS0070470": "Auch; nur T7; Veröff: SZ 2011/20",
     "RS0110522": "Auch; Beis wie T4 nur: Bei der angemessenen Berücksichtigung des Verbesserungsaufwandes ist dem Gericht ein weiter Beurteilungsspielraum gegeben. (T6); Veröff: SZ 2011/20",
-    "RS0126630": "Veröff: SZ 2011/20",
-    "RS0126629": "Veröff: SZ 2011/20"
+    "RS0126629": "Veröff: SZ 2011/20",
+    "RS0126630": "Veröff: SZ 2011/20"
    },
    "rss": [
-    "RS0126630",
-    "RS0126629"
+    "RS0126629",
+    "RS0126630"
    ],
    "neu_ab": "2011-02-22",
    "veroeffentlicht": "2011-03-24"
@@ -27374,17 +27374,17 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20110224_OGH0002_0060OB00017_11K0000_000",
    "normen": [
+    "ABGB §1097",
+    "ABGB §1431 E1",
+    "MRG §10",
     "ABGB §1431 A",
     "ABGB §1435",
     "MRG §27",
-    "VersVG §165a",
-    "ABGB §1097",
-    "ABGB §1431 E1",
-    "MRG §10"
+    "VersVG §165a"
    ],
    "rs": [
-    "RS0033737",
-    "RS0020480"
+    "RS0020480",
+    "RS0033737"
    ],
    "schlagworte": null,
    "rsa": {
@@ -29393,14 +29393,14 @@
     "MRG §24"
    ],
    "rs": [
-    "RS0070313",
     "RS0105720",
+    "RS0070313",
     "RS0069773"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0070313": "Vgl auch; Beisatz: Erhaltung des Baumbestands nach dem Wiener BaumschutzG nicht jedenfalls überwälzbar. (T2); Bem: Errichtung eines Baumkatasters. (T3)",
     "RS0105720": "Vgl auch; Beisatz: Erhaltung des Baumbestands nach dem Wiener BaumschutzG nicht jedenfalls überwälzbar. (T3); Bem: Errichtung eines Baumkatasters. (T4)",
+    "RS0070313": "Vgl auch; Beisatz: Erhaltung des Baumbestands nach dem Wiener BaumschutzG nicht jedenfalls überwälzbar. (T2); Bem: Errichtung eines Baumkatasters. (T3)",
     "RS0069773": "Vgl auch; Beisatz: Erhaltung des Baumbestands nach dem Wiener BaumschutzG nicht jedenfalls überwälzbar. (T2); Bem: Errichtung eines Baumkatasters. (T3)"
    },
    "neu_ab": "2011-07-07",
@@ -30136,14 +30136,14 @@
     "MRG §24"
    ],
    "rs": [
-    "RS0070313",
     "RS0105720",
+    "RS0070313",
     "RS0069773"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0070313": "Vgl auch; Beis wie T2; Bem wie T3",
     "RS0105720": "Vgl auch; Beis wie T3; Bem wie T4",
+    "RS0070313": "Vgl auch; Beis wie T2; Bem wie T3",
     "RS0069773": "Vgl auch; Beis wie T2; Bem wie T3"
    },
    "neu_ab": "2011-08-25",
@@ -30200,14 +30200,14 @@
     "MRG §24"
    ],
    "rs": [
-    "RS0070313",
     "RS0105720",
+    "RS0070313",
     "RS0069773"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0070313": "Vgl auch; Beis wie T2; Bem wie T3",
     "RS0105720": "Vgl auch; Beis wie T3; Bem wie T4",
+    "RS0070313": "Vgl auch; Beis wie T2; Bem wie T3",
     "RS0069773": "Vgl auch; Beis wie T2; Bem wie T3"
    },
    "neu_ab": "2011-08-25",
@@ -31271,8 +31271,8 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20111213_OGH0002_0050OB00220_11F0000_000",
    "normen": [
-    "MRG §24 Abs1",
     "MRG §3 Abs2 Z3",
+    "MRG §24 Abs1",
     "WEG 2002 §32",
     "WEG §32 Abs1",
     "WEG §32 Abs5",
@@ -31281,16 +31281,16 @@
     "MRG §43 Abs1"
    ],
    "rs": [
-    "RS0101592",
     "RS0069987",
+    "RS0101592",
     "RS0127518",
     "RS0127519",
     "RS0069989"
    ],
    "schlagworte": "Aufzugsgemeinschaft; Errichtungskosten; Reparaturkosten; Benutzungsrecht",
    "rsa": {
-    "RS0101592": "Vgl; Beis ähnlich wie T4; Vgl auch Beis wie T6",
     "RS0069987": "Auch; Beis ähnlich wie T17",
+    "RS0101592": "Vgl; Beis ähnlich wie T4; Vgl auch Beis wie T6",
     "RS0127518": "Beisatz: Hinsichtlich der Erhaltungspflicht des Vermieters für Aufzugsanlagen bewirkte das Inkrafttreten des MRG eine echte Rechtsänderung. (T1)",
     "RS0069989": "Vgl auch; Bem: Siehe auch RS0127518. (T1)"
    },
@@ -32130,15 +32130,15 @@
     "MRG §35 Abs1",
     "ABGB §1041 CIII",
     "ABGB §879 BIIg",
-    "ABGB §1098 IId",
-    "MRG §9",
-    "ABGB §1098 IIb",
+    "KSchG §9",
     "ABGB §1096 Abs1 Satz2 A2",
     "ABGB §1096 Abs1 Satz2 C",
     "ABGB §1096 Abs1 Satz3 A2",
     "ABGB §1096 Abs1 Satz3 C",
     "KSchG §28 Abs1",
-    "KSchG §9",
+    "ABGB §1098 IIb",
+    "ABGB §1098 IId",
+    "MRG §9",
     "WEG 1975 §14 Abs1 Z1"
    ],
    "rs": [
@@ -32158,10 +32158,10 @@
     "RS0127703",
     "RS0030286",
     "RS0122542",
-    "RS0127699",
-    "RS0127700",
-    "RS0127697",
     "RS0127698",
+    "RS0127697",
+    "RS0127700",
+    "RS0127699",
     "RS0116140"
    ],
    "schlagworte": null,
@@ -32182,19 +32182,19 @@
     "RS0127703": "Veröff: SZ 2012/20",
     "RS0030286": "Vgl; Beisatz: Kommt die Fiktion gemäß § 34 Abs 2, § 35 Abs 1 MRG zum Tragen, hat der Vermieter für deren Dauer weiterhin Anspruch auf den vertraglichen Mietzins, für die Zeit einer allfälligen weiteren titellosen Benützung auf Zahlung eines auf § 1041 ABGB gestützten Benützungsentgelts. (T2); Auch Beis wie T1<br/>Veröff: SZ 2012/20",
     "RS0122542": "Vgl aber; Vgl Beis wie T2<br/>Veröff: SZ 2012/20",
-    "RS0127699": "Veröff: SZ 2012/20",
-    "RS0127700": "Veröff: SZ 2012/20",
-    "RS0127697": "Beisatz: Da die Klausel ‑ bei „kundenfeindlichster“ Auslegung - auch eine Einschränkung der Erhaltungspflicht des Vermieters im Vollanwendungsbereich enthält, verstößt sie zusätzlich gegen § 3 Abs 2 Z 1 MRG. (T1)<br/>Bem: Klausel 18. (T2)<br/>Veröff: SZ 2012/20",
     "RS0127698": "Veröff: SZ 2012/20",
+    "RS0127697": "Beisatz: Da die Klausel ‑ bei „kundenfeindlichster“ Auslegung - auch eine Einschränkung der Erhaltungspflicht des Vermieters im Vollanwendungsbereich enthält, verstößt sie zusätzlich gegen § 3 Abs 2 Z 1 MRG. (T1)<br/>Bem: Klausel 18. (T2)<br/>Veröff: SZ 2012/20",
+    "RS0127700": "Veröff: SZ 2012/20",
+    "RS0127699": "Veröff: SZ 2012/20",
     "RS0116140": "Auch<br/>Veröff: SZ 2012/20"
    },
    "rss": [
     "RS0127701",
     "RS0127703",
-    "RS0127699",
-    "RS0127700",
+    "RS0127698",
     "RS0127697",
-    "RS0127698"
+    "RS0127700",
+    "RS0127699"
    ],
    "neu_ab": "2012-02-27",
    "veroeffentlicht": "2026-06-17"
@@ -33448,19 +33448,19 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20120530_OGH0002_0070OB00075_12Y0000_000",
    "normen": [
-    "MRG §15 Abs1",
-    "MRG §24 Abs1",
     "MRG §3 Abs2 Z3",
+    "MRG §24 Abs1",
     "WEG 2002 §32",
     "WEG §32 Abs1",
     "WEG §32 Abs5",
+    "MRG §15 Abs1",
     "MRG §45"
    ],
    "rs": [
-    "RS0069848",
-    "RS0109557",
     "RS0069987",
     "RS0070297",
+    "RS0069848",
+    "RS0109557",
     "RS0069868"
    ],
    "schlagworte": null,
@@ -39782,24 +39782,24 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20140221_OGH0002_0050OB00170_13F0000_000",
    "normen": [
-    "MRG §24 Abs1",
     "MRG §3 Abs2 Z3",
+    "MRG §24 Abs1",
     "WEG 2002 §32",
     "WEG §32 Abs1",
     "WEG §32 Abs5"
    ],
    "rs": [
-    "RS0101592",
-    "RS0109557",
     "RS0069987",
-    "RS0070297"
+    "RS0070297",
+    "RS0101592",
+    "RS0109557"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0101592": "Vgl auch; Beis wie T4; Beis wie T5; Beisatz: Ein freiwilliger Verzicht bei gegebener Nutzungsberechtigung und vernünftiger Nutzungsmöglichkeit befreit einen Mieter nicht von seiner Kostentragungspflicht. (T7)",
-    "RS0109557": "Vgl auch; Beisatz: Ein freiwilliger Verzicht bei gegebener Nutzungsberechtigung und vernünftiger Nutzungsmöglichkeit befreit einen Mieter nicht von seiner Kostentragungspflicht. (T5)",
     "RS0069987": "Beisatz: Ein freiwilliger Verzicht bei gegebener Nutzungsberechtigung und vernünftiger Nutzungsmöglichkeit befreit einen Mieter nicht von seiner Kostentragungspflicht. (T24)",
-    "RS0070297": "Auch; Beis wie T4; Beis wie T5; Beisatz: Ein freiwilliger Verzicht bei gegebener Nutzungsberechtigung und vernünftiger Nutzungsmöglichkeit befreit einen Mieter nicht von seiner Kostentragungspflicht. (T13)"
+    "RS0070297": "Auch; Beis wie T4; Beis wie T5; Beisatz: Ein freiwilliger Verzicht bei gegebener Nutzungsberechtigung und vernünftiger Nutzungsmöglichkeit befreit einen Mieter nicht von seiner Kostentragungspflicht. (T13)",
+    "RS0101592": "Vgl auch; Beis wie T4; Beis wie T5; Beisatz: Ein freiwilliger Verzicht bei gegebener Nutzungsberechtigung und vernünftiger Nutzungsmöglichkeit befreit einen Mieter nicht von seiner Kostentragungspflicht. (T7)",
+    "RS0109557": "Vgl auch; Beisatz: Ein freiwilliger Verzicht bei gegebener Nutzungsberechtigung und vernünftiger Nutzungsmöglichkeit befreit einen Mieter nicht von seiner Kostentragungspflicht. (T5)"
    },
    "neu_ab": "2014-02-21",
    "veroeffentlicht": "2014-04-23"
@@ -42823,6 +42823,9 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20141021_OGH0002_0040OB00176_14G0000_000",
    "normen": [
+    "ABGB §1097",
+    "ABGB §1431 E1",
+    "MRG §10",
     "ABGB §1096 A2",
     "ABGB §1298",
     "MRG §3",
@@ -42831,21 +42834,18 @@
     "WGG 1979 §14a",
     "ABGB §879 Abs3",
     "ABGB §1096 A1",
-    "MRG §8 Abs1",
-    "ABGB §1097",
-    "ABGB §1431 E1",
-    "MRG §10"
+    "MRG §8 Abs1"
    ],
    "rs": [
+    "RS0020480",
     "RS0021199",
     "RS0021233",
-    "RS0020841",
-    "RS0020480"
+    "RS0020841"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0021233": "Auch; Beis wie T6",
-    "RS0020480": "Auch; Beisatz: § 1097 ABGB gilt nur für den Ersatz der Behebung von Sachschäden am Mietobjekt selbst. (T2)<br/>"
+    "RS0020480": "Auch; Beisatz: § 1097 ABGB gilt nur für den Ersatz der Behebung von Sachschäden am Mietobjekt selbst. (T2)<br/>",
+    "RS0021233": "Auch; Beis wie T6"
    },
    "neu_ab": "2014-10-21",
    "veroeffentlicht": "2014-12-12"
@@ -43058,8 +43058,8 @@
     "RS0070485",
     "RS0116912",
     "RS0116942",
-    "RS0117374",
-    "RS0117376"
+    "RS0117376",
+    "RS0117374"
    ],
    "schlagworte": null,
    "rsa": {
@@ -45019,13 +45019,13 @@
    ],
    "rs": [
     "RS0069690",
-    "RS0117533",
-    "RS0117532"
+    "RS0117532",
+    "RS0117533"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0117533": "Auch; Beisatz: Reinigung der Dachrinne von Laub, Schutt und Taubenkot. (T1)<br/>",
-    "RS0117532": "Auch; Beisatz: Reinigung der Dachrinne von Laub, Schutt und Taubenkot. (T1)"
+    "RS0117532": "Auch; Beisatz: Reinigung der Dachrinne von Laub, Schutt und Taubenkot. (T1)",
+    "RS0117533": "Auch; Beisatz: Reinigung der Dachrinne von Laub, Schutt und Taubenkot. (T1)<br/>"
    },
    "neu_ab": "2015-02-24",
    "veroeffentlicht": "2015-05-16"
@@ -46876,24 +46876,24 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20150619_OGH0002_0050OB00083_15I0000_000",
    "normen": [
-    "MRG §24 Abs1",
     "MRG §3 Abs2 Z3",
+    "MRG §24 Abs1",
     "WEG 2002 §32",
     "WEG §32 Abs1",
     "WEG §32 Abs5"
    ],
    "rs": [
-    "RS0101592",
-    "RS0097525",
     "RS0069987",
     "RS0070297",
+    "RS0101592",
+    "RS0097525",
     "RS0069988"
    ],
    "schlagworte": null,
    "rsa": {
+    "RS0070297": "Auch",
     "RS0101592": "Vgl auch; nur T1; Beis wie T4; Beis wie T6",
     "RS0097525": "Vgl auch; nur T2; Beis wie T3; Beis wie T4",
-    "RS0070297": "Auch",
     "RS0069988": "Auch"
    },
    "neu_ab": "2015-06-19",
@@ -47739,8 +47739,8 @@
     "RS0070229",
     "RS0070282",
     "RS0070232",
-    "RS0070240",
     "RS0070235",
+    "RS0070240",
     "RS0069065"
    ],
    "schlagworte": null,
@@ -48262,25 +48262,25 @@
     "MRG §18a",
     "MRG §19 Abs3",
     "MRG §18",
-    "MRG §18b",
     "MRG §37 Abs1 Z10",
-    "MRG §18a Abs2"
+    "MRG §18a Abs2",
+    "MRG §18b"
    ],
    "rs": [
     "RS0070476",
     "RS0070224",
-    "RS0130414",
     "RS0130413",
-    "RS0130415"
+    "RS0130415",
+    "RS0130414"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0070476": "Auch; Beis wie T13"
    },
    "rss": [
-    "RS0130414",
     "RS0130413",
-    "RS0130415"
+    "RS0130415",
+    "RS0130414"
    ],
    "neu_ab": "2015-10-30",
    "veroeffentlicht": "2015-12-19"
@@ -50572,20 +50572,20 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20160518_OGH0002_0050OB00216_15Y0000_000",
    "normen": [
-    "MRG §24 Abs1",
     "MRG §3 Abs2 Z3",
+    "MRG §24 Abs1",
     "WEG 2002 §32",
     "WEG §32 Abs1",
     "WEG §32 Abs5"
    ],
    "rs": [
-    "RS0109557",
-    "RS0069987"
+    "RS0069987",
+    "RS0109557"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0109557": "Vgl auch; Beis wie T2; nur T4",
-    "RS0069987": "Vgl; Beis wie T15"
+    "RS0069987": "Vgl; Beis wie T15",
+    "RS0109557": "Vgl auch; Beis wie T2; nur T4"
    },
    "neu_ab": "2016-05-18",
    "veroeffentlicht": "2016-06-24"
@@ -51933,13 +51933,13 @@
     "MRG §6 Abs2"
    ],
    "rs": [
-    "RS0131114",
-    "RS0131115"
+    "RS0131115",
+    "RS0131114"
    ],
    "schlagworte": null,
    "rss": [
-    "RS0131114",
-    "RS0131115"
+    "RS0131115",
+    "RS0131114"
    ],
    "neu_ab": "2016-11-22",
    "veroeffentlicht": "2016-12-12"
@@ -56229,11 +56229,11 @@
     "RS0124813",
     "RS0124812",
     "RS0124817",
-    "RS0131879",
     "RS0131878",
+    "RS0131879",
     "RS0111508",
-    "RS0124814",
     "RS0124816",
+    "RS0124814",
     "RS0069997"
    ],
    "schlagworte": null,
@@ -56242,16 +56242,16 @@
     "RS0124813": "Veröff: SZ 2017/147",
     "RS0124812": "Veröff: SZ 2017/147",
     "RS0124817": "Veröff: SZ 2017/147",
-    "RS0131879": "Veröff: SZ 2017/147",
     "RS0131878": "Veröff: SZ 2017/147",
+    "RS0131879": "Veröff: SZ 2017/147",
     "RS0111508": "Auch; Veröff: SZ 2017/147",
-    "RS0124814": "Veröff: SZ 2017/147",
     "RS0124816": "Veröff: SZ 2017/147",
+    "RS0124814": "Veröff: SZ 2017/147",
     "RS0069997": "Auch; Veröff: SZ 2017/147"
    },
    "rss": [
-    "RS0131879",
-    "RS0131878"
+    "RS0131878",
+    "RS0131879"
    ],
    "neu_ab": "2017-12-21",
    "veroeffentlicht": "2018-03-11"
@@ -56843,13 +56843,13 @@
    ],
    "rs": [
     "RS0107852",
-    "RS0131941",
-    "RS0131940"
+    "RS0131940",
+    "RS0131941"
    ],
    "schlagworte": null,
    "rss": [
-    "RS0131941",
-    "RS0131940"
+    "RS0131940",
+    "RS0131941"
    ],
    "neu_ab": "2018-02-20",
    "veroeffentlicht": "2018-03-21"
@@ -58313,16 +58313,16 @@
     "WGG §20 Abs1"
    ],
    "rs": [
+    "RS0070297",
     "RS0109557",
     "RS0097525",
-    "RS0070297",
     "RS0132142"
    ],
    "schlagworte": null,
    "rsa": {
+    "RS0070297": "Auch",
     "RS0109557": "Vgl aber; Beisatz: Im Anwendungsbereich des WGG sind die in § 24 Abs 1 MRG normierten Verteilungsgrundsätze kraft der ausdrücklichen gesetzlichen Anordnung in § 20 Abs 1 Z 1 lit b WGG nicht anzuwenden. Außer im Rahmen einer einvernehmlichen Vereinbarung gemäß § 16 Abs 5 WGG ist im WGG daher – anders als im MRG und WGG – die Befreiung von Liftkosten mangels Nutzungsmöglichkeit nicht möglich. (T6)",
-    "RS0097525": "Vgl auch; Beis wie T3; Beis wie T4",
-    "RS0070297": "Auch"
+    "RS0097525": "Vgl auch; Beis wie T3; Beis wie T4"
    },
    "rss": [
     "RS0132142"
@@ -60824,22 +60824,22 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20181219_OGH0002_0080OB00141_18W0000_000",
    "normen": [
+    "ABGB §1097",
+    "ABGB §1431 E1",
+    "MRG §10",
     "ABGB §1096 A1",
     "MRG §16 Abs2",
     "MRG §16 Abs3",
-    "ABGB §1096",
-    "ABGB §1097",
-    "ABGB §1431 E1",
-    "MRG §10"
+    "ABGB §1096"
    ],
    "rs": [
-    "RS0020926",
-    "RS0020480"
+    "RS0020480",
+    "RS0020926"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0020926": "Auch",
-    "RS0020480": "Auch"
+    "RS0020480": "Auch",
+    "RS0020926": "Auch"
    },
    "neu_ab": "2018-12-19",
    "veroeffentlicht": "2019-02-06"
@@ -61919,23 +61919,23 @@
     "MRG §27",
     "VersVG §165a",
     "MRG §27 Abs1 Z5",
-    "MRG §27 Abs2 litb",
     "MRG 27",
+    "MRG §27 Abs2 litb",
     "MRG §27 Abs1 Z1"
    ],
    "rs": [
     "RS0033737",
     "RS0079716",
+    "RS0079718",
     "RS0079715",
     "RS0079717",
-    "RS0079718",
     "RS0069951"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0033737": "Beis wie T6; Beis wie T7; Beis wie T11",
-    "RS0079717": "Auch",
     "RS0079718": "Vgl",
+    "RS0079717": "Auch",
     "RS0069951": "Vgl aber; nur T1"
    },
    "neu_ab": "2019-04-25",
@@ -65496,16 +65496,16 @@
    ],
    "rs": [
     "RS0034039",
-    "RS0133222",
-    "RS0133223"
+    "RS0133223",
+    "RS0133222"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0034039": "Vgl; Beisatz: Hier: Fiktive Anrechnung unterlassener, aber rechtskräftig bewilligter Einhebung von Erhaltungs‑ und Verbesserungsbeiträgen nach § 14 WGG. (T2)"
    },
    "rss": [
-    "RS0133222",
-    "RS0133223"
+    "RS0133223",
+    "RS0133222"
    ],
    "neu_ab": "2020-07-21",
    "veroeffentlicht": "2020-10-22"
@@ -73042,16 +73042,16 @@
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20221124_OGH0002_0050OB00120_22S0000_000",
    "normen": [
     "MRG §21 Abs1",
-    "MRG §37 Abs3 Z2",
-    "MRG §37 Abs3 Z3",
-    "WGG 1979 §22 Abs4 Z1",
-    "MRG §37 Abs1 Z6",
-    "WGG 1979 §22 Abs1 Z1",
     "MRG §3 Abs2 Z3",
     "MRG §24 Abs1",
     "WEG 2002 §32",
     "WEG §32 Abs1",
     "WEG §32 Abs5",
+    "MRG §37 Abs3 Z2",
+    "MRG §37 Abs3 Z3",
+    "WGG 1979 §22 Abs4 Z1",
+    "MRG §37 Abs1 Z6",
+    "WGG 1979 §22 Abs1 Z1",
     "MRG §17 Abs1",
     "MRG §21, MRG §22, MRG §23",
     "MRG §21 Abs1 Z2",
@@ -73065,10 +73065,10 @@
    ],
    "rs": [
     "RS0069690",
-    "RS0070366",
-    "RS0070534",
     "RS0069987",
     "RS0070297",
+    "RS0070366",
+    "RS0070534",
     "RS0069913",
     "RS0134223",
     "RS0115191",
@@ -73080,10 +73080,10 @@
    "schlagworte": null,
    "rsa": {
     "RS0069690": "Beis wie T1; Beisatz: Hier: Legionellenprüfungskosten. (T9)",
-    "RS0070366": "Beisatz: Hier: Verfahren nach § 22 Abs 1 Z 10 WGG. (T12)",
-    "RS0070534": "Vgl; Beis wie T5; Beis wie T6; Beisatz: Hier: Verfahren nach § 22 Abs 1 Z 10 WGG. (T7)",
     "RS0069987": "Vgl; Beis wie T17",
     "RS0070297": "Vgl; Beis wie T6; Beis wie T10",
+    "RS0070366": "Beisatz: Hier: Verfahren nach § 22 Abs 1 Z 10 WGG. (T12)",
+    "RS0070534": "Vgl; Beis wie T5; Beis wie T6; Beisatz: Hier: Verfahren nach § 22 Abs 1 Z 10 WGG. (T7)",
     "RS0069913": "Vgl",
     "RS0115191": "nur: Unter \"Schädlingen\", deren Bekämpfung gemäß § 21 Abs 1 Z 2 MRG als Betriebskosten verrechnet werden darf, sind nur tierische Schädlinge, nicht aber pflanzliche Organismen oder Viren zu verstehen. (T4)<br/>Beisatz: Hier: Legionellenprüfungskosten. (T5)",
     "RS0124812": "Beis wie T1",
@@ -79274,8 +79274,8 @@
     "MRG §37",
     "WEG 2002 §52",
     "WGG 1979 §22",
-    "MRG §16 Abs8",
     "MRG §37 Abs1 Z8",
+    "MRG §16 Abs8",
     "MRG idF 3.WÄG §16 Abs8",
     "MRG idF 3.WÄG §26 Abs3",
     "MRG idF WRN 2000 §26 Abs4",
@@ -79283,8 +79283,8 @@
    ],
    "rs": [
     "RS0005948",
-    "RS0135312",
     "RS0135311",
+    "RS0135312",
     "RS0109837"
    ],
    "schlagworte": null,
@@ -79293,8 +79293,8 @@
     "RS0109837": "vgl; Beisatz: Die Präklusivfrist nach § 16 Abs 8 MRG ist auch auf \"Altverträge\" anzuwenden, die bereits vor Inkrafttreten des MRG abgeschlossen wurden. (T15)"
    },
    "rss": [
-    "RS0135312",
-    "RS0135311"
+    "RS0135311",
+    "RS0135312"
    ],
    "neu_ab": "2025-01-30",
    "veroeffentlicht": "2025-02-24"
@@ -81195,6 +81195,7 @@
    "art": "Ordentliche Erledigung (Sachentscheidung)",
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20250813_OGH0002_0060OB00162_24B0000_000",
    "normen": [
+    "MRG §24",
     "MRG §3 Abs2 Z3",
     "MRG §24 Abs1",
     "WEG 2002 §32",
@@ -81203,7 +81204,6 @@
     "MG §2 Abs1 litc B3",
     "MRG §15 Abs1 Z2",
     "MRG §21 Abs2",
-    "MRG §24",
     "ABGB §1096 Abs1 A1",
     "ABGB §1096 Abs1 A2",
     "ABGB §1096 Abs1 C",
@@ -81217,10 +81217,10 @@
     "WEG §15 Abs2"
    ],
    "rs": [
+    "RS0070271",
     "RS0069987",
     "RS0070297",
     "RS0067116",
-    "RS0070271",
     "RS0124632",
     "RS0124630",
     "RS0070214",
@@ -81228,9 +81228,9 @@
    ],
    "schlagworte": null,
    "rsa": {
+    "RS0070271": "vgl; Beisatz: Hier: Verbandsverfahren zu einer Klausel, die besondere Aufwendungen (Grundsteuer, Kosten des Betriebs von Gemeinschaftsanlagen, Kosten der Betreuung von allen Mietern zur Verfügung stehenden Grünanlagen) auf die Mieter überwälzt. (T3)",
     "RS0069987": "Beisatz wie T17: Hier: Verbandsverfahren zu einer Klausel, die besondere Aufwendungen (Grundsteuer, Kosten des Betriebs von Gemeinschaftsanlagen, Kosten der Betreuung von allen Mietern zur Verfügung stehenden Grünanlagen) auf die Mieter überwälzt. (T29)",
     "RS0070297": "Beisatz wie T4; Beisatz wie T10<br/>Beisatz: Hier: Verbandsverfahren zu einer Klausel, die besondere Aufwendungen (Grundsteuer, Kosten des Betriebs von Gemeinschaftsanlagen, Kosten der Betreuung von allen Mietern zur Verfügung stehenden Grünanlagen) auf die Mieter überwälzt. (T16)",
-    "RS0070271": "vgl; Beisatz: Hier: Verbandsverfahren zu einer Klausel, die besondere Aufwendungen (Grundsteuer, Kosten des Betriebs von Gemeinschaftsanlagen, Kosten der Betreuung von allen Mietern zur Verfügung stehenden Grünanlagen) auf die Mieter überwälzt. (T3)",
     "RS0124632": "Beisatz wie T5: Hier: Verbandsverfahren zu zwei Klauseln, die die Erhaltungspflicht nach § 3 Abs 1 und Abs 2 Z 1 bis 3 MRG (abweichend von § 1096 Abs 1 S 1 ABGB) und die Verpflichtung zur Wartung des Mitgegenstands und dessen Einrichtungen (insbesondere die Lichtleitungs-, Gasleitungs-, Wasserleitungs-, Beheizungs- und sanitären Anlagen auf den Mieter überwälzen. (T9)",
     "RS0124630": "Beisatz wie T2: Hier: Verbandsverfahren zu zwei Klauseln, die die Erhaltungspflicht nach § 3 Abs 1 und Abs 2 Z 1 bis 3 MRG (abweichend von § 1096 Abs 1 S 1 ABGB) und die Verpflichtung zur Wartung des Mitgegenstands und dessen Einrichtungen (insbesondere die Lichtleitungs-, Gasleitungs-, Wasserleitungs-, Beheizungs- und sanitären Anlagen auf den Mieter überwälzen. (T10)",
     "RS0070214": "Beisatz wie T1: Hier: Verbandsverfahren zu einer Klauseln, die Kosten der Verwaltung des Mietgegenstands auf den Mieter überwälzt. (T4)",
@@ -82945,41 +82945,41 @@
    "art": "Ordentliche Erledigung (Sachentscheidung)",
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20260129_OGH0002_0050OB00088_25I0000_000",
    "normen": [
+    "MRG §3 Abs2 Z3",
+    "MRG §24 Abs1",
+    "WEG 2002 §32",
+    "WEG §32 Abs1",
+    "WEG §32 Abs5",
     "AußStrG 2005 §78 Abs1",
     "MRG §37 Abs3 Z17",
     "WEG 2002 §52 Abs2",
     "WGG 1979 §22 Abs4",
     "ZPO §52 Abs1",
     "MRG §17 Abs1",
-    "MRG §24 Abs1",
-    "MRG §3 Abs2 Z3",
-    "WEG 2002 §32",
-    "WEG §32 Abs1",
-    "WEG §32 Abs5",
     "MRG §17",
     "MRG §37 Abs1 Z9"
    ],
    "rs": [
+    "RS0069987",
+    "RS0070297",
     "RS0123011",
     "RS0069860",
     "RS0107467",
     "RS0101592",
     "RS0109557",
     "RS0097525",
-    "RS0069987",
     "RS0143705",
-    "RS0114785",
-    "RS0070297"
+    "RS0114785"
    ],
    "schlagworte": null,
    "rsa": {
+    "RS0069987": "vgl; Beisatz: Das Kriterium, dass es jedem Mieter rechtlich frei stehen muss, die Anlage – gegen Beteiligung an den Kosten des Betriebs – zu benützen, normiert die grundsätzliche Schädlichkeit einer Sondernutzung für die Annahme einer Gemeinschaftsanlage. (T30)",
     "RS0123011": "Beisatz nur wie T1",
     "RS0069860": "nur T1",
     "RS0107467": "vgl aber; Beisatz: Die Nutzung einer Gemeinschaftsanlage ist kein solcher durch individuelles Nutzungsverhalten verursachter Mehrverbrauch. (T11)",
     "RS0101592": "vgl; nur T1; Beisatz wie T4; Beisatz wie T6",
     "RS0109557": "nur T1; Beisatz wie T2",
     "RS0097525": "vgl; Beisatz wie T3; Beisatz wie T4",
-    "RS0069987": "vgl; Beisatz: Das Kriterium, dass es jedem Mieter rechtlich frei stehen muss, die Anlage – gegen Beteiligung an den Kosten des Betriebs – zu benützen, normiert die grundsätzliche Schädlichkeit einer Sondernutzung für die Annahme einer Gemeinschaftsanlage. (T30)",
     "RS0114785": "vgl aber; Beisatz: Die Nutzung einer Gemeinschaftsanlage ist kein solcher durch individuelles Nutzungsverhalten verursachter Mehrverbrauch. (T5)"
    },
    "rss": [
@@ -84703,8 +84703,8 @@
     "WGG 1979 §22 Abs4",
     "ZPO §52 Abs1",
     "MRG §16",
-    "MRG §58 Abs4",
-    "RBG 1971 allg",
+    "MRG §53",
+    "RBG 1971 §12 Abs3",
     "WWG §15 Abs9",
     "WWG §15 Abs10",
     "WWG §15 Abs11",
@@ -84712,16 +84712,16 @@
     "WWG §15 Abs13",
     "WWG §15 Abs14",
     "WWG §15 Abs15",
-    "MRG §53",
-    "RBG 1971 §12 Abs3",
+    "MRG §58 Abs4",
+    "RBG 1971 allg",
     "WWG §15",
     "MRG §16 Abs1",
     "RBG 1971 §12 Abs2"
    ],
    "rs": [
     "RS0123011",
-    "RS0069995",
     "RS0069952",
+    "RS0069995",
     "RS0111970",
     "RS0117356",
     "RS0069536"
@@ -85106,6 +85106,49 @@
    "schlagworte": null,
    "neu_ab": "2026-09-25",
    "veroeffentlicht": "2026-10-28"
+  },
+  {
+   "id": "JJT_20260929_OGH0002_0060OB00113_25Y0000_000",
+   "gz": [
+    "6 Ob 113/25y"
+   ],
+   "datum": "2026-09-29",
+   "art": "Ordentliche Erledigung (Sachentscheidung)",
+   "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20260929_OGH0002_0060OB00113_25Y0000_000",
+   "normen": [
+    "KSchG §6 Abs3",
+    "MRG §21 Abs1 Z6",
+    "ABGB §1097",
+    "ABGB §1431 E1",
+    "MRG §10",
+    "MRG §24",
+    "MRG §24 Abs2",
+    "WGG §14 Abs1 Z5",
+    "WGG §14 Abs1 Z7",
+    "WGG §14a Abs2 Z3",
+    "MRG §3 Abs2 Z3",
+    "MRG §24 Abs1",
+    "WEG 2002 §32",
+    "WEG §32 Abs1",
+    "WEG §32 Abs5"
+   ],
+   "rs": [
+    "RS0122134",
+    "RS0020480",
+    "RS0070271",
+    "RS0105720",
+    "RS0069987",
+    "RS0070297"
+   ],
+   "schlagworte": null,
+   "rsa": {
+    "RS0020480": "Beisatz: Hier: Verbandsverfahren (T4)",
+    "RS0070271": "Beisatz: Hier: Verbandsverfahren zu einer Klausel, die die Benützung von Gemeinschaftsanlagen regelt (T4)",
+    "RS0105720": "Beisatz wie T2<br/>Beisatz: Hier: Verbandsverfahren zu Betriebskostenklauseln (T5)",
+    "RS0069987": "Beisatz wie T17<br/>Beisatz: Hier: Verbandsverfahren zu Betriebskostenklauseln (T31)",
+    "RS0070297": "nur T3; Beisatz wie T4; Beisatz wie T10<br/>Beisatz: Hier: Verbandsverfahren zu Betriebskostenklauseln (T17)"
+   },
+   "neu_ab": "2026-12-21"
   },
   {
    "id": "JJT_20260929_OGH0002_0060OB00153_25F0000_000",
