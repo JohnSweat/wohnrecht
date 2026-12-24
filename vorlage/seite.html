@@ -429,11 +429,27 @@ function sicher(u) { return typeof u === "string" && /^https:\/\//.test(u) ? u :
 function kuerze(s, n) { if (!s) return ""; return s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, "") + " …" : s; }
 function risSuche(gz) { return "https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&GZ=" + encodeURIComponent(gz.replace(/\s/g, "")) + "&SucheNachRechtssatz=True&SucheNachText=True"; }
 function paraVon(norm) { var m = /^(.*?)\s*§\s*(\d+[a-z]?)/i.exec(norm || ""); return m && m[1].trim() ? m[1].trim() + " §" + m[2] : null; }
-// Suchtext vereinheitlichen: Kleinbuchstaben, ohne Akzente; ä/ae, ö/oe, ü/ue, ß/ss gelten als gleich
+// Suchtext vereinheitlichen: Kleinbuchstaben, ä = ae, ö = oe, ü = ue, ß = ss, andere Akzente weg (é = e).
+// Ein einfaches u ist kein ü: „wurde“ findet nicht „würde“
 function falte(t) {
-  t = String(t || "").toLowerCase().replace(/ß/g, "ss");
-  try { t = t.normalize("NFD").replace(/[\u0300-\u036f]/g, ""); } catch (err) { t = t.replace(/[äàáâ]/g, "a").replace(/[öòóô]/g, "o").replace(/[üùúû]/g, "u"); }
-  return t.replace(/ae/g, "a").replace(/oe/g, "o").replace(/ue/g, "u");
+  t = String(t || "");
+  try { t = t.normalize("NFC"); } catch (err) {}
+  t = t.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss");
+  try { t = t.normalize("NFD").replace(/[\u0300-\u036f]/g, ""); } catch (err) {}
+  return t;
+}
+// Ersatzweg für Wörter, die ohne Umlaut getippt sind („Kundigung“ findet dann „Kündigung“)
+function falteLocker(t) { return falte(t).replace(/ae/g, "a").replace(/oe/g, "o").replace(/ue/g, "u"); }
+// Suchwort für eine Liste von Einträgen mit Suchtext (hay). Der Ersatzweg gilt nur, wenn in der Liste kein Wort so beginnt
+// („Erkundigung“ enthält zwar „kundigung“, zählt aber nicht); bei Wörtern mit ae, oe, ue nur ohne jeden Treffer
+function suchWort(w, liste) {
+  var anfang = /ae|oe|ue/.test(w) ? null : new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  return {w: w, locker: !liste.some(function (x) { return anfang ? anfang.test(x.hay) : x.hay.indexOf(w) >= 0; })};
+}
+function hatWort(x, s) {
+  if (!s.locker) return x.hay.indexOf(s.w) >= 0;
+  if (x.hayLocker == null) x.hayLocker = falteLocker(x.hay);
+  return x.hayLocker.indexOf(falteLocker(s.w)) >= 0;
 }
 // Geschäftszahl wie „5 Ob 55/26p“ (auch ohne Leerzeichen)
 var GZ_MUSTER = /^\d+\s*[a-z]{1,4}\s*\d+\/\d+[a-z]?$/i;
@@ -627,7 +643,7 @@ function zerlegeSuche(q) {
     paraSuche.push({g: g, nr: nr.toLowerCase()}); return " ";
   }).trim();
   if (GZ_MUSTER.test(rest)) { gzSuche = rest.replace(/\s+/g, "").toLowerCase(); rest = ""; }
-  woerter = rest ? falte(rest).split(/\s+/).filter(Boolean) : [];
+  woerter = rest ? falte(rest).split(/\s+/).filter(Boolean).map(function (w) { return suchWort(w, E); }) : [];
 }
 // Gemerkte Einträge und gezielt gesuchte Geschäftszahlen zeigt die Liste auch, wenn die Schalter sie sonst ausblenden
 function schalterAus() { return st.merk || !!gzSuche; }
@@ -637,7 +653,7 @@ function passtSuche(e) {
     var ps = paraSuche[j];
     if (ps.g ? !e.parasKlein[(ps.g + " §" + ps.nr).toLowerCase()] : !e.paraNr[ps.nr]) return false;
   }
-  for (var i = 0; i < woerter.length; i++) if (e.hay.indexOf(woerter[i]) < 0) return false;
+  for (var i = 0; i < woerter.length; i++) if (!hatWort(e, woerter[i])) return false;
   return true;
 }
 function passt(e) {
@@ -783,8 +799,8 @@ function rsText(ref, nurAnfang) {
 // Kommt ein Suchwort im sichtbaren Text nicht vor, im eingeklappten aber schon?
 function nurIn(sichtbar, versteckt) {
   if (!woerter.length) return false;
-  var a = falte(sichtbar), b = falte(versteckt);
-  return woerter.some(function (w) { return a.indexOf(w) < 0 && b.indexOf(w) >= 0; });
+  var a = {hay: falte(sichtbar)}, b = {hay: falte(versteckt)};
+  return woerter.some(function (w) { return !hatWort(a, w) && hatWort(b, w); });
 }
 // Langer Text: Anfang zeigen, Rest auf Knopfdruck. Steht ein Suchwort nur im eingeklappten Teil, ist der Text gleich offen
 function klappText(box, cls, text, max) {
@@ -1357,9 +1373,10 @@ function zeichneWien() {
   if (!wInit) {
     W.foerd.forEach(function (f) {
       FZ[f.id] = f;
-      f.hay = [f.gz, f.emp, f.ver, f.adr, f.kg, f.efn, f.vfn, f.bez ? f.bez + ". bezirk" : "", (f.m || []).join(" "),
-               (f.gb || []).map(function (g) { return "gemeindebau " + g.n; }).join(" ")].join(" ").toLowerCase();
+      f.hay = falte([f.gz, f.emp, f.ver, f.adr, f.kg, f.efn, f.vfn, f.bez ? f.bez + ". bezirk" : "", (f.m || []).join(" "),
+               (f.gb || []).map(function (g) { return "gemeindebau " + g.n; }).join(" ")].join(" "));
     });
+    W.traeger.forEach(function (t) { t.hay = falte([t.n, t.info, t.fn].filter(Boolean).join(" ")); });
     var nT = W.traeger.filter(function (t) { return WTRAEGER[t.typ]; }).length;
     $("wStand").textContent = "Stand " + fmt(W.stand) + " · " + W.foerd.length + " Förderzusagen · " + nT + " Wohnbauträger · " + (W.traeger.length - nT) + " weitere Unternehmen";
     var bez = {}, ms = {};
@@ -1389,11 +1406,12 @@ function zeichneWien() {
 }
 
 function renderTraeger() {
-  var q = $("wq").value.trim().toLowerCase(), typ = $("wtyp").value;
+  var q = falte($("wq").value.trim()), typ = $("wtyp").value;
+  var wort = q ? suchWort(q, W.traeger) : null;
   var liste = W.traeger.filter(function (t) {
     var passt = typ === "" ? WTRAEGER[t.typ] : typ === "vertreter" ? t.v.length > 0 : typ === "eigentuemer" ? (t.typ === "weitere" && t.f.length > 0) : (typ === "alle" || t.typ === typ);
     if (!passt) return false;
-    return !q || (t.n + " " + (t.info || "") + " " + (t.fn || "")).toLowerCase().indexOf(q) >= 0;
+    return !wort || hatWort(t, wort);
   }).sort(function (a, b) {
     if (typ === "vertreter") return (b.v.length - a.v.length) || a.n.localeCompare(b.n);
     return ((hatDok(b) ? 1 : 0) - (hatDok(a) ? 1 : 0)) || (b.snr + b.sdl - a.snr - a.sdl) || (b.f.length + b.v.length - a.f.length - a.v.length) || a.n.localeCompare(b.n);
@@ -1505,13 +1523,13 @@ function fzKarte(f, ohne) {
 }
 
 function renderFoerd() {
-  var q = $("fq").value.trim().toLowerCase().split(/\s+/).filter(Boolean), bez = $("fbez").value, mass = $("fmass").value, et = $("fet").value;
+  var q = falte($("fq").value.trim()).split(/\s+/).filter(Boolean).map(function (w) { return suchWort(w, W.foerd); }), bez = $("fbez").value, mass = $("fmass").value, et = $("fet").value;
   fTreffer = W.foerd.filter(function (f) {
     if (bez && String(f.bez) !== bez) return false;
     if (mass && (f.m || []).indexOf(mass) < 0) return false;
     if (et && !(f.et === et || (et === "p" && f.et === "m"))) return false;
     if (wOhnePr && f.pr && f.pr.length) return false;
-    for (var i = 0; i < q.length; i++) if (f.hay.indexOf(q[i]) < 0) return false;
+    for (var i = 0; i < q.length; i++) if (!hatWort(f, q[i])) return false;
     return true;
   });
   wAnzahlF = fTreffer.length;
