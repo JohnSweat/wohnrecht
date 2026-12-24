@@ -23002,8 +23002,8 @@
    "rs": [
     "RS0125842",
     "RS0116236",
-    "RS0125840",
-    "RS0125841"
+    "RS0125841",
+    "RS0125840"
    ],
    "schlagworte": null,
    "rsa": {
@@ -23012,8 +23012,8 @@
    },
    "rss": [
     "RS0125842",
-    "RS0125840",
-    "RS0125841"
+    "RS0125841",
+    "RS0125840"
    ],
    "neu_ab": "2010-03-25",
    "veroeffentlicht": "2010-06-10"
@@ -23094,9 +23094,9 @@
     "MRG §16 Abs2",
     "MRG §13 Abs3 Satz2",
     "MRG §46 Abs2",
-    "MRG §18 Abs1",
     "MRG §15a",
     "MRG §20 Abs1 Z1 litc",
+    "MRG §18 Abs1",
     "MRG §18 ff",
     "MRG §37 Abs3 Z3",
     "WEG 2002 §32"
@@ -23108,9 +23108,9 @@
     "RS0070204",
     "RS0069757",
     "RS0069638",
-    "RS0125900",
     "RS0125899",
     "RS0125901",
+    "RS0125900",
     "RS0070018",
     "RS0070031"
    ],
@@ -23126,9 +23126,9 @@
     "RS0070031": "Vgl; Beis ähnlich wie T1"
    },
    "rss": [
-    "RS0125900",
     "RS0125899",
-    "RS0125901"
+    "RS0125901",
+    "RS0125900"
    ],
    "neu_ab": "2010-03-25",
    "veroeffentlicht": "2010-06-13"
@@ -25068,10 +25068,10 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20100923_OGH0002_0050OB00087_10W0000_000",
    "normen": [
+    "HbG §7 Abs2",
     "HBG §17 Abs2",
     "MRG §21 Abs1 Z8",
     "MRG §23 Abs1 Z1",
-    "HbG §7 Abs2",
     "ASVG §49 Abs3 Z1",
     "HbG §7",
     "HbG §17 Abs2",
@@ -25080,8 +25080,8 @@
     "MRG idF vor der WRN 2000 §23 Abs1 Z3"
    ],
    "rs": [
-    "RS0112054",
     "RS0112052",
+    "RS0112054",
     "RS0126241"
    ],
    "schlagworte": null,
@@ -25231,15 +25231,15 @@
     "MRG §9",
     "WEG §16 Abs2 Z2",
     "MRG §39",
-    "AußStrG 2005 §36",
-    "MRG §37 Abs1 Z6",
     "AußStrG 2005 §36 Abs3",
     "AußStrG 2005 §36 Abs4",
     "AußStrG 2005 §57 Z4",
     "AußStrG 2005 §66 Abs1 Z2 AIIA2",
     "MRG §37",
     "WEG 2002 §52",
-    "WGG 1979 §22"
+    "WGG 1979 §22",
+    "AußStrG 2005 §36",
+    "MRG §37 Abs1 Z6"
    ],
    "rs": [
     "RS0113606",
@@ -25250,8 +25250,8 @@
     "RS0126244",
     "RS0070401",
     "RS0069704",
-    "RS0126245",
     "RS0126243",
+    "RS0126245",
     "RS0069771"
    ],
    "schlagworte": null,
@@ -25268,8 +25268,8 @@
    },
    "rss": [
     "RS0126244",
-    "RS0126245",
-    "RS0126243"
+    "RS0126243",
+    "RS0126245"
    ],
    "neu_ab": "2010-09-23",
    "veroeffentlicht": "2010-11-26"
@@ -25547,17 +25547,17 @@
    "art": null,
    "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20101021_OGH0002_0020OB00050_10G0000_000",
    "normen": [
-    "ABGB §936 III",
-    "MRG §16 Abs8"
+    "MRG §16 Abs8",
+    "ABGB §936 III"
    ],
    "rs": [
-    "RS0126358",
-    "RS0126359"
+    "RS0126359",
+    "RS0126358"
    ],
    "schlagworte": null,
    "rss": [
-    "RS0126358",
-    "RS0126359"
+    "RS0126359",
+    "RS0126358"
    ],
    "neu_ab": "2010-10-21",
    "veroeffentlicht": "2010-06-25"
@@ -26127,6 +26127,7 @@
     "MRG §9 Abs1 Z5",
     "MRG §9 Abs1 Z6",
     "MRG §9 Abs2 Z5",
+    "MRG §9 Abs1",
     "EG Amsterdam Art28",
     "EG Amsterdam Art49",
     "EGV Maastricht Art30",
@@ -26134,20 +26135,19 @@
     "MRG §9",
     "MRK Art10 II4",
     "MRG allg",
-    "GRC Art11",
-    "MRG §9 Abs1"
+    "GRC Art11"
    ],
    "rs": [
     "RS0113606",
     "RS0069725",
-    "RS0118670",
     "RS0118671",
+    "RS0118670",
     "RS0109368"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0118670": "Vgl; Beisatz: Die Rechtsprechung (5 Ob 199/03f) anerkennt das Grundrecht auf Informationsfreiheit ganz allgemein, sodass nicht nur „Zuwanderern“ oder Personen, die sich eine für den Beruf angeeignete besondere Bildung nach ihrer Pensionierung erhalten wollen, ein gegenüber dem Hauseigentümer durchsetzbares Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne zu gewähren ist. (T1); Beisatz: Ob die Voraussetzungen für die Duldungspflicht des Vermieters gegeben sind, hängt von den besonderen Umständen des Einzelfalls ab. (T2)",
     "RS0118671": "Beisatz: Die Rechtsprechung (5 Ob 199/03f) anerkennt das Grundrecht auf Informationsfreiheit ganz allgemein, sodass nicht nur „Zuwanderern“ oder Personen, die sich eine für den Beruf angeeignete besondere Bildung nach ihrer Pensionierung erhalten wollen, ein gegenüber dem Hauseigentümer durchsetzbares Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne zu gewähren ist. (T1); Beisatz: Ob die Voraussetzungen für die Duldungspflicht des Vermieters gegeben sind, hängt von den besonderen Umständen des Einzelfalls ab. (T2)",
+    "RS0118670": "Vgl; Beisatz: Die Rechtsprechung (5 Ob 199/03f) anerkennt das Grundrecht auf Informationsfreiheit ganz allgemein, sodass nicht nur „Zuwanderern“ oder Personen, die sich eine für den Beruf angeeignete besondere Bildung nach ihrer Pensionierung erhalten wollen, ein gegenüber dem Hauseigentümer durchsetzbares Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne zu gewähren ist. (T1); Beisatz: Ob die Voraussetzungen für die Duldungspflicht des Vermieters gegeben sind, hängt von den besonderen Umständen des Einzelfalls ab. (T2)",
     "RS0109368": "Beis wie T3 nur: Die Errichtung einer Satellitenempfangsanlage kann einem Mieter nicht allein mit dem Argument verwehrt werden, ihm stehe ohnehin die Möglichkeit des Anschlusses an ein im Haus bereits vorhandenes Telekabel offen. (T4); Beisatz: Die Rechtsprechung (5 Ob 199/03f) anerkennt das Grundrecht auf Informationsfreiheit ganz allgemein, sodass nicht nur „Zuwanderern“ oder Personen, die sich eine für den Beruf angeeignete besondere Bildung nach ihrer Pensionierung erhalten wollen, ein gegenüber dem Hauseigentümer durchsetzbares Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne zu gewähren ist. (T5); Beisatz: Ob die Voraussetzungen für die Duldungspflicht des Vermieters gegeben sind, hängt von den besonderen Umständen des Einzelfalls ab. (T6)"
    },
    "neu_ab": "2010-11-16",
@@ -27115,23 +27115,23 @@
     "WEG 2002 §52 Abs2",
     "WGG 1979 §22 Abs4",
     "ZPO §52 Abs1",
-    "MRG §17",
-    "MRG §17 Abs2"
+    "MRG §17 Abs2",
+    "MRG §17"
    ],
    "rs": [
     "RS0123011",
-    "RS0126602",
-    "RS0126601"
+    "RS0126601",
+    "RS0126602"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0123011": "Vgl; Beis wie T1; Veröff: SZ 2011/15",
-    "RS0126602": "Veröff: SZ 2011/15",
-    "RS0126601": "Veröff: SZ 2011/15"
+    "RS0126601": "Veröff: SZ 2011/15",
+    "RS0126602": "Veröff: SZ 2011/15"
    },
    "rss": [
-    "RS0126602",
-    "RS0126601"
+    "RS0126601",
+    "RS0126602"
    ],
    "neu_ab": "2011-02-09",
    "veroeffentlicht": "2011-03-07"
@@ -31162,21 +31162,21 @@
    "normen": [
     "WGG 1979 §13 Abs1",
     "WGG 1979 §14",
-    "ERVO §4",
     "WGG §13",
     "WGG §22 Abs2a",
+    "ERVO §4",
     "WGG 1979 §13 Abs2, WGG 1979 §22 Abs1 Z6, WGG 1979 §22 Abs2"
    ],
    "rs": [
     "RS0083326",
-    "RS0127708",
     "RS0127707",
+    "RS0127708",
     "RS0125911"
    ],
    "schlagworte": null,
    "rss": [
-    "RS0127708",
-    "RS0127707"
+    "RS0127707",
+    "RS0127708"
    ],
    "rsa": {
     "RS0125911": "Beisatz: Hier: § 22 Abs 2a WGG. (T1)"
@@ -61919,23 +61919,23 @@
     "MRG §27",
     "VersVG §165a",
     "MRG §27 Abs1 Z5",
-    "MRG §27 Abs2 litb",
     "MRG 27",
+    "MRG §27 Abs2 litb",
     "MRG §27 Abs1 Z1"
    ],
    "rs": [
     "RS0033737",
     "RS0079716",
+    "RS0079718",
     "RS0079715",
     "RS0079717",
-    "RS0079718",
     "RS0069951"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0033737": "Beis wie T6; Beis wie T7; Beis wie T11",
-    "RS0079717": "Auch",
     "RS0079718": "Vgl",
+    "RS0079717": "Auch",
     "RS0069951": "Vgl aber; nur T1"
    },
    "neu_ab": "2019-04-25",

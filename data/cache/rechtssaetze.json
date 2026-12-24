@@ -9352,6 +9352,11 @@
   "text": "Wie die zur Annahme des Bestehens einer Wohngemeinschaft und Wirtschaftsgemeinschaft maßgeblichen Kriterien im konkreten Fall zu gewichten sind, hängt von den Umständen des Einzelfalles ab.",
   "geladen": "2026-11-18"
  },
+ "RS0079718": {
+  "id": "JJR_19951128_OGH0002_0050OB00136_9500000_004",
+  "text": "Die bloße Bereitschaft, mit den vom Altmieter präsentierten Nachmietern einen Mietvertrag abzuschließen, ohne diesen Nachmietern - etwa bei der Höhe des Mietzinses - eine bessere Rechtsposition zu verschaffen als sie jeder beliebige Nachmieter hätte beanspruchen können, stellt keine gleichwertige Gegenleistung im Sinne des § 27 Abs 1 Z 1 MRG dar. Im konkreten Fall kommt dazu, daß die Antragsgegner selbst keinerlei Interesse bekundeten, der Antragstellerin die gemäß § 10 MRG ersatzfähigen Investitionen abzulösen. Die Antragstellerin war also zur Wahrung ihres Ersatzanspruches nach § 10 Abs 1 MRG ohnehin gehalten, sich um einen Nachmieter umzuschauen (§ 10 Abs 5 Z 1 MRG). Auch das mindert den \"Wert\" der Bereitschaft der Antragsgegner, die ihr von der Antragstellerin präsentierten Nachmieter zu akzeptieren.",
+  "geladen": "2026-11-18"
+ },
  "RS0079715": {
   "id": "JJR_19951128_OGH0002_0050OB00136_9500000_001",
   "text": "Eine schematische Gleichsetzung jedes vom weichenden Mieter dem Vermieter für die Zustimmung zum Mieterwechsel bezahlten Entgelts mit den durch § 27 Abs 1 Z 5 MRG unter dem Gesichtspunkt der Sittenwidrigkeit verbotenen Ablösen wird dem Regelungszweck der genannten Norm nicht gerecht. Es ist vielmehr jeweils zu hinterfragen, welche zusätzlichen Argumente den Ausschlag für die Erfüllung des Verbotstatbestandes des § 27 Abs 1 Z 5 MRG gegeben haben.",
@@ -9360,11 +9365,6 @@
  "RS0079717": {
   "id": "JJR_19951128_OGH0002_0050OB00136_9500000_003",
   "text": "Eine nicht durch einen äquivalenten Leistungsaustausch gerechtfertigte Ablöse läßt der Gesetzgeber nur ausnahmsweise, etwa beim Verzicht des Vermieters auf bestimmte Kündigungsgründe (§ 27 Abs 2 lit b MRG), gelten. Auch im gegenständlichen Ablösefall - Entgelt für die Zustimmung des Vermieters zum Mieterwechsel (hier: Präsentationsrecht beziehungsweise nur das Recht auf Nachmieterbenennung ohne jede Festlegung der Vertragsbedingungen) - für den der Gesetzgeber keine Ausnahmeregelung getroffen hat, müßte daher ein Austausch vermögenswerter Leistungen nachgewiesen sein, um dem Mieter die Rückforderung des Geleisteten zu versagen.",
-  "geladen": "2026-11-18"
- },
- "RS0079718": {
-  "id": "JJR_19951128_OGH0002_0050OB00136_9500000_004",
-  "text": "Die bloße Bereitschaft, mit den vom Altmieter präsentierten Nachmietern einen Mietvertrag abzuschließen, ohne diesen Nachmietern - etwa bei der Höhe des Mietzinses - eine bessere Rechtsposition zu verschaffen als sie jeder beliebige Nachmieter hätte beanspruchen können, stellt keine gleichwertige Gegenleistung im Sinne des § 27 Abs 1 Z 1 MRG dar. Im konkreten Fall kommt dazu, daß die Antragsgegner selbst keinerlei Interesse bekundeten, der Antragstellerin die gemäß § 10 MRG ersatzfähigen Investitionen abzulösen. Die Antragstellerin war also zur Wahrung ihres Ersatzanspruches nach § 10 Abs 1 MRG ohnehin gehalten, sich um einen Nachmieter umzuschauen (§ 10 Abs 5 Z 1 MRG). Auch das mindert den \"Wert\" der Bereitschaft der Antragsgegner, die ihr von der Antragstellerin präsentierten Nachmieter zu akzeptieren.",
   "geladen": "2026-11-18"
  },
  "RS0069951": {
@@ -13044,14 +13044,14 @@
   "text": "Im Verfahren auf Beseitigung eines Mehrheitsbeschlusses führt das passive Verhalten der übrigen Mit‑ und Wohnungseigentümer nach Billigkeitserwägungen zu deren Kostenersatzpflicht.",
   "geladen": "2026-11-18"
  },
- "RS0127708": {
-  "id": "JJR_20111213_OGH0002_0050OB00117_11H0000_002",
-  "text": "Der Berechnung des zulässigen Entgelts sind neben den „eigentlichen“ Baukosten auch die „sonstigen Kosten“ des § 13 Abs 2 Z 3 WGG zugrunde zu legen. Unter diesem Aspekt ist eine behauptete Doppelverrechnung durch pauschal in Rechnung gestellte Bauverwaltungskosten, Planungskosten und Kosten örtlicher Bauaufsicht mit den Baukosten beachtlich. § 4 Abs 1 ERVO 1994 regelt nämlich in Ausführung des § 13 WGG, dass derartige Kosten (nur) insoweit zugrunde zu legen sind, als sie nicht schon bei den in §§ 1 bis 3 ERVO aufgezählten Kosten (etwa Baukosten) Berücksichtigung fanden. Technische Eigenleistungen (§ 4 Abs 5 Z 1 ERVO 1994) dürfen (nur) soweit der Entgeltbildung zu Grunde gelegt werden, als sie nicht durch Bauverwaltungskosten (§ 4 Abs 3 ERVO 1994) abgegolten sind.",
-  "geladen": "2026-11-18"
- },
  "RS0127707": {
   "id": "JJR_20111213_OGH0002_0050OB00117_11H0000_001",
   "text": "Ein Anspruch auf Legung von Einzelrechnungen und deren Überprüfbarkeit auf ihre Angemessenheit besteht nach dem Wesen eines Generalunternehmervertrags nicht, sodass nur qualitative und quantitative Minderleistungen im Verhältnis zum Leistungsverzeichnis eingewendet werden können.",
+  "geladen": "2026-11-18"
+ },
+ "RS0127708": {
+  "id": "JJR_20111213_OGH0002_0050OB00117_11H0000_002",
+  "text": "Der Berechnung des zulässigen Entgelts sind neben den „eigentlichen“ Baukosten auch die „sonstigen Kosten“ des § 13 Abs 2 Z 3 WGG zugrunde zu legen. Unter diesem Aspekt ist eine behauptete Doppelverrechnung durch pauschal in Rechnung gestellte Bauverwaltungskosten, Planungskosten und Kosten örtlicher Bauaufsicht mit den Baukosten beachtlich. § 4 Abs 1 ERVO 1994 regelt nämlich in Ausführung des § 13 WGG, dass derartige Kosten (nur) insoweit zugrunde zu legen sind, als sie nicht schon bei den in §§ 1 bis 3 ERVO aufgezählten Kosten (etwa Baukosten) Berücksichtigung fanden. Technische Eigenleistungen (§ 4 Abs 5 Z 1 ERVO 1994) dürfen (nur) soweit der Entgeltbildung zu Grunde gelegt werden, als sie nicht durch Bauverwaltungskosten (§ 4 Abs 3 ERVO 1994) abgegolten sind.",
   "geladen": "2026-11-18"
  },
  "RS0125911": {
@@ -13569,14 +13569,14 @@
   "text": "Ein Indiz für die Vermietung im Rahmen eines Beherbergungsunternehmens liegt im Einschluss der Betriebskosten in das Entgelt. Das ist für sich allein zwar nicht besonders aussagekräftig, kann jedoch in einem Grenzfall den Ausschlag geben. In die Beurteilung, ob Räume im Rahmen des Betriebes eines Beherbergungsunternehmens vermietet werden, fließt immer auch die Verkehrsauffassung ein, weshalb sich der Gesetzgeber einer Begriffsdefinition enthalten hat. Das eröffnet den Gerichten einen Beurteilungsspielraum.",
   "geladen": "2026-11-18"
  },
- "RS0126602": {
-  "id": "JJR_20110209_OGH0002_0050OB00154_10Y0000_002",
-  "text": "Von mehreren Mietern gemeinsam genutzte Technikräume sind bei der Nutzflächenermittlung nach § 17 MRG zu berücksichtigen und den Nutzern anteilig zuzurechnen.",
-  "geladen": "2026-11-18"
- },
  "RS0126601": {
   "id": "JJR_20110209_OGH0002_0050OB00154_10Y0000_001",
   "text": "Massive bauliche Eingriffe und konzeptive Umgestaltungen im Sinn einer Revitalisierung und Neunutzung eines ganzen historischen Gebäudekomplexes auf der Basis eines zwischen der Liegenschaftseigentümerin, der Betriebsgesellschaft und der mietenden Gebietskörperschaft begründeten besonderen wirtschaftlichen Finanzierungs‑ und Betriebskonzepts stellt ‑ qualitativ ‑ einen so weitreichenden Eingriff in das Gesamtobjekt dar, dass als Folge daraus resultierende Änderungen im Inneren einzelner Mietgegenstände keinen dem § 17 Abs 2 letzter Satz MRG zugänglichen Anwendungsfall mehr darstellen.",
+  "geladen": "2026-11-18"
+ },
+ "RS0126602": {
+  "id": "JJR_20110209_OGH0002_0050OB00154_10Y0000_002",
+  "text": "Von mehreren Mietern gemeinsam genutzte Technikräume sind bei der Nutzflächenermittlung nach § 17 MRG zu berücksichtigen und den Nutzern anteilig zuzurechnen.",
   "geladen": "2026-11-18"
  },
  "RS0069367": {
@@ -13765,15 +13765,6 @@
   "text": "Ausschlaggebend für die Anwendbarkeit der Kostenersatzbestimmung des § 37 Abs 3 Z 17 MRG idF des WohnAußStrBeglG ist die Anhängigmachung des Verfahrens bei der vorgeschalteten Schlichtungsstelle.",
   "geladen": "2026-11-18"
  },
- "RS0118670": {
-  "id": "JJR_20031021_OGH0002_0050OB00199_03F0000_005",
-  "t": {
-   "T1": "Die Rechtsprechung (5 Ob 199/03f) anerkennt das Grundrecht auf Informationsfreiheit ganz allgemein, sodass nicht nur „Zuwanderern“ oder Personen, die sich eine für den Beruf angeeignete besondere Bildung nach ihrer Pensionierung erhalten wollen, ein gegenüber dem Hauseigentümer durchsetzbares Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne zu gewähren ist.",
-   "T2": "Ob die Voraussetzungen für die Duldungspflicht des Vermieters gegeben sind, hängt von den besonderen Umständen des Einzelfalls ab."
-  },
-  "text": "Das individuelle Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne darf auch im Mietrecht nur jenen Beschränkungen unterworfen werden, die ihm durch gemeinschaftsrechtlich anerkannte, höherwertige Allgemeininteressen gesetzt sind. Auch für die Parteien eines Mietverhältnisses hat zu gelten, dass die Möglichkeit, eine Parabolantenne zu nutzen, im Allgemeinen jedem, der eine solche Antenne besitzen möchte, zuerkannt werden muss.",
-  "geladen": "2026-11-18"
- },
  "RS0118671": {
   "id": "JJR_20031021_OGH0002_0050OB00199_03F0000_006",
   "t": {
@@ -13781,6 +13772,15 @@
    "T2": "Ob die Voraussetzungen für die Duldungspflicht des Vermieters gegeben sind, hängt von den besonderen Umständen des Einzelfalls ab."
   },
   "text": "Die Errichtung einer Satellitenempfangsanlage kann einem Mieter nicht allein mit dem Argument verwehrt werden, ihm stehe ohnehin die Möglichkeit des Anschlusses an ein im Haus bereits vorhandenes Telekabel offen. Soweit die bisherige Judikatur gegenteilige Ansätze zeigte, sind sie im Lichte der gemeinschaftsrechtlichen Vorgaben nicht weiter zu verfolgen. Das heißt jedoch nicht, dass jedem Verlangen eines Mieters nach einer eigenen Parabolantenne nachzugeben wäre. Die in § 9 Abs 1 Z 5 bis Z 7 MRG normierten Voraussetzungen für eine dem Mieter zu gestattende Veränderung des Mietgegenstandes können im Einzelfall durchaus den gemeinschaftsrechtlichen Kriterien entsprechen.",
+  "geladen": "2026-11-18"
+ },
+ "RS0118670": {
+  "id": "JJR_20031021_OGH0002_0050OB00199_03F0000_005",
+  "t": {
+   "T1": "Die Rechtsprechung (5 Ob 199/03f) anerkennt das Grundrecht auf Informationsfreiheit ganz allgemein, sodass nicht nur „Zuwanderern“ oder Personen, die sich eine für den Beruf angeeignete besondere Bildung nach ihrer Pensionierung erhalten wollen, ein gegenüber dem Hauseigentümer durchsetzbares Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne zu gewähren ist.",
+   "T2": "Ob die Voraussetzungen für die Duldungspflicht des Vermieters gegeben sind, hängt von den besonderen Umständen des Einzelfalls ab."
+  },
+  "text": "Das individuelle Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne darf auch im Mietrecht nur jenen Beschränkungen unterworfen werden, die ihm durch gemeinschaftsrechtlich anerkannte, höherwertige Allgemeininteressen gesetzt sind. Auch für die Parteien eines Mietverhältnisses hat zu gelten, dass die Möglichkeit, eine Parabolantenne zu nutzen, im Allgemeinen jedem, der eine solche Antenne besitzen möchte, zuerkannt werden muss.",
   "geladen": "2026-11-18"
  },
  "RS0109368": {
@@ -13845,14 +13845,14 @@
   "text": "Zwar kommt der Eigentümergemeinschaft iSd § 4 Abs 1 WEG auch im Altmietverhältnis keine Vermieterposition zu, jedoch ist Vertragspartner hinsichtlich der Aufwendungen nach § 21 Abs 1 MRG die Eigentümergemeinschaft, nicht aber der einzelne Wohnungseigentümer. „Vom Vermieter aufgewendete Kosten“ iSd § 21 Abs 1 MRG sind notwendigerweise die von der Eigentümergemeinschaft als Wohnungseigentümergesamtheit aufgewendeten Kosten für den Betrieb des Hauses insoweit und in jenem Ausmaß, als sie auf den Mieter des einzelnen Wohnungseigentümers nach den allein maßgeblichen Bestimmungen des MRG überwälzt werden dürfen. Auch der einzelne Wohnungseigentümer ist Teil der Eigentümergemeinschaft und wird von dieser in Verwaltungsangelegenheiten repräsentiert. Jedenfalls für „Altmietverträge“, also solche, die vor Begründung von Wohnungseigentum geschlossen wurden, gilt im Hinblick auf die Bestimmung des § 4 Abs 3 WEG, dass die Betriebskosten nicht erst dann den einzelnen Wohnungseigentümern als „aufgewendet“ iSd § 21 Abs 1 MRG zuzurechnen sind, wenn sie von der Eigentümergemeinschaft auf jene überbunden werden. Ein neuer Fristenlauf für die Präklusion nach § 21 Abs 3 4. Satz MRG wird durch eine solche Überbindung nicht in Gang gesetzt.",
   "geladen": "2026-11-18"
  },
- "RS0126358": {
-  "id": "JJR_20101021_OGH0002_0020OB00050_10G0000_001",
-  "text": "Auch Optionsvereinbarungen können nicht zur Umgehung gesetzlicher Mietzinsbildungsvorschriften benutzt werden.",
-  "geladen": "2026-11-18"
- },
  "RS0126359": {
   "id": "JJR_20101021_OGH0002_0020OB00050_10G0000_002",
   "text": "Entspricht der vereinbarte Mietzins nicht dem gesetzmäßigen Mietzins, besteht insoferne Teilnichtigkeit.",
+  "geladen": "2026-11-18"
+ },
+ "RS0126358": {
+  "id": "JJR_20101021_OGH0002_0020OB00050_10G0000_001",
+  "text": "Auch Optionsvereinbarungen können nicht zur Umgehung gesetzlicher Mietzinsbildungsvorschriften benutzt werden.",
   "geladen": "2026-11-18"
  },
  "RS0126362": {
@@ -13874,14 +13874,14 @@
   "text": "Für die schriftliche Anzeige des Ersatzanspruches des Bestandnehmers reicht ein mit Telefax übermitteltes Schreiben, das nur den mit Maschinschrift geschriebenen Namen des Absenders enthält, nicht aus.",
   "geladen": "2026-11-18"
  },
- "RS0126245": {
-  "id": "JJR_20100923_OGH0002_0050OB00167_10K0000_003",
-  "text": "Gegenstand des Verfahrens nach §§ 9, 37 Abs 1 Z 6 MRG ist die Prüfung aller positiven und negativen Voraussetzungen des § 9 MRG, die für eine Antragsstattgebung vorliegen müssen. Die Nichteinhaltung von Voraussetzungen des § 9 Abs 1 MRG kann daher nicht durch dem Spruch angefügte Auflagen oder Bedingungen beseitigt werden.",
-  "geladen": "2026-11-18"
- },
  "RS0126243": {
   "id": "JJR_20100923_OGH0002_0050OB00167_10K0000_001",
   "text": "Es stellt keinen Verstoß gegen § 36 Abs 3 und 4 AußStrG dar, wenn das Tatsachenvorbringen die Behauptung enthalten hat, Räumlichkeiten seien „mitgemietet“ worden, und das Gericht daher die Umstände der Einräumung des Besitzes an diesen Räumlichkeiten beziehungsweise die Frage des Rechtsgrundes der Überlassung dieser Räumlichkeiten für aufklärungsbedürftig erachtete.",
+  "geladen": "2026-11-18"
+ },
+ "RS0126245": {
+  "id": "JJR_20100923_OGH0002_0050OB00167_10K0000_003",
+  "text": "Gegenstand des Verfahrens nach §§ 9, 37 Abs 1 Z 6 MRG ist die Prüfung aller positiven und negativen Voraussetzungen des § 9 MRG, die für eine Antragsstattgebung vorliegen müssen. Die Nichteinhaltung von Voraussetzungen des § 9 Abs 1 MRG kann daher nicht durch dem Spruch angefügte Auflagen oder Bedingungen beseitigt werden.",
   "geladen": "2026-11-18"
  },
  "RS0069771": {
@@ -13905,11 +13905,6 @@
   "text": "Die eigentliche (volle) Mietzinserhöhung setzt nach dem Wortlaut des § 18 Abs 1 Z 6 und 7 MRG idF vor dem 3.WÄG voraus, dass das sogenannte monatliche Deckungserfordernis größer ist als die anrechenbaren monatlichen Hauptmietzinse (fiktiven Kategoriemietzinse) aller vermietbaren Mietgegenstände des Hauses, gleichgültig, ob diese vermietet sind, anders verwertet werden oder leer stehen. Darüberhinaus ergibt sich aus dem Einleitungssatz des § 18 Abs 1 MRG, dass auch die mögliche Deckung des monatlichen Deckungserfordernisses in den künftigen Hauptmietzinsen (die ja bei zulässig vereinbarten angemessenen Mietzinsen viel höher sein könnten als die \"anrechenbaren\") einer Mietzinserhöhung entgegensteht. Allfällige höhere Einnahmen nach einem bloß möglichen späteren Dachbodenausbau sind bei der Deckungsprüfung im Sinne des Einleitungssatzes des § 18 Abs 1 MRG nicht anzusetzen; für die Entscheidung maßgeblich sind insoweit die tatsächlichen Verhältnisse.",
   "geladen": "2026-11-18"
  },
- "RS0112054": {
-  "id": "JJR_19990526_OGH0002_0050OB00126_99M0000_003",
-  "text": "Zahlungen der Ersätze an den Hausbesorger gemäß § 17 Abs 2 HBG durch den Hauseigentümer sind Betriebskosten gemäß §§ 21 Abs 1 Z 8, 23 MRG. Sie sind daher in die Betriebskostenabrechnung aufzunehmen, die Belege hiefür sind den Mietern in der im Gesetz vorgesehenen Weise zugänglich zu machen und gegen Kostenersatz davon Ablichtungen für die Mieter herzustellen. Die von den Vertretern dem Hausbesorger ausgestellten Bestätigungen sind, weil sie rechtlich gesehen keine unmittelbare Zahlungspflicht des Hauseigentümers bewirken, hingegen nicht Teil der Belege der Betriebskostenabrechnung.",
-  "geladen": "2026-11-18"
- },
  "RS0112052": {
   "id": "JJR_19990526_OGH0002_0050OB00126_99M0000_001",
   "t": {
@@ -13917,6 +13912,11 @@
    "T2": "Materialkostenersatz ist kein Bestandteil des Entgelts (§ 8 letzter Satz HbG). Dasselbe gilt für das Lichtpauschale als Sachbezug."
   },
   "text": "Ersätze im Sinn des § 23 Abs 1 Z 1 MRG sind auch die als Ersatz konstruierten Entgelte des Vertreters bei Krankheit, Unfall und Urlaub des Hausbesorgers gemäß § 17 Abs 2 HBG.",
+  "geladen": "2026-11-18"
+ },
+ "RS0112054": {
+  "id": "JJR_19990526_OGH0002_0050OB00126_99M0000_003",
+  "text": "Zahlungen der Ersätze an den Hausbesorger gemäß § 17 Abs 2 HBG durch den Hauseigentümer sind Betriebskosten gemäß §§ 21 Abs 1 Z 8, 23 MRG. Sie sind daher in die Betriebskostenabrechnung aufzunehmen, die Belege hiefür sind den Mietern in der im Gesetz vorgesehenen Weise zugänglich zu machen und gegen Kostenersatz davon Ablichtungen für die Mieter herzustellen. Die von den Vertretern dem Hausbesorger ausgestellten Bestätigungen sind, weil sie rechtlich gesehen keine unmittelbare Zahlungspflicht des Hauseigentümers bewirken, hingegen nicht Teil der Belege der Betriebskostenabrechnung.",
   "geladen": "2026-11-18"
  },
  "RS0126241": {
@@ -14219,11 +14219,6 @@
   "text": "Gemäß § 16 Abs 3 MRG richtet sich die Ausstattungskategorie einer Wohnung nach deren Ausstattungszustand im Zeitpunkt des Abschlusses des Mietvertrages. Dieser Urkategorie ändert sich durch bloße Renovierungsmaßnahmen während der Dauer dieses Mietverhältnisses nicht, würde also nach rechtsdogmatischen Grundsätzen auch dann weitergelten, wenn ein Mieter kraft Gesetzes oder mit Zustimmung des Vermieters - im Wege der Vertragsübernahme - in den bestehenden Mietvertrag eintritt und auf diese Weise eine Wohnung mit objektiv höherwertigen Kategoriemerkmalen erhält. Diese dem allgemeinen Privatrecht entnommene Regel lässt sich freilich nicht generell auf den diffizilen Interessenausgleich im Bereich des Mieterschutzes übertragen. Der Gesetzgeber selbst hat Ausnahmen im MRG geschaffen, indem er etwa anordnete, dass beim Wohnungstausch (§ 13 Abs 3 Satz 2 MRG), beim Ermäßigungsbegehren des Hauptmieters (§ 44 Abs 2 Z 2 MRG) und beim Eintritt in einen bestehenden Mietvertrag gemäß § 46 Abs 2 MRG nachträgliche Änderungen der Ausstattungskategorie zu berücksichtigen sind. Unstrittig dabei ist, dass es sich beispielsweise beim Wohnungstausch um eine Vertragsübernahme handelt, die dem neuen Mieter die gesamte Rechtsposition des bisherigen Mieters verschafft. Die Bestimmung des § 16 Abs 3 MRG stellt nicht allein auf die formelle Beibehaltung beziehungsweise Änderung der Vertragskonstruktion ab, es ist vielmehr nach objektiven, allen Hauptmietern des Hauses einsichtigen Kriterien zu beurteilen, ob Veränderungen eines Mietverhältnisses so wesentlich sind, dass im Sinne des § 16 Abs 3 MRG vom Abschluss eines neuen Mietvertrages gesprochen werden kann.",
   "geladen": "2026-11-18"
  },
- "RS0125900": {
-  "id": "JJR_20100325_OGH0002_0050OB00253_09F0000_002",
-  "text": "Nur dann, wenn die Kosten einer Erhaltungsarbeit (die nicht mit dem Deckungserfordernis nach § 18 Abs 1 Z 1 ff zu verwechseln sind) inklusive Finanzierungskosten in der summierten Mietzinsreserve der letzten zehn Kalenderjahre und in den während des Verteilungszeitraums zu erwartenden Hauptmietzinseinnahmen keine Deckung finden, ist eine Erhöhung des Hauptmietzinses zulässig. Die „künftigen Hauptmietzinse“ im Sinn des § 18 Abs 1 1. Satz MRG sind nicht die „anrechenbaren“ fiktiven Beträge nach Z 6 leg cit, sondern die während des Verteilungszeitraums tatsächlich real zu erwartenden Hauptmietzinse.",
-  "geladen": "2026-11-18"
- },
  "RS0125899": {
   "id": "JJR_20100325_OGH0002_0050OB00253_09F0000_001",
   "text": "Für die Bestimmung der Kategorie nach § 20 Abs 1 Z 1 lit c MRG kommt es nicht auf den Zeitpunkt der Wohnungseigentumsbegründung an, sondern auf den Zeitpunkt der Begründung des aktuell maßgeblichen Dauerzustands, also den Abschluss des laufenden Mietvertrags oder den Beginn der Nutzung durch den Eigentümer.",
@@ -14232,6 +14227,11 @@
  "RS0125901": {
   "id": "JJR_20100325_OGH0002_0050OB00253_09F0000_003",
   "text": "Bei der Beurteilung, ob die Höhe der zu erwartenden tatsächlichen Hauptmietzinseinnahmen des projektierten Verteilungszeitraums nach § 18 Abs 1 erster Satz MRG einer Erhöhung der Hauptmietzinse entgegensteht, kommt es nicht darauf an, ob die Vermieter über ihre Einnahmen bei wirtschaftlicher Betrachtung frei verfügen können, oder ob sie damit Kredite für früher durchgeführte Verbesserungsarbeiten zurückzahlen.",
+  "geladen": "2026-11-18"
+ },
+ "RS0125900": {
+  "id": "JJR_20100325_OGH0002_0050OB00253_09F0000_002",
+  "text": "Nur dann, wenn die Kosten einer Erhaltungsarbeit (die nicht mit dem Deckungserfordernis nach § 18 Abs 1 Z 1 ff zu verwechseln sind) inklusive Finanzierungskosten in der summierten Mietzinsreserve der letzten zehn Kalenderjahre und in den während des Verteilungszeitraums zu erwartenden Hauptmietzinseinnahmen keine Deckung finden, ist eine Erhöhung des Hauptmietzinses zulässig. Die „künftigen Hauptmietzinse“ im Sinn des § 18 Abs 1 1. Satz MRG sind nicht die „anrechenbaren“ fiktiven Beträge nach Z 6 leg cit, sondern die während des Verteilungszeitraums tatsächlich real zu erwartenden Hauptmietzinse.",
   "geladen": "2026-11-18"
  },
  "RS0070018": {
@@ -14252,14 +14252,14 @@
   "text": "Darüber, welchen Anteil an dem Gesamterfordernis ein Miteigentümer des Hauses im Verhältnis zu den anderen Miteigentümern des Hauses zu tragen hat, sagt die Entscheidung nach §§ 18 f MRG nichts aus. Dieser Anteil richtet sich daher bei Fehlen einer abweichenden Vereinbarung zwischen den Miteigentümern solange auch nicht an einer Wohnung des Hauses Wohnungseigentum grundbücherlich begründet wurde, nach § 839 Satz 1 ABGB.",
   "geladen": "2026-11-18"
  },
- "RS0125840": {
-  "id": "JJR_20100325_OGH0002_0050OB00055_10I0000_001",
-  "text": "Eine, wenn auch seinerzeit berechtigte Erhöhung des Hauptmietzinses gemäß § 45 MRG in der Fassung der MRN 2001 (allenfalls gemäß § 45 MRG in der Fassung des 3. WÄG in Verbindung mit § 49d Abs 3 MRG) verliert ihre gesetzliche Grundlage, wenn der Abbruch des Gebäudes bewilligt oder behördlich aufgetragen wird. Trotz einer seinerzeit zulässigen Anhebung des Hauptmietzinses erlischt die Berechtigung, die Erhöhung weiterhin zu verlangen, mit Bewirkung einer solchen Abbruchsbewilligung.",
-  "geladen": "2026-11-18"
- },
  "RS0125841": {
   "id": "JJR_20100325_OGH0002_0050OB00055_10I0000_002",
   "text": "Mit dem letzten Halbsatz des § 49d Abs 3 MRG ist klargestellt, dass ein „Verlangen“, wie es bisher der gesetzlichen Terminologie entsprach, nun automatisch als „Anhebungsbegehren“ iSd neuen § 45 MRG zu qualifizieren ist, es also keines neuerlichen Anhebungsbegehrens bedarf.",
+  "geladen": "2026-11-18"
+ },
+ "RS0125840": {
+  "id": "JJR_20100325_OGH0002_0050OB00055_10I0000_001",
+  "text": "Eine, wenn auch seinerzeit berechtigte Erhöhung des Hauptmietzinses gemäß § 45 MRG in der Fassung der MRN 2001 (allenfalls gemäß § 45 MRG in der Fassung des 3. WÄG in Verbindung mit § 49d Abs 3 MRG) verliert ihre gesetzliche Grundlage, wenn der Abbruch des Gebäudes bewilligt oder behördlich aufgetragen wird. Trotz einer seinerzeit zulässigen Anhebung des Hauptmietzinses erlischt die Berechtigung, die Erhöhung weiterhin zu verlangen, mit Bewirkung einer solchen Abbruchsbewilligung.",
   "geladen": "2026-11-18"
  },
  "RS0126083": {

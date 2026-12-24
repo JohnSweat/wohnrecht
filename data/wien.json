@@ -39,8 +39,8 @@
    "info": null,
    "fn": "52149s",
    "foerderungen": [
-    "dcd30f86-f99e-4f12-9a09-3bf5cdb928b0",
     "0793c968-00e2-4650-8e0b-8a0e0c76a9ff",
+    "dcd30f86-f99e-4f12-9a09-3bf5cdb928b0",
     "d0ee399f-20e5-4aaf-87d8-1155bf4696f0",
     "c9a4aedc-3b74-4adc-b174-6491da50834d",
     "7c558142-64c4-447a-abc1-1e9b1bce9f64",
@@ -49,8 +49,8 @@
     "ea1d61c1-ef43-4f94-9442-41a8b9497f1b",
     "bd0e212c-5e14-4f0a-ac6e-ea4478e7fde5",
     "96f503e8-66a5-49f5-8b83-69629a0fc579",
-    "e37bb2f2-1e86-4925-a253-83730156eec9",
     "6b723854-3a55-46f1-9805-6d0ddfc512ea",
+    "e37bb2f2-1e86-4925-a253-83730156eec9",
     "6f170889-e497-4500-972d-b7c37efceb36"
    ],
    "als_vertreter": [],
@@ -88,8 +88,8 @@
    "info": "Gemeindebauten; Förderungswerber ist die Stadt Wien, vertreten durch Wiener Wohnen",
    "fn": null,
    "foerderungen": [
-    "d63736c7-cd69-468c-9a2d-edd2d18691d3",
     "0c0e8b3c-3bf5-4114-8b46-f184f7f26254",
+    "d63736c7-cd69-468c-9a2d-edd2d18691d3",
     "5a620bab-311e-4324-a102-d3acfb95dd7b",
     "54b8f749-b87b-4559-96d6-e906cdc5ff84",
     "adce6390-15bd-4010-a874-fd85072ec53e",
@@ -108,18 +108,18 @@
     "8e7aad0d-a8a8-465c-aa6e-d4416360ac1d",
     "b0d2762d-d171-4d59-9cf1-e2c758b771b0",
     "45835424-d169-4a18-9240-ebe25d08523b",
-    "ec4f5c67-b765-43c3-9a08-4a5708e16413",
     "e9525123-ddda-426d-9621-1fe33580998e",
+    "ec4f5c67-b765-43c3-9a08-4a5708e16413",
     "9e9eb622-8b70-4bb1-924c-ed485a6d6eda",
     "a14ceae9-5d8e-4031-a103-5920cf82789c",
-    "aca78ced-0b7a-4cb4-8eeb-bbf6d37e5cf0",
     "ca06123d-4470-44d6-b843-bb21168381a5",
+    "aca78ced-0b7a-4cb4-8eeb-bbf6d37e5cf0",
     "e819e8d0-900b-487e-ae91-56e823e3ff3b",
     "d25d862a-e96d-474e-82c7-54a63ee1e562",
-    "0676f882-c198-468b-ae3c-6226752204f5",
     "fd507813-672e-4b4d-8563-5ca83ec82d9e",
-    "1ff23e1e-2962-49ae-bdd1-eb8a13b7b9e2",
+    "0676f882-c198-468b-ae3c-6226752204f5",
     "f92e170f-22be-43e6-8596-95857f795e5e",
+    "1ff23e1e-2962-49ae-bdd1-eb8a13b7b9e2",
     "6ebeaa1c-e04e-441a-a894-b56837d77d25",
     "fccdc77d-8e5c-4f72-a899-4239eb9e4a30",
     "0933e73c-52ce-4ee2-919b-59a9b11ac85d",
@@ -206,28 +206,28 @@
      "share": "https://dms.wien.gv.at/share/ifg/NTExNmVlYjUtYmQyOS00MDBhLWJlYjUtZmRmZGE3NDdhN2Y1LWNkYWNmYTQ2LTRmNzQtNDljYy04MTAxLTMyMTkyYTViM2NhYw"
     },
     {
-     "titel": "Hilfe bei Mietzinsrückstand, Stadt Wien - Wiener Wohnen (1170264-2025)",
-     "datum": "2025-12-09",
-     "link": "https://www.data.gv.at/datasets/2925ae61-b6e6-47ac-9594-42f2b8981600?locale=de",
-     "share": "https://dms.wien.gv.at/share/ifg/ZGFiZDQ3MzQtOTdhOC00M2I3LTgzMzMtNTY3MzQyYzgyMDJmLTQ1ODAwMDhlLWY5YjQtNDdiNi04OTI2LWQ1YmExN2M4MmUzNQ"
-    },
-    {
      "titel": "Umgang mit Tauben, Stadt Wien - Wiener Wohnen (1169966-2025)",
      "datum": "2025-12-09",
      "link": "https://www.data.gv.at/datasets/cd5373a4-d35d-4c2a-924e-567f25c99775?locale=de",
      "share": "https://dms.wien.gv.at/share/ifg/ZGJkMDgxZDYtN2ZmYy00NjE0LTkwZDUtY2FkNWJmOTk5ODhiLTk1ZmM3OWFhLTdmMDYtNGFjYi04YzU5LTFlZGExYWZkNjU5Yw"
     },
     {
-     "titel": "Wahlfibel zum Mitbestimmungsstatut, Stadt Wien - Wiener Wohnen (1170181-2025)",
+     "titel": "Hilfe bei Mietzinsrückstand, Stadt Wien - Wiener Wohnen (1170264-2025)",
      "datum": "2025-12-09",
-     "link": "https://www.data.gv.at/datasets/1f0a9a69-b984-45b3-8f3f-2673b780b51a?locale=de",
-     "share": "https://dms.wien.gv.at/share/ifg/MDUzZGRkNTEtZGQ1ZC00ODk4LThmNTItNzA0MTFhNjYxZWY5LWMxMmJmYjBiLTQ1MjAtNDAyZi1hOTYwLWZjYmQ2OTQyMzA5ZA"
+     "link": "https://www.data.gv.at/datasets/2925ae61-b6e6-47ac-9594-42f2b8981600?locale=de",
+     "share": "https://dms.wien.gv.at/share/ifg/ZGFiZDQ3MzQtOTdhOC00M2I3LTgzMzMtNTY3MzQyYzgyMDJmLTQ1ODAwMDhlLWY5YjQtNDdiNi04OTI2LWQ1YmExN2M4MmUzNQ"
     },
     {
      "titel": "Wohnungsweitergabe und Direktvergabe Stadt Wien - Wiener Wohnen (1169866-2025)",
      "datum": "2025-12-09",
      "link": "https://www.data.gv.at/datasets/5ff3589d-76b0-4ba3-ae0b-3d7a8292d4b4?locale=de",
      "share": "https://dms.wien.gv.at/share/ifg/NGZkMWE2MzMtMmYwOS00NmJjLTkyNGQtNmIwZjBmOTYwZGQzLTEzNDkzNjgxLWRmMDktNDJjOS04M2Y0LTk1NTk3ODUyMzllMQ"
+    },
+    {
+     "titel": "Wahlfibel zum Mitbestimmungsstatut, Stadt Wien - Wiener Wohnen (1170181-2025)",
+     "datum": "2025-12-09",
+     "link": "https://www.data.gv.at/datasets/1f0a9a69-b984-45b3-8f3f-2673b780b51a?locale=de",
+     "share": "https://dms.wien.gv.at/share/ifg/MDUzZGRkNTEtZGQ1ZC00ODk4LThmNTItNzA0MTFhNjYxZWY5LWMxMmJmYjBiLTQ1MjAtNDAyZi1hOTYwLWZjYmQ2OTQyMzA5ZA"
     },
     {
      "titel": "Anmietung Gewerbeflächen und Lagerräume Stadt Wien - Wiener Wohnen (1169880-2025)",
@@ -248,16 +248,16 @@
      "share": "https://dms.wien.gv.at/share/ifg/MzAyZDkxZGQtNjE5My00MGM4LTk2NGMtMjQzN2I1YmJhNDBhLTFiMDhmZGYzLTA2OTEtNGM4Yi04YjBjLWFkMzc0NzQ4NDY2MQ"
     },
     {
-     "titel": "Vergaberichtlinien Wohnungsvergabe NEU (971447-2026)",
-     "datum": "2026-07-09",
-     "link": "https://www.data.gv.at/datasets/51193e09-a559-455f-b4f7-f37560489aa6?locale=de",
-     "share": "https://dms.wien.gv.at/share/ifg/ZTZlMzNjMGYtNGJjZi00ZDZlLTgyMDQtODMyYjM0NzgxYzM4LTM2ZDk3NDJmLTg0N2QtNGUwZi1hYWMxLTk5MzQ0NzcwMmRhZQ"
-    },
-    {
      "titel": "Zahlen, Daten, Fakten (1169719-2025)",
      "datum": "2025-12-09",
      "link": "https://www.data.gv.at/datasets/aeae161c-f2a0-405f-8098-0cd9c1488875?locale=de",
      "share": "https://dms.wien.gv.at/share/ifg/MDQ1MWFmMzAtMDVjNy00ZjJkLTlkMDctMDQ5NDIxY2Q0OTA1LTAwYjNiZGE4LWZjOTUtNGY5Ni1iY2FhLTM3ZDA0OGFhZjA2Ng"
+    },
+    {
+     "titel": "Vergaberichtlinien Wohnungsvergabe NEU (971447-2026)",
+     "datum": "2026-07-09",
+     "link": "https://www.data.gv.at/datasets/51193e09-a559-455f-b4f7-f37560489aa6?locale=de",
+     "share": "https://dms.wien.gv.at/share/ifg/ZTZlMzNjMGYtNGJjZi00ZDZlLTgyMDQtODMyYjM0NzgxYzM4LTM2ZDk3NDJmLTg0N2QtNGUwZi1hYWMxLTk5MzQ0NzcwMmRhZQ"
     }
    ]
   },
@@ -349,11 +349,11 @@
    "foerderungen": [
     "3b3d2289-0306-4e1f-94e2-5fe72a2dec85",
     "a165f8b1-8d06-45a7-a460-5a73eb30c878",
+    "d3fcf854-11c6-4c5e-b68f-3392ed616a04",
     "21988f89-f7ad-4f0e-82de-638bbc84511f",
     "00dbc4e3-942d-4963-b7e7-035daa0667b4",
-    "d3fcf854-11c6-4c5e-b68f-3392ed616a04",
-    "26e720c8-9acb-489c-a4aa-d11cfc239572",
-    "05126107-cfad-400a-9b36-dd332b90fac8"
+    "05126107-cfad-400a-9b36-dd332b90fac8",
+    "26e720c8-9acb-489c-a4aa-d11cfc239572"
    ],
    "als_vertreter": [
     "40863eaf-a904-4403-b58d-e4a42a59ea4a",
@@ -384,8 +384,8 @@
    "fn": "127936t",
    "foerderungen": [
     "c0675549-05da-490b-aaea-d25ac1b72899",
-    "b7369fe5-4c6e-410b-8d40-545745cdcfee",
-    "adc7a4b6-ff44-4683-b6fb-dc1ef9408594"
+    "adc7a4b6-ff44-4683-b6fb-dc1ef9408594",
+    "b7369fe5-4c6e-410b-8d40-545745cdcfee"
    ],
    "als_vertreter": [],
    "summe_nicht_rueckzahlbar": 3142596.0,
@@ -462,8 +462,8 @@
    "info": null,
    "fn": "52836a",
    "foerderungen": [
-    "e99a249f-3be4-4837-8fa7-3d682ea4af0d",
     "81bd405e-bfd8-4538-aa43-67b1ee91f6bd",
+    "e99a249f-3be4-4837-8fa7-3d682ea4af0d",
     "d022cea9-8bf6-4a42-8a47-ddf0760175d9",
     "bf4c552d-3d07-471a-870e-e2edc49821df",
     "057865cf-805d-4e06-b62c-ab21a3b86811"
@@ -472,16 +472,16 @@
     "3eba0ad3-8137-41a4-9194-26d7851128ed",
     "ee3f1f53-205b-4d07-89ad-2db6f36f9c27",
     "f3e46e7b-0787-4c20-958e-c7226c163cb3",
-    "11aadcad-1454-47ba-84fd-390575352c67",
     "33d31f87-c0a7-4e37-8366-3d8c5adbae13",
-    "d1b9060e-5149-4c9c-9e3f-27b5961fd620",
+    "11aadcad-1454-47ba-84fd-390575352c67",
     "bedd6bdd-d4de-48dc-ae09-81a6fdacb880",
-    "12c0edd3-f3d5-4fde-a8e3-bc36f34f9687",
+    "d1b9060e-5149-4c9c-9e3f-27b5961fd620",
     "51893857-88fe-48a0-9dca-99baf45220fe",
+    "12c0edd3-f3d5-4fde-a8e3-bc36f34f9687",
     "251c2de6-37bf-421a-8aae-0e09dbdfb273",
     "2d437a6a-5b09-46ad-a38e-084e23133cc3",
-    "eb04ebc0-6375-4ba9-9635-69960be2a099",
-    "c10ba59a-e8df-43e4-8f0a-5d67a52d30d0"
+    "c10ba59a-e8df-43e4-8f0a-5d67a52d30d0",
+    "eb04ebc0-6375-4ba9-9635-69960be2a099"
    ],
    "summe_nicht_rueckzahlbar": 1561562.6,
    "summe_darlehen": 0,
@@ -553,8 +553,8 @@
    "fn": "84296s",
    "foerderungen": [
     "5c0766e2-1d59-427c-9d94-c0023f4f4886",
-    "4e9a65db-c451-4663-9f3e-811c059ac49e",
     "4af9d223-7bcc-4a10-b7f2-093ace82f846",
+    "4e9a65db-c451-4663-9f3e-811c059ac49e",
     "b771b8f1-5bae-41c3-91e6-0bf2e9b7c395",
     "81f43f97-2aa0-48f3-9bd4-4f755a379b5d"
    ],
@@ -1360,8 +1360,8 @@
    "fn": "409536i",
    "foerderungen": [],
    "als_vertreter": [
-    "d4ab5b3c-4eb0-4a33-a692-7aa45094a28a",
     "640e18af-8f11-4adb-9f3d-fae50c022317",
+    "d4ab5b3c-4eb0-4a33-a692-7aa45094a28a",
     "8d2538b6-ab4d-4951-81b7-bab7e5e7906c"
    ],
    "summe_nicht_rueckzahlbar": 0,
@@ -1756,8 +1756,8 @@
    "fn": "81408v",
    "foerderungen": [
     "b9efda5a-23b8-468a-bb57-e15e4822aebc",
-    "eb04ebc0-6375-4ba9-9635-69960be2a099",
-    "c10ba59a-e8df-43e4-8f0a-5d67a52d30d0"
+    "c10ba59a-e8df-43e4-8f0a-5d67a52d30d0",
+    "eb04ebc0-6375-4ba9-9635-69960be2a099"
    ],
    "als_vertreter": [],
    "summe_nicht_rueckzahlbar": 448367.0,
@@ -1915,12 +1915,12 @@
     "3eba0ad3-8137-41a4-9194-26d7851128ed",
     "ee3f1f53-205b-4d07-89ad-2db6f36f9c27",
     "f3e46e7b-0787-4c20-958e-c7226c163cb3",
-    "11aadcad-1454-47ba-84fd-390575352c67",
     "33d31f87-c0a7-4e37-8366-3d8c5adbae13",
-    "d1b9060e-5149-4c9c-9e3f-27b5961fd620",
+    "11aadcad-1454-47ba-84fd-390575352c67",
     "bedd6bdd-d4de-48dc-ae09-81a6fdacb880",
-    "12c0edd3-f3d5-4fde-a8e3-bc36f34f9687",
+    "d1b9060e-5149-4c9c-9e3f-27b5961fd620",
     "51893857-88fe-48a0-9dca-99baf45220fe",
+    "12c0edd3-f3d5-4fde-a8e3-bc36f34f9687",
     "251c2de6-37bf-421a-8aae-0e09dbdfb273",
     "2d437a6a-5b09-46ad-a38e-084e23133cc3"
    ],
@@ -10240,40 +10240,139 @@
     "dist": "SOS/DG (73178-2024)"
    },
    {
-    "id": "b51b77e2-37bf-43e5-a28e-6279b9c36022",
-    "titel": "Förderzusage (215345-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
-    "datum": "2025-12-16",
-    "link": "https://www.data.gv.at/datasets/b51b77e2-37bf-43e5-a28e-6279b9c36022?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZGI2NjUxNmItMmZjZi00M2EzLWJiYzUtNDMyOWI0YzdmMDk5LWIzMzEwYWMzLWU4YjUtNGJkOS05MzJkLWMxODA1NmMxYzE2MA",
-    "dist": "16, Erdbrustgasse 31 (215345-2025)"
+    "id": "bcf4e821-df40-41f0-b8a1-fe9b1487af9b",
+    "titel": "Förderzusage (445408-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/bcf4e821-df40-41f0-b8a1-fe9b1487af9b?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/Zjc4MDE2ZGMtMjI2Yy00ZGU4LTkwNjctZjAyZmM3ZjI0ZTcwLWYxNzQ1YzliLTA5YzQtNDIxMC1iMTYxLTA4Zjk1ZjAzYzZjYw",
+    "dist": "HEAES/UGL/RB/LWG (445408-2025)"
    },
    {
-    "id": "fb58fc38-452e-4d81-92ed-506bd1c0f2c1",
-    "titel": "Förderzusage (430414-2025)",
+    "id": "7a76d673-14f8-49af-be3e-643e2f51602e",
+    "titel": "Förderzusage (825893-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/7a76d673-14f8-49af-be3e-643e2f51602e?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NWUxYjUzM2UtMDY1NS00MzM4LWI1ZDctODIyYmFlNTgwZDRkLTQzM2E1ZDQ2LTk4MWYtNGY1Zi1iZDNkLTdiYTI3NTZlMDIwMA",
+    "dist": "HEAES/UGL/RB/LWG (825893-2025)"
+   },
+   {
+    "id": "acf92945-5e21-4501-8ef1-4e543ed00021",
+    "titel": "Förderzusage (804031-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-15",
+    "link": "https://www.data.gv.at/datasets/acf92945-5e21-4501-8ef1-4e543ed00021?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MjEwZDhlMmQtNDViOC00YjY0LWEyNTEtODA2OGJkYjQ0MzAxLWRlNjBkM2ZiLWFhMWQtNDUxZS04NDdhLTc0ZjA4ZGQ5MTJmZQ",
+    "dist": "EWK (804031-2025)"
+   },
+   {
+    "id": "cc216ef9-e0d6-4558-a82e-581fe34e4c09",
+    "titel": "Förderzusage (741008-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-15",
+    "link": "https://www.data.gv.at/datasets/cc216ef9-e0d6-4558-a82e-581fe34e4c09?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NzdmMDcxZTItZDI5Zi00MjE1LWFmNmQtOTA5YmE2NzBiODRlLTI0YjlkY2Q1LThlOWYtNDRkZi1hYzMxLTVkZDE1YTU3ZTcyZg",
+    "dist": "TES (741008-2025)"
+   },
+   {
+    "id": "8df3cca6-c118-486b-849f-1af8189c9a2e",
+    "titel": "Förderzusage (643499-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-02-06",
-    "link": "https://www.data.gv.at/datasets/fb58fc38-452e-4d81-92ed-506bd1c0f2c1?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NTYxNmEyMTAtMzQ0ZS00ZGVkLTg3ZGMtMDYyYzNmODYwYjdiLTE3MzBkYzdmLWU5ZjUtNGVkYi1iYmQyLWFiNTZjMmZkMzU5Yw",
-    "dist": "TES (430414-2025)"
+    "link": "https://www.data.gv.at/datasets/8df3cca6-c118-486b-849f-1af8189c9a2e?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NjcyMjJjNjEtNDYwZS00N2M3LWE2OTYtNjVmNTUzNWEzOTczLWRhMjgxODlhLTc3M2EtNDMxNi1hYWQ1LTVkMGRkNzlkYzFkNw",
+    "dist": "HEAES/UGL/RB/LWG (643499-2025)"
    },
    {
-    "id": "e2251ea0-56f0-43fc-8cb8-18f7377682f7",
-    "titel": "Förderzusage (882762-2025)",
+    "id": "6b723854-3a55-46f1-9805-6d0ddfc512ea",
+    "titel": "Förderzusage (510107-2024)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-02-06",
+    "link": "https://www.data.gv.at/datasets/6b723854-3a55-46f1-9805-6d0ddfc512ea?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/YmE1ZGY5ODktYWU0Zi00MmQyLTlmMjgtMGExMWZhMzJkNTUxLWU2NTgxNjY0LTcyMmYtNGM4OS04MjFmLWFlZGU2ZmQwOWYwMA",
+    "dist": "ERH (510107-2024)"
+   },
+   {
+    "id": "8e7aad0d-a8a8-465c-aa6e-d4416360ac1d",
+    "titel": "Förderzusage (988106-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-02-06",
+    "link": "https://www.data.gv.at/datasets/8e7aad0d-a8a8-465c-aa6e-d4416360ac1d?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NjM1Yjg4ZGEtYzRkYi00YTNhLTk3NjYtNGE0MDYxMjc0ZmJjLWM0ZDJmOWZhLTJiMGYtNGEyYi04MjBiLTkwNWRhMzMwOWU2Mw",
+    "dist": "SOS/FSTP (988106-2025)"
+   },
+   {
+    "id": "158a2ba3-57c8-4e7f-b5a6-e880fa1cffad",
+    "titel": "Förderzusage (629564-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/e2251ea0-56f0-43fc-8cb8-18f7377682f7?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/YTNkNTQ2YTctNzc3YS00ODQ4LTlkNzUtMTEyYTMxNTI4ZjE4LTJjYWVhNzE4LTdhNDUtNDZmNS1hOTQzLWEyMzAxYmQwNjcwNg",
-    "dist": "TOS/FSTP (882762-2025)"
+    "link": "https://www.data.gv.at/datasets/158a2ba3-57c8-4e7f-b5a6-e880fa1cffad?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NTU5YWQxNjctMTRlMy00YWY2LTg1MDAtYWQ2YzllZjlhMDA5LTE4MjI3OTIxLWY0N2ItNGRlOC04ZjdkLTMyYzk5MTZiYTYyYg",
+    "dist": "TES (629564-2025)"
    },
    {
-    "id": "7ddbd175-b317-4774-a3f3-3c20216f939f",
-    "titel": "Förderzusage (157472-2020)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungsverordnung 2008",
+    "id": "1a919946-78e0-41bd-99da-28378e61fd2d",
+    "titel": "Förderzusage (595691-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-15",
+    "link": "https://www.data.gv.at/datasets/1a919946-78e0-41bd-99da-28378e61fd2d?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ODJiZDVjNzUtMzM5My00MzYzLWI2MWYtMDdlYTBmNWRjMzM1LTUxMjkxZDA2LTg3M2ItNDgzOC1hMzkzLWI3ZGNhMTY5MDQ3Mg",
+    "dist": "TES (595691-2025)"
+   },
+   {
+    "id": "d3fcf854-11c6-4c5e-b68f-3392ed616a04",
+    "titel": "Förderzusage (715897-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/7ddbd175-b317-4774-a3f3-3c20216f939f?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZmRkNWIxMDItNGMyMS00YTAxLTkyOWItNjAwMGJmY2U3ZjQ4LWRjMTYxNDYwLWMxOGYtNGYyMC04OWY5LTM4OWE4ZmE3ODU5Zg",
-    "dist": "SOS (157472-2020)"
+    "link": "https://www.data.gv.at/datasets/d3fcf854-11c6-4c5e-b68f-3392ed616a04?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZTU0ZjZjZmUtOTEwNi00N2ZlLWE1YzctOWNhZDRhM2U3ODdhLTQ5ODk4MjkwLTE1OGMtNDViOC04MDgxLTgzNGQyZDA1ZDVkMA",
+    "dist": "TES (715897-2025)"
+   },
+   {
+    "id": "b9557f5b-e6ba-44f9-8ffe-ba7669421bd7",
+    "titel": "Förderzusage (735896-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-02-06",
+    "link": "https://www.data.gv.at/datasets/b9557f5b-e6ba-44f9-8ffe-ba7669421bd7?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NDFjMTdlNTktYzQ2Yi00NjhjLWExYjYtNWQ2YWI3YzUxMTllLWQ1YmI3ZmQ2LTFiMzItNGY2Ny1iZmNiLWY0MDhhZmY5OWVjNg",
+    "dist": "HEAES/UGL/RB/LWG (735896-2025)"
+   },
+   {
+    "id": "f07c19b9-4001-43eb-9792-986ea84714b2",
+    "titel": "Förderzusage (940546-2024)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/f07c19b9-4001-43eb-9792-986ea84714b2?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZjQyZjE3YmItNzI1OS00OTRlLWI4MTYtZjY5MTE0ODRiYTExLTRkOGJmYmY0LWZjMWEtNGYxNS1iYWIwLTVlNzk4NzdmNmE5Yw",
+    "dist": "TOS/FSTP (940546-2024)"
+   },
+   {
+    "id": "bf4c552d-3d07-471a-870e-e2edc49821df",
+    "titel": "Förderzusage (770439-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/bf4c552d-3d07-471a-870e-e2edc49821df?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZmI4ZWQ4MzQtZjNlOC00MWU3LWEzMGYtNzM5NzYwN2VjMzU5LTM2ZmEzNmUwLTcyZWItNGNjYy1iMDQ3LWMwYjg1ODlkNjc3MA",
+    "dist": "ERH (770439-2025)"
+   },
+   {
+    "id": "20b85c33-d1aa-4bf6-a3e6-6384f27933fa",
+    "titel": "Förderzusage (500546-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/20b85c33-d1aa-4bf6-a3e6-6384f27933fa?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZjliM2M5MjItZTg5NC00YTIyLThhYjYtNWY1ZmE5ZDdiZGRmLTkwMmYwNTEyLWE1MjktNGZlMy05ZDE4LWIyN2M4NTg3OGU2NA",
+    "dist": "HEAES/UGL/RB/LWG (500546-2025)"
+   },
+   {
+    "id": "fd507813-672e-4b4d-8563-5ca83ec82d9e",
+    "titel": "Förderzusage (804025-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/fd507813-672e-4b4d-8563-5ca83ec82d9e?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZDQ0MTU2ZDQtYzE3YS00ODgxLWE3ZWMtMzg0OGY0YmUxYzcyLWMwNzZmNDQ5LWJkY2YtNDgzMy04MWVkLTJmMDU2OTAxYzg5ZQ",
+    "dist": "ERH (804025-2025)"
    },
    {
     "id": "21988f89-f7ad-4f0e-82de-638bbc84511f",
@@ -10321,139 +10420,121 @@
     "dist": "TES (703329-2025)"
    },
    {
-    "id": "1a919946-78e0-41bd-99da-28378e61fd2d",
-    "titel": "Förderzusage (595691-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-15",
-    "link": "https://www.data.gv.at/datasets/1a919946-78e0-41bd-99da-28378e61fd2d?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ODJiZDVjNzUtMzM5My00MzYzLWI2MWYtMDdlYTBmNWRjMzM1LTUxMjkxZDA2LTg3M2ItNDgzOC1hMzkzLWI3ZGNhMTY5MDQ3Mg",
-    "dist": "TES (595691-2025)"
+    "id": "b51b77e2-37bf-43e5-a28e-6279b9c36022",
+    "titel": "Förderzusage (215345-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
+    "datum": "2025-12-16",
+    "link": "https://www.data.gv.at/datasets/b51b77e2-37bf-43e5-a28e-6279b9c36022?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZGI2NjUxNmItMmZjZi00M2EzLWJiYzUtNDMyOWI0YzdmMDk5LWIzMzEwYWMzLWU4YjUtNGJkOS05MzJkLWMxODA1NmMxYzE2MA",
+    "dist": "16, Erdbrustgasse 31 (215345-2025)"
    },
    {
-    "id": "d3fcf854-11c6-4c5e-b68f-3392ed616a04",
-    "titel": "Förderzusage (715897-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/d3fcf854-11c6-4c5e-b68f-3392ed616a04?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZTU0ZjZjZmUtOTEwNi00N2ZlLWE1YzctOWNhZDRhM2U3ODdhLTQ5ODk4MjkwLTE1OGMtNDViOC04MDgxLTgzNGQyZDA1ZDVkMA",
-    "dist": "TES (715897-2025)"
-   },
-   {
-    "id": "bcf4e821-df40-41f0-b8a1-fe9b1487af9b",
-    "titel": "Förderzusage (445408-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/bcf4e821-df40-41f0-b8a1-fe9b1487af9b?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/Zjc4MDE2ZGMtMjI2Yy00ZGU4LTkwNjctZjAyZmM3ZjI0ZTcwLWYxNzQ1YzliLTA5YzQtNDIxMC1iMTYxLTA4Zjk1ZjAzYzZjYw",
-    "dist": "HEAES/UGL/RB/LWG (445408-2025)"
-   },
-   {
-    "id": "7a76d673-14f8-49af-be3e-643e2f51602e",
-    "titel": "Förderzusage (825893-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/7a76d673-14f8-49af-be3e-643e2f51602e?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NWUxYjUzM2UtMDY1NS00MzM4LWI1ZDctODIyYmFlNTgwZDRkLTQzM2E1ZDQ2LTk4MWYtNGY1Zi1iZDNkLTdiYTI3NTZlMDIwMA",
-    "dist": "HEAES/UGL/RB/LWG (825893-2025)"
-   },
-   {
-    "id": "acf92945-5e21-4501-8ef1-4e543ed00021",
-    "titel": "Förderzusage (804031-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-15",
-    "link": "https://www.data.gv.at/datasets/acf92945-5e21-4501-8ef1-4e543ed00021?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MjEwZDhlMmQtNDViOC00YjY0LWEyNTEtODA2OGJkYjQ0MzAxLWRlNjBkM2ZiLWFhMWQtNDUxZS04NDdhLTc0ZjA4ZGQ5MTJmZQ",
-    "dist": "EWK (804031-2025)"
-   },
-   {
-    "id": "fd507813-672e-4b4d-8563-5ca83ec82d9e",
-    "titel": "Förderzusage (804025-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/fd507813-672e-4b4d-8563-5ca83ec82d9e?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZDQ0MTU2ZDQtYzE3YS00ODgxLWE3ZWMtMzg0OGY0YmUxYzcyLWMwNzZmNDQ5LWJkY2YtNDgzMy04MWVkLTJmMDU2OTAxYzg5ZQ",
-    "dist": "ERH (804025-2025)"
-   },
-   {
-    "id": "158a2ba3-57c8-4e7f-b5a6-e880fa1cffad",
-    "titel": "Förderzusage (629564-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/158a2ba3-57c8-4e7f-b5a6-e880fa1cffad?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NTU5YWQxNjctMTRlMy00YWY2LTg1MDAtYWQ2YzllZjlhMDA5LTE4MjI3OTIxLWY0N2ItNGRlOC04ZjdkLTMyYzk5MTZiYTYyYg",
-    "dist": "TES (629564-2025)"
-   },
-   {
-    "id": "f07c19b9-4001-43eb-9792-986ea84714b2",
-    "titel": "Förderzusage (940546-2024)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/f07c19b9-4001-43eb-9792-986ea84714b2?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZjQyZjE3YmItNzI1OS00OTRlLWI4MTYtZjY5MTE0ODRiYTExLTRkOGJmYmY0LWZjMWEtNGYxNS1iYWIwLTVlNzk4NzdmNmE5Yw",
-    "dist": "TOS/FSTP (940546-2024)"
-   },
-   {
-    "id": "bf4c552d-3d07-471a-870e-e2edc49821df",
-    "titel": "Förderzusage (770439-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/bf4c552d-3d07-471a-870e-e2edc49821df?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZmI4ZWQ4MzQtZjNlOC00MWU3LWEzMGYtNzM5NzYwN2VjMzU5LTM2ZmEzNmUwLTcyZWItNGNjYy1iMDQ3LWMwYjg1ODlkNjc3MA",
-    "dist": "ERH (770439-2025)"
-   },
-   {
-    "id": "20b85c33-d1aa-4bf6-a3e6-6384f27933fa",
-    "titel": "Förderzusage (500546-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/20b85c33-d1aa-4bf6-a3e6-6384f27933fa?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZjliM2M5MjItZTg5NC00YTIyLThhYjYtNWY1ZmE5ZDdiZGRmLTkwMmYwNTEyLWE1MjktNGZlMy05ZDE4LWIyN2M4NTg3OGU2NA",
-    "dist": "HEAES/UGL/RB/LWG (500546-2025)"
-   },
-   {
-    "id": "cc216ef9-e0d6-4558-a82e-581fe34e4c09",
-    "titel": "Förderzusage (741008-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-15",
-    "link": "https://www.data.gv.at/datasets/cc216ef9-e0d6-4558-a82e-581fe34e4c09?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NzdmMDcxZTItZDI5Zi00MjE1LWFmNmQtOTA5YmE2NzBiODRlLTI0YjlkY2Q1LThlOWYtNDRkZi1hYzMxLTVkZDE1YTU3ZTcyZg",
-    "dist": "TES (741008-2025)"
-   },
-   {
-    "id": "b9557f5b-e6ba-44f9-8ffe-ba7669421bd7",
-    "titel": "Förderzusage (735896-2025)",
+    "id": "fb58fc38-452e-4d81-92ed-506bd1c0f2c1",
+    "titel": "Förderzusage (430414-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-02-06",
-    "link": "https://www.data.gv.at/datasets/b9557f5b-e6ba-44f9-8ffe-ba7669421bd7?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NDFjMTdlNTktYzQ2Yi00NjhjLWExYjYtNWQ2YWI3YzUxMTllLWQ1YmI3ZmQ2LTFiMzItNGY2Ny1iZmNiLWY0MDhhZmY5OWVjNg",
-    "dist": "HEAES/UGL/RB/LWG (735896-2025)"
+    "link": "https://www.data.gv.at/datasets/fb58fc38-452e-4d81-92ed-506bd1c0f2c1?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NTYxNmEyMTAtMzQ0ZS00ZGVkLTg3ZGMtMDYyYzNmODYwYjdiLTE3MzBkYzdmLWU5ZjUtNGVkYi1iYmQyLWFiNTZjMmZkMzU5Yw",
+    "dist": "TES (430414-2025)"
    },
    {
-    "id": "8df3cca6-c118-486b-849f-1af8189c9a2e",
-    "titel": "Förderzusage (643499-2025)",
+    "id": "e2251ea0-56f0-43fc-8cb8-18f7377682f7",
+    "titel": "Förderzusage (882762-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-02-06",
-    "link": "https://www.data.gv.at/datasets/8df3cca6-c118-486b-849f-1af8189c9a2e?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NjcyMjJjNjEtNDYwZS00N2M3LWE2OTYtNjVmNTUzNWEzOTczLWRhMjgxODlhLTc3M2EtNDMxNi1hYWQ1LTVkMGRkNzlkYzFkNw",
-    "dist": "HEAES/UGL/RB/LWG (643499-2025)"
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/e2251ea0-56f0-43fc-8cb8-18f7377682f7?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/YTNkNTQ2YTctNzc3YS00ODQ4LTlkNzUtMTEyYTMxNTI4ZjE4LTJjYWVhNzE4LTdhNDUtNDZmNS1hOTQzLWEyMzAxYmQwNjcwNg",
+    "dist": "TOS/FSTP (882762-2025)"
    },
    {
-    "id": "6b723854-3a55-46f1-9805-6d0ddfc512ea",
-    "titel": "Förderzusage (510107-2024)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-02-06",
-    "link": "https://www.data.gv.at/datasets/6b723854-3a55-46f1-9805-6d0ddfc512ea?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/YmE1ZGY5ODktYWU0Zi00MmQyLTlmMjgtMGExMWZhMzJkNTUxLWU2NTgxNjY0LTcyMmYtNGM4OS04MjFmLWFlZGU2ZmQwOWYwMA",
-    "dist": "ERH (510107-2024)"
+    "id": "7ddbd175-b317-4774-a3f3-3c20216f939f",
+    "titel": "Förderzusage (157472-2020)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungsverordnung 2008",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/7ddbd175-b317-4774-a3f3-3c20216f939f?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZmRkNWIxMDItNGMyMS00YTAxLTkyOWItNjAwMGJmY2U3ZjQ4LWRjMTYxNDYwLWMxOGYtNGYyMC04OWY5LTM4OWE4ZmE3ODU5Zg",
+    "dist": "SOS (157472-2020)"
    },
    {
-    "id": "8e7aad0d-a8a8-465c-aa6e-d4416360ac1d",
-    "titel": "Förderzusage (988106-2025)",
+    "id": "f92e170f-22be-43e6-8596-95857f795e5e",
+    "titel": "Förderzusage (855251-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-02-06",
-    "link": "https://www.data.gv.at/datasets/8e7aad0d-a8a8-465c-aa6e-d4416360ac1d?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NjM1Yjg4ZGEtYzRkYi00YTNhLTk3NjYtNGE0MDYxMjc0ZmJjLWM0ZDJmOWZhLTJiMGYtNGEyYi04MjBiLTkwNWRhMzMwOWU2Mw",
-    "dist": "SOS/FSTP (988106-2025)"
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/f92e170f-22be-43e6-8596-95857f795e5e?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NjJiZTJlODgtZDgwZi00ZjhlLWE4OTUtZWUwODVjMzQyY2IzLTlkOGFhMjMwLTIyOGQtNDQwMi1iZGM1LTY2MDA5MzZmYzI2Nw",
+    "dist": "SOS/FSTP (855251-2025)"
+   },
+   {
+    "id": "c74d0ade-58fb-41d2-8902-f3c5eda8d438",
+    "titel": "Förderzusage (824869-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/c74d0ade-58fb-41d2-8902-f3c5eda8d438?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NmY0MjhkZGQtM2VlNy00Njc1LWEzODMtYmM2NjYxOTdjNTdiLTljZWM2NTBhLTU0ZTktNGRhMC05ODYwLTM1YTQ3MTdmYzlhYw",
+    "dist": "HEAES/UGL/RB/LWG (824869-2025)"
+   },
+   {
+    "id": "c10ba59a-e8df-43e4-8f0a-5d67a52d30d0",
+    "titel": "Förderzusage (507260-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/c10ba59a-e8df-43e4-8f0a-5d67a52d30d0?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZWFhNDg3YTMtMmU1OC00ZTE3LThlMGYtMTNiMmY1MjNhM2E1LTM1MTlhNjc1LWZhNTctNDFkMC1hZDg0LTJlYjE1MjVkMDdlMg",
+    "dist": "ERH (507260-2025)"
+   },
+   {
+    "id": "1ff23e1e-2962-49ae-bdd1-eb8a13b7b9e2",
+    "titel": "Förderzusage (741599-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/1ff23e1e-2962-49ae-bdd1-eb8a13b7b9e2?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NDExNTVlNjctYmQwMC00M2M1LWI3ZWYtMjk4YjcwNzg0Y2NhLTA3ZWUwMjA5LWE0NjktNGE5NC1iMDQ0LTA5OThjMDU1ZGMxMg",
+    "dist": "SOS (741599-2025)"
+   },
+   {
+    "id": "65341b00-0ea0-44a3-beed-85aa647e568d",
+    "titel": "Förderzusage (852758-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/65341b00-0ea0-44a3-beed-85aa647e568d?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ODJjMzllY2QtMGNhZC00NjRjLWI5YmQtYmUyYTMzM2EzNTk2LTI4MDcwY2RjLWFkMjgtNDNkNi04MmQ2LTJhOTU1YmU1YjUwMw",
+    "dist": "TES (852758-2025)"
+   },
+   {
+    "id": "10ada380-8c7d-46f9-8d4e-eb824f6fe6e9",
+    "titel": "Förderzusage (983266-2022)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungsverordnung 2008",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/10ada380-8c7d-46f9-8d4e-eb824f6fe6e9?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZDJiZDEwZjctYTllMS00MzcwLTg1M2ItNTg1YTc5NDQ2MWVhLWYyNDQ5YTUzLThhNjQtNDQ1NC1hZGFkLTIxY2UzZDE1MzQyNg",
+    "dist": "SOS/DG/STR/STP (983266-2022)"
+   },
+   {
+    "id": "6ebeaa1c-e04e-441a-a894-b56837d77d25",
+    "titel": "Förderzusage (873846-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/6ebeaa1c-e04e-441a-a894-b56837d77d25?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NjkxYTc4NGQtNzBhYy00NWIwLTlkNDItMDg3YWJjMDJmNDkyLTc5ZDM5ZjQ3LWVjNjQtNDNmMi1iNDI4LWM1YWJlOTljZTg3ZA",
+    "dist": "SOS (873846-2025)"
+   },
+   {
+    "id": "e46fe84c-0a38-4a96-a8b0-9dd02d3bf109",
+    "titel": "Förderzusage (826793-2018)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungsverordnung 2008",
+    "datum": "2026-02-09",
+    "link": "https://www.data.gv.at/datasets/e46fe84c-0a38-4a96-a8b0-9dd02d3bf109?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NjU4OTFhNGQtYjhiOC00MmU5LWExODgtMmE3MDMxY2E3ZjEyLTVmNjM0MDg0LWYwMzMtNDcyYy04ZmI2LTgxN2ZkYTlkMDgxMQ",
+    "dist": "ERH (826793-2018)"
+   },
+   {
+    "id": "1fce811e-0b13-4d28-86bb-2875cd14b7f3",
+    "titel": "Förderzusage (535805-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-22",
+    "link": "https://www.data.gv.at/datasets/1fce811e-0b13-4d28-86bb-2875cd14b7f3?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/Mjg2MjgzNGUtMDc0OS00YzZkLWI4ZjgtMzNjZGQ1MzY5NTE5LWIwMjIyNzA2LWQxZmMtNDFhNC04ODIwLWQyYjNiMmM0OTQ1OQ",
+    "dist": "SOS/DG (535805-2025)"
    },
    {
     "id": "eb04ebc0-6375-4ba9-9635-69960be2a099",
@@ -10517,51 +10598,6 @@
     "link": "https://www.data.gv.at/datasets/4aa77488-681e-4fe6-91e7-45294d66a45c?locale=de",
     "share": "https://dms.wien.gv.at/share/ifg/MGU5YWM3ODAtZjczOC00N2ZiLWE0N2QtY2RlNjBhOWU2YWE0LTkzNDA3YmRmLTcwNGYtNDM0NC05MzNiLWJkZjllMzcwZTk0MA",
     "dist": "TES/EBT (824837-2025)"
-   },
-   {
-    "id": "1fce811e-0b13-4d28-86bb-2875cd14b7f3",
-    "titel": "Förderzusage (535805-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-22",
-    "link": "https://www.data.gv.at/datasets/1fce811e-0b13-4d28-86bb-2875cd14b7f3?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/Mjg2MjgzNGUtMDc0OS00YzZkLWI4ZjgtMzNjZGQ1MzY5NTE5LWIwMjIyNzA2LWQxZmMtNDFhNC04ODIwLWQyYjNiMmM0OTQ1OQ",
-    "dist": "SOS/DG (535805-2025)"
-   },
-   {
-    "id": "c74d0ade-58fb-41d2-8902-f3c5eda8d438",
-    "titel": "Förderzusage (824869-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/c74d0ade-58fb-41d2-8902-f3c5eda8d438?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NmY0MjhkZGQtM2VlNy00Njc1LWEzODMtYmM2NjYxOTdjNTdiLTljZWM2NTBhLTU0ZTktNGRhMC05ODYwLTM1YTQ3MTdmYzlhYw",
-    "dist": "HEAES/UGL/RB/LWG (824869-2025)"
-   },
-   {
-    "id": "c10ba59a-e8df-43e4-8f0a-5d67a52d30d0",
-    "titel": "Förderzusage (507260-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/c10ba59a-e8df-43e4-8f0a-5d67a52d30d0?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZWFhNDg3YTMtMmU1OC00ZTE3LThlMGYtMTNiMmY1MjNhM2E1LTM1MTlhNjc1LWZhNTctNDFkMC1hZDg0LTJlYjE1MjVkMDdlMg",
-    "dist": "ERH (507260-2025)"
-   },
-   {
-    "id": "e46fe84c-0a38-4a96-a8b0-9dd02d3bf109",
-    "titel": "Förderzusage (826793-2018)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungsverordnung 2008",
-    "datum": "2026-02-09",
-    "link": "https://www.data.gv.at/datasets/e46fe84c-0a38-4a96-a8b0-9dd02d3bf109?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NjU4OTFhNGQtYjhiOC00MmU5LWExODgtMmE3MDMxY2E3ZjEyLTVmNjM0MDg0LWYwMzMtNDcyYy04ZmI2LTgxN2ZkYTlkMDgxMQ",
-    "dist": "ERH (826793-2018)"
-   },
-   {
-    "id": "1ff23e1e-2962-49ae-bdd1-eb8a13b7b9e2",
-    "titel": "Förderzusage (741599-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/1ff23e1e-2962-49ae-bdd1-eb8a13b7b9e2?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NDExNTVlNjctYmQwMC00M2M1LWI3ZWYtMjk4YjcwNzg0Y2NhLTA3ZWUwMjA5LWE0NjktNGE5NC1iMDQ0LTA5OThjMDU1ZGMxMg",
-    "dist": "SOS (741599-2025)"
    },
    {
     "id": "56aa8228-8ac8-4d64-a01a-0da093238528",
@@ -10636,78 +10672,6 @@
     "dist": "TES/EBT (825888-2025)"
    },
    {
-    "id": "f92e170f-22be-43e6-8596-95857f795e5e",
-    "titel": "Förderzusage (855251-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/f92e170f-22be-43e6-8596-95857f795e5e?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NjJiZTJlODgtZDgwZi00ZjhlLWE4OTUtZWUwODVjMzQyY2IzLTlkOGFhMjMwLTIyOGQtNDQwMi1iZGM1LTY2MDA5MzZmYzI2Nw",
-    "dist": "SOS/FSTP (855251-2025)"
-   },
-   {
-    "id": "65341b00-0ea0-44a3-beed-85aa647e568d",
-    "titel": "Förderzusage (852758-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/65341b00-0ea0-44a3-beed-85aa647e568d?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ODJjMzllY2QtMGNhZC00NjRjLWI5YmQtYmUyYTMzM2EzNTk2LTI4MDcwY2RjLWFkMjgtNDNkNi04MmQ2LTJhOTU1YmU1YjUwMw",
-    "dist": "TES (852758-2025)"
-   },
-   {
-    "id": "10ada380-8c7d-46f9-8d4e-eb824f6fe6e9",
-    "titel": "Förderzusage (983266-2022)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungsverordnung 2008",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/10ada380-8c7d-46f9-8d4e-eb824f6fe6e9?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZDJiZDEwZjctYTllMS00MzcwLTg1M2ItNTg1YTc5NDQ2MWVhLWYyNDQ5YTUzLThhNjQtNDQ1NC1hZGFkLTIxY2UzZDE1MzQyNg",
-    "dist": "SOS/DG/STR/STP (983266-2022)"
-   },
-   {
-    "id": "6ebeaa1c-e04e-441a-a894-b56837d77d25",
-    "titel": "Förderzusage (873846-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/6ebeaa1c-e04e-441a-a894-b56837d77d25?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NjkxYTc4NGQtNzBhYy00NWIwLTlkNDItMDg3YWJjMDJmNDkyLTc5ZDM5ZjQ3LWVjNjQtNDNmMi1iNDI4LWM1YWJlOTljZTg3ZA",
-    "dist": "SOS (873846-2025)"
-   },
-   {
-    "id": "26e720c8-9acb-489c-a4aa-d11cfc239572",
-    "titel": "Förderzusage (1112415-2024)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/26e720c8-9acb-489c-a4aa-d11cfc239572?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NzhmMWU5MDYtZTFjYi00ZjAzLWFmZGYtOTg4MWMyNzkwOTQ0LWI3OTQ3Mjg0LTg4ZTgtNDc0MC05M2RjLThlY2E0Yzg4YTllMA",
-    "dist": "TES (1112415-2024)"
-   },
-   {
-    "id": "3020c664-2459-48ee-a077-ff9ca3a7c78e",
-    "titel": "Förderzusage (1027694-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/3020c664-2459-48ee-a077-ff9ca3a7c78e?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MjIzZTYzYmQtMjYxMi00YzU3LWIxN2EtNDQyNDA5MjU2MGZmLWFkYmUxOTU1LWY2OGQtNDAyYS04MzVmLTE4YzJlNzM2OGM0Ng",
-    "dist": "ERH (1027694-2025)"
-   },
-   {
-    "id": "1af5c02c-acb4-456d-a07d-48e6152d67ea",
-    "titel": "Förderzusage (1063476-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-15",
-    "link": "https://www.data.gv.at/datasets/1af5c02c-acb4-456d-a07d-48e6152d67ea?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NTkwMmI2NTMtOGRhZi00NjAzLWI4N2MtMGY0YjdmMTE3Mjc3LTBiZjgwZTNjLTU1MDktNDU1Mi05MDYyLWQ4ZDlmNjQ0Y2QzOQ",
-    "dist": "DGneu (1063476-2025)"
-   },
-   {
-    "id": "05126107-cfad-400a-9b36-dd332b90fac8",
-    "titel": "Förderzusage (1112197-2024)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/05126107-cfad-400a-9b36-dd332b90fac8?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NzcwM2UyZjItMjkyNy00ZWFhLTg0ZjMtYjE4ZDQ1OGRkMDgxLTBhZTI0ZTc3LTc0OTctNDQyZi1hNGI0LTM0MWY0ZmFmNDdjNg",
-    "dist": "TES (1112197-2024)"
-   },
-   {
     "id": "1636cf93-ca13-4b8d-a7c5-b211c5fdcc3e",
     "titel": "Förderzusage (1393600-2024)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
@@ -10733,60 +10697,6 @@
     "link": "https://www.data.gv.at/datasets/8d2538b6-ab4d-4951-81b7-bab7e5e7906c?locale=de",
     "share": "https://dms.wien.gv.at/share/ifg/ZWVhNWY1ZWItMzJiNy00NzUxLTg1MzEtYTZhODQzNTNlOTM1LTliYzRiYTk1LTYxZjctNDg3OC1iYTFhLWVlMGZkZjUzYThiYw",
     "dist": "TES (1013724-2024)"
-   },
-   {
-    "id": "fccdc77d-8e5c-4f72-a899-4239eb9e4a30",
-    "titel": "Förderzusage (1437485-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/fccdc77d-8e5c-4f72-a899-4239eb9e4a30?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NGZmNzFkYTctYTMyMS00MDFmLWE3NWYtMzdhMGRhMTRlZjUyLTM5ODU2NmJjLWM3YjktNGI4NS04MGYwLTVmNTgwMThlMzM2OA",
-    "dist": "EWK (1437485-2025)"
-   },
-   {
-    "id": "a14ceae9-5d8e-4031-a103-5920cf82789c",
-    "titel": "Förderzusage (1433658-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-22",
-    "link": "https://www.data.gv.at/datasets/a14ceae9-5d8e-4031-a103-5920cf82789c?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZGFjYzE4ZDktMjZhOC00Y2VmLWFlZGUtYzIyMWVjM2QzNTgwLWNkMDkxOGI1LWI0YTktNDQwMS1iNjhkLTU4YmQwYjY4NzdhNQ",
-    "dist": "TES (1433658-2025)"
-   },
-   {
-    "id": "1c242319-2b15-49cc-8b04-c80b1a4a9a0b",
-    "titel": "Förderzusage (1153184-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-02-06",
-    "link": "https://www.data.gv.at/datasets/1c242319-2b15-49cc-8b04-c80b1a4a9a0b?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/Y2I2YzgyOWItYzRjZi00ODkzLTllYjQtYWU5MTQwYzRhMDFlLTgzZjczMDBmLTY1ZjktNDhhOS1hN2EyLWVjYzJlYWJlMjkyMQ",
-    "dist": "TOS/STP/FSTP (1153184-2025)"
-   },
-   {
-    "id": "75a1d950-dd3f-472f-ade7-7b1b8273e73d",
-    "titel": "Förderzusage (1266620-2024)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/75a1d950-dd3f-472f-ade7-7b1b8273e73d?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MWMwYjg0YTEtMzU1Yy00NjQwLWFhNzAtNWI2ZjExYzY4M2I4LTg1Yjg1N2E2LWU3ZTItNDEyYS04ZWU5LTczNzk5NDk4Y2NlOA",
-    "dist": "TES (1266620-2024)"
-   },
-   {
-    "id": "aca78ced-0b7a-4cb4-8eeb-bbf6d37e5cf0",
-    "titel": "Förderzusage (1433682-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-22",
-    "link": "https://www.data.gv.at/datasets/aca78ced-0b7a-4cb4-8eeb-bbf6d37e5cf0?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NDc0N2ZmYjUtOWYwYy00YzhhLTliMGMtMDRlYmIzZWI0MzhjLThiMmFhYmVkLWNjOTAtNDdkYy05YzYyLWNlMWE4NjAyMWViZA",
-    "dist": "ERH (1433682-2025)"
-   },
-   {
-    "id": "ca06123d-4470-44d6-b843-bb21168381a5",
-    "titel": "Förderzusage (1116642-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-22",
-    "link": "https://www.data.gv.at/datasets/ca06123d-4470-44d6-b843-bb21168381a5?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NjQxYzkxYzEtOWIzOS00ZTk1LWEwNjUtOTAzZmE4NTkyNWRkLWE2NzRkYjYxLWIwN2ItNDQ2Yi05ZTAzLTAxMDkyMjNiOWI4Yg",
-    "dist": "SOS (1116642-2025)"
    },
    {
     "id": "484b77c7-7d2a-4bd5-aa09-c3e5165f13f6",
@@ -10816,31 +10726,94 @@
     "dist": "HEAES/UGL/RB/LWG (1072323-2024)"
    },
    {
-    "id": "ec4f5c67-b765-43c3-9a08-4a5708e16413",
-    "titel": "Förderzusage (1355102-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-02-06",
-    "link": "https://www.data.gv.at/datasets/ec4f5c67-b765-43c3-9a08-4a5708e16413?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/Y2VlYjNlYWYtNzVjYS00MTVhLWJjYjYtODE5Njc2NDZkZDU0LTJlMDFlYTdmLWNmMTAtNGIyOS1hYzE0LTcxNWI2MTY5MWIzZA",
-    "dist": "SOS (1355102-2025)"
-   },
-   {
-    "id": "9946e83e-c600-4664-85d4-3b3f2df026ef",
-    "titel": "Förderzusage (1155639-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-02-06",
-    "link": "https://www.data.gv.at/datasets/9946e83e-c600-4664-85d4-3b3f2df026ef?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/Yzg0YzNjZjgtYjJiMy00Zjk1LWI5ZTMtYThlZjE3NGE1NzQ1LTUyMjYwNDBlLTQ5YmYtNDJhNS1iOGFmLTZiMDllN2IwNGEyYg",
-    "dist": "TOS/STP/FSTP (1155639-2025)"
-   },
-   {
-    "id": "e819e8d0-900b-487e-ae91-56e823e3ff3b",
-    "titel": "Förderzusage (1186952-2024)",
+    "id": "a14ceae9-5d8e-4031-a103-5920cf82789c",
+    "titel": "Förderzusage (1433658-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-01-22",
-    "link": "https://www.data.gv.at/datasets/e819e8d0-900b-487e-ae91-56e823e3ff3b?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MTUzYjkzZmUtNzIyOS00NTE0LTk5ZmUtYzNmNDAzNjk4MTk0LTUyNTBkNWRjLWVlOGEtNDA4ZS1hOTQ2LTBiZTRkMjRmM2JjNw",
-    "dist": "SOS (1186952-2024)"
+    "link": "https://www.data.gv.at/datasets/a14ceae9-5d8e-4031-a103-5920cf82789c?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZGFjYzE4ZDktMjZhOC00Y2VmLWFlZGUtYzIyMWVjM2QzNTgwLWNkMDkxOGI1LWI0YTktNDQwMS1iNjhkLTU4YmQwYjY4NzdhNQ",
+    "dist": "TES (1433658-2025)"
+   },
+   {
+    "id": "ca06123d-4470-44d6-b843-bb21168381a5",
+    "titel": "Förderzusage (1116642-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-22",
+    "link": "https://www.data.gv.at/datasets/ca06123d-4470-44d6-b843-bb21168381a5?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NjQxYzkxYzEtOWIzOS00ZTk1LWEwNjUtOTAzZmE4NTkyNWRkLWE2NzRkYjYxLWIwN2ItNDQ2Yi05ZTAzLTAxMDkyMjNiOWI4Yg",
+    "dist": "SOS (1116642-2025)"
+   },
+   {
+    "id": "fccdc77d-8e5c-4f72-a899-4239eb9e4a30",
+    "titel": "Förderzusage (1437485-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/fccdc77d-8e5c-4f72-a899-4239eb9e4a30?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NGZmNzFkYTctYTMyMS00MDFmLWE3NWYtMzdhMGRhMTRlZjUyLTM5ODU2NmJjLWM3YjktNGI4NS04MGYwLTVmNTgwMThlMzM2OA",
+    "dist": "EWK (1437485-2025)"
+   },
+   {
+    "id": "3020c664-2459-48ee-a077-ff9ca3a7c78e",
+    "titel": "Förderzusage (1027694-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/3020c664-2459-48ee-a077-ff9ca3a7c78e?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MjIzZTYzYmQtMjYxMi00YzU3LWIxN2EtNDQyNDA5MjU2MGZmLWFkYmUxOTU1LWY2OGQtNDAyYS04MzVmLTE4YzJlNzM2OGM0Ng",
+    "dist": "ERH (1027694-2025)"
+   },
+   {
+    "id": "1c242319-2b15-49cc-8b04-c80b1a4a9a0b",
+    "titel": "Förderzusage (1153184-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-02-06",
+    "link": "https://www.data.gv.at/datasets/1c242319-2b15-49cc-8b04-c80b1a4a9a0b?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/Y2I2YzgyOWItYzRjZi00ODkzLTllYjQtYWU5MTQwYzRhMDFlLTgzZjczMDBmLTY1ZjktNDhhOS1hN2EyLWVjYzJlYWJlMjkyMQ",
+    "dist": "TOS/STP/FSTP (1153184-2025)"
+   },
+   {
+    "id": "75a1d950-dd3f-472f-ade7-7b1b8273e73d",
+    "titel": "Förderzusage (1266620-2024)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/75a1d950-dd3f-472f-ade7-7b1b8273e73d?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MWMwYjg0YTEtMzU1Yy00NjQwLWFhNzAtNWI2ZjExYzY4M2I4LTg1Yjg1N2E2LWU3ZTItNDEyYS04ZWU5LTczNzk5NDk4Y2NlOA",
+    "dist": "TES (1266620-2024)"
+   },
+   {
+    "id": "aca78ced-0b7a-4cb4-8eeb-bbf6d37e5cf0",
+    "titel": "Förderzusage (1433682-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-22",
+    "link": "https://www.data.gv.at/datasets/aca78ced-0b7a-4cb4-8eeb-bbf6d37e5cf0?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NDc0N2ZmYjUtOWYwYy00YzhhLTliMGMtMDRlYmIzZWI0MzhjLThiMmFhYmVkLWNjOTAtNDdkYy05YzYyLWNlMWE4NjAyMWViZA",
+    "dist": "ERH (1433682-2025)"
+   },
+   {
+    "id": "1af5c02c-acb4-456d-a07d-48e6152d67ea",
+    "titel": "Förderzusage (1063476-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-15",
+    "link": "https://www.data.gv.at/datasets/1af5c02c-acb4-456d-a07d-48e6152d67ea?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NTkwMmI2NTMtOGRhZi00NjAzLWI4N2MtMGY0YjdmMTE3Mjc3LTBiZjgwZTNjLTU1MDktNDU1Mi05MDYyLWQ4ZDlmNjQ0Y2QzOQ",
+    "dist": "DGneu (1063476-2025)"
+   },
+   {
+    "id": "05126107-cfad-400a-9b36-dd332b90fac8",
+    "titel": "Förderzusage (1112197-2024)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/05126107-cfad-400a-9b36-dd332b90fac8?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NzcwM2UyZjItMjkyNy00ZWFhLTg0ZjMtYjE4ZDQ1OGRkMDgxLTBhZTI0ZTc3LTc0OTctNDQyZi1hNGI0LTM0MWY0ZmFmNDdjNg",
+    "dist": "TES (1112197-2024)"
+   },
+   {
+    "id": "26e720c8-9acb-489c-a4aa-d11cfc239572",
+    "titel": "Förderzusage (1112415-2024)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/26e720c8-9acb-489c-a4aa-d11cfc239572?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NzhmMWU5MDYtZTFjYi00ZjAzLWFmZGYtOTg4MWMyNzkwOTQ0LWI3OTQ3Mjg0LTg4ZTgtNDc0MC05M2RjLThlY2E0Yzg4YTllMA",
+    "dist": "TES (1112415-2024)"
    },
    {
     "id": "e9525123-ddda-426d-9621-1fe33580998e",
@@ -10861,60 +10834,6 @@
     "dist": "TES (1171921-2024)"
    },
    {
-    "id": "d25d862a-e96d-474e-82c7-54a63ee1e562",
-    "titel": "Förderzusage (1241802-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-22",
-    "link": "https://www.data.gv.at/datasets/d25d862a-e96d-474e-82c7-54a63ee1e562?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/M2JmYmM4YmUtNTk2YS00MGY3LWJmNzktYjVmZGViYTE1Y2YyLWVhOTAxMTY3LTFmYmMtNGI1ZC1hMzk5LTRiOTcwZTE0NmMxNw",
-    "dist": "SOS (1241802-2025)"
-   },
-   {
-    "id": "1693729d-5884-4860-85bd-e08d8c16fc11",
-    "titel": "Förderzusage (1171994-2024)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/1693729d-5884-4860-85bd-e08d8c16fc11?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MTdlNDg3MDctZmE2ZC00MzE4LWJlOTMtODlhYzhiZDJkNmMzLTc0NGQ4ZjYwLTBhNTgtNDFlOC1iOTRiLTM5YzZlYTg1ZDA4ZQ",
-    "dist": "ERH (1171994-2024)"
-   },
-   {
-    "id": "80f11490-1854-4899-820c-497b75c665da",
-    "titel": "Förderzusage (1486552-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-15",
-    "link": "https://www.data.gv.at/datasets/80f11490-1854-4899-820c-497b75c665da?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NGMyYTgxODAtMWNmNS00MWUwLWFiM2QtZDA4ZWE3Y2U3NTYwLTBhMGRjZGFmLWVkOWQtNDk3ZC05ODdkLWEzMDk4Y2M0NzU4YQ",
-    "dist": "HEAES/UGL/RB/LWG (1486552-2025)"
-   },
-   {
-    "id": "0933e73c-52ce-4ee2-919b-59a9b11ac85d",
-    "titel": "Förderzusage (1433688-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/0933e73c-52ce-4ee2-919b-59a9b11ac85d?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MGU1MDgzYjUtZTdjNy00ODljLWI2MzktNjRlOWU5OThiNWIzLTAzZWEzNDViLWU2ZTEtNDBjMi04M2Q4LTE3YmUwNmQ5Yjc5Yg",
-    "dist": "GBS/BF (1433688-2025)"
-   },
-   {
-    "id": "9e9eb622-8b70-4bb1-924c-ed485a6d6eda",
-    "titel": "Förderzusage (1355194-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-02-06",
-    "link": "https://www.data.gv.at/datasets/9e9eb622-8b70-4bb1-924c-ed485a6d6eda?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/Mzc3YzZlNTEtMDkwYi00MGNkLTg1YzUtNjVjYmI2YWE5MjZhLTgzZjRjYzI4LWM0MzMtNDA5Ny1hZGI4LWVmN2E3NDRhY2I5OA",
-    "dist": "SOS (1355194-2025)"
-   },
-   {
-    "id": "ff611cda-285a-4269-8f00-ce50cb5522b6",
-    "titel": "Förderzusage (1005970-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-01-16",
-    "link": "https://www.data.gv.at/datasets/ff611cda-285a-4269-8f00-ce50cb5522b6?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZTFiM2NlODgtNTg3Ni00YjFhLWI4ZDctYjE3YzE3NTA4NGQ3LTU3Zjk1MzE5LTdjYzgtNDgxMi05NDEwLTZhOWFkYzNiYTU3Yg",
-    "dist": "TOS (1005970-2025)"
-   },
-   {
     "id": "fad2ef12-fa03-4c00-961f-00f51cbbb137",
     "titel": "Förderzusage (1022345-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
@@ -10933,13 +10852,22 @@
     "dist": "SOS/DG (2008953-2022)"
    },
    {
-    "id": "808dc4b0-2aef-4f8a-827c-a702ff8580fe",
-    "titel": "Förderzusage, Sockelsanierung (389565-2026)",
+    "id": "ec4f5c67-b765-43c3-9a08-4a5708e16413",
+    "titel": "Förderzusage (1355102-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-08-04",
-    "link": "https://www.data.gv.at/datasets/808dc4b0-2aef-4f8a-827c-a702ff8580fe?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NTEwYjdmODMtMzdiYy00NDExLTkwNDItOTFjNjQ2NDQyY2Q0LTU4ZWQ0NjFkLWRmMjItNGZiNC04M2NmLWMwYjA1ZDc0MmY1Yg",
-    "dist": "SOS/DG/FSTP (389565-2026)"
+    "datum": "2026-02-06",
+    "link": "https://www.data.gv.at/datasets/ec4f5c67-b765-43c3-9a08-4a5708e16413?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/Y2VlYjNlYWYtNzVjYS00MTVhLWJjYjYtODE5Njc2NDZkZDU0LTJlMDFlYTdmLWNmMTAtNGIyOS1hYzE0LTcxNWI2MTY5MWIzZA",
+    "dist": "SOS (1355102-2025)"
+   },
+   {
+    "id": "9946e83e-c600-4664-85d4-3b3f2df026ef",
+    "titel": "Förderzusage (1155639-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-02-06",
+    "link": "https://www.data.gv.at/datasets/9946e83e-c600-4664-85d4-3b3f2df026ef?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/Yzg0YzNjZjgtYjJiMy00Zjk1LWI5ZTMtYThlZjE3NGE1NzQ1LTUyMjYwNDBlLTQ5YmYtNDJhNS1iOGFmLTZiMDllN2IwNGEyYg",
+    "dist": "TOS/STP/FSTP (1155639-2025)"
    },
    {
     "id": "ae3fbc59-44ed-41e9-bf03-dc58e889fbdd",
@@ -10958,6 +10886,15 @@
     "link": "https://www.data.gv.at/datasets/f640f4e5-1dfe-4611-bdb1-c25a407f40c0?locale=de",
     "share": "https://dms.wien.gv.at/share/ifg/NWZmYTgwOGQtNzczNy00MTRiLTkyMWQtYzc0ODRlMWJlMmNhLWU0NmZjOWVlLTkwYTEtNDc5My05ZTk1LWYxMWRmODQ3ODZmMA",
     "dist": "SOS (627734-2026)"
+   },
+   {
+    "id": "808dc4b0-2aef-4f8a-827c-a702ff8580fe",
+    "titel": "Förderzusage, Sockelsanierung (389565-2026)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-08-04",
+    "link": "https://www.data.gv.at/datasets/808dc4b0-2aef-4f8a-827c-a702ff8580fe?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NTEwYjdmODMtMzdiYy00NDExLTkwNDItOTFjNjQ2NDQyY2Q0LTU4ZWQ0NjFkLWRmMjItNGZiNC04M2NmLWMwYjA1ZDc0MmY1Yg",
+    "dist": "SOS/DG/FSTP (389565-2026)"
    },
    {
     "id": "2ffd52a5-7026-4ead-b406-cc5f42886851",
@@ -11005,13 +10942,31 @@
     "dist": "SOS (632582-2026)"
    },
    {
-    "id": "6d249a58-d914-4c03-b8b7-4473d0d46c43",
-    "titel": "Förderzusage für Totalsanierung (809154-2025)",
+    "id": "efbe48b2-b424-4d36-8819-d4919f51a21f",
+    "titel": "Förderzusage für Heizungssanierung (82682-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-03",
-    "link": "https://www.data.gv.at/datasets/6d249a58-d914-4c03-b8b7-4473d0d46c43?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NGQ1NWVlNjYtNzc5MS00ZTYwLWJlZjEtM2RhOTFlNjAxYzc2LWE1YTczODZlLWI4NzMtNDBiZS1hOTI2LWYzOWUwZDZkZmVkZA",
-    "dist": "TOS/FSTP (809154-2025)"
+    "datum": "2026-10-21",
+    "link": "https://www.data.gv.at/datasets/efbe48b2-b424-4d36-8819-d4919f51a21f?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/N2ZjYzdhYjYtMmEyNi00OWIyLWIzMWYtNmE3MTI4Njk4MGNlLTQ2MTkyYjA1LTQ3ZWMtNDYyNC1iMDk5LTY4NTEyMzc4OWIzNg",
+    "dist": "HEAES/UGL/RB/LWG (82682-2025)"
+   },
+   {
+    "id": "c0675549-05da-490b-aaea-d25ac1b72899",
+    "titel": "Förderzusage für Erhaltungsarbeiten (677427-2026)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-10-21",
+    "link": "https://www.data.gv.at/datasets/c0675549-05da-490b-aaea-d25ac1b72899?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NjU2OTYwZTMtYjhkNy00ZTRjLTgyZDctMDkwNzcwMzc3MjlkLThmYmZhMTQ0LTdmZWMtNDU4Zi1iZmIyLTg5NTIzZDJiZThkNQ",
+    "dist": "ERH (677427-2026)"
+   },
+   {
+    "id": "e0c48cc3-3c7f-4aa0-8564-f1566c213475",
+    "titel": "Förderzusage für Sockelsanierung (282608-2026)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-10-21",
+    "link": "https://www.data.gv.at/datasets/e0c48cc3-3c7f-4aa0-8564-f1566c213475?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MTg5MDg1N2UtMDRhYy00NGFmLWIxZjAtZmZlYTFkZTYyODgxLWUxZjBjOTA5LWQxY2MtNDMwZS04OWQ4LTY1OTQyZmQ4Yzg3Zg",
+    "dist": "SOS (282608-2026)"
    },
    {
     "id": "a333f549-334c-47d8-9b74-ce5cf25e726f",
@@ -11041,13 +10996,13 @@
     "dist": "SOS (611288-2024)"
    },
    {
-    "id": "24ce07a5-2fa5-4eb2-bf2b-41bf642043cc",
-    "titel": "Förderzusage für Sockelsanierung (1450597-2025)",
+    "id": "391d302c-7662-4546-a085-53d72a000a41",
+    "titel": "Förderzusage für Heizungssanierung (882691-2026)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-02",
-    "link": "https://www.data.gv.at/datasets/24ce07a5-2fa5-4eb2-bf2b-41bf642043cc?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/N2M3OGRmZjYtMWI4MS00ZjVjLTkzZjgtNjJjZGExOWI4MzZjLTMyODM3YmRmLTUzM2EtNDU1Yy05ZGM5LTYxNmZiYzI0ZjJkOQ",
-    "dist": "SOS/FSTP (1450597-2025)"
+    "datum": "2026-10-21",
+    "link": "https://www.data.gv.at/datasets/391d302c-7662-4546-a085-53d72a000a41?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MGI5MzBlMWMtOWYyZi00NTQ4LWFiZjYtODZmOWM2YmNmMjA3LTE0ZDkzZmE3LWFjODQtNDlhNS1iZGY1LTk2ODZmODY5NWQ0NQ",
+    "dist": "HEAES/UGL/RB/LWG (882691-2026)"
    },
    {
     "id": "16f6069d-ef16-4dbd-bd32-5930e494b783",
@@ -11059,31 +11014,13 @@
     "dist": "SOS/DG/STR (1234040-2025)"
    },
    {
-    "id": "c9a4aedc-3b74-4adc-b174-6491da50834d",
-    "titel": "Förderzusage für Sockelsanierung (643879-2025)",
+    "id": "24ce07a5-2fa5-4eb2-bf2b-41bf642043cc",
+    "titel": "Förderzusage für Sockelsanierung (1450597-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-04-02",
-    "link": "https://www.data.gv.at/datasets/c9a4aedc-3b74-4adc-b174-6491da50834d?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/YzQ5MzVhYjAtZmYyZi00N2VmLWFiYWUtZDdiMmRmNGI0NTI4LTRiNGM3YTIyLTcxY2ItNDQ3Yy04YzYwLWIyODQ3ZGE4NzI2OQ",
-    "dist": "SOS (643879-2025)"
-   },
-   {
-    "id": "46f5fb6d-68de-4ab6-b325-d7b94243f252",
-    "titel": "Förderzusage für Sockelsanierung (1504596-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-03",
-    "link": "https://www.data.gv.at/datasets/46f5fb6d-68de-4ab6-b325-d7b94243f252?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZWViMjQxMWYtMTViMy00ODZhLTgwYWQtOTU1OTMxMzJmOTMxLTYxY2UzYzY4LWU3MTctNDJkMS05MTUyLThmZDVkODQwNzNkOQ",
-    "dist": "SOS (1504596-2025)"
-   },
-   {
-    "id": "6cc3f301-a118-4ff3-975d-1be0b51a015e",
-    "titel": "Förderzusage für Sockelsanierung (1626332-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-02",
-    "link": "https://www.data.gv.at/datasets/6cc3f301-a118-4ff3-975d-1be0b51a015e?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NDFiMjA1NDAtYjg1My00ZTM0LWFkMGEtNDRhYmQ2NzJhZTM2LTI1MTJkMTY1LTg3ODItNDNkYi1hMDg1LTczOGZhOGJlOGMyYQ",
-    "dist": "SOS/FSTP (1626332-2025)"
+    "link": "https://www.data.gv.at/datasets/24ce07a5-2fa5-4eb2-bf2b-41bf642043cc?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/N2M3OGRmZjYtMWI4MS00ZjVjLTkzZjgtNjJjZGExOWI4MzZjLTMyODM3YmRmLTUzM2EtNDU1Yy05ZGM5LTYxNmZiYzI0ZjJkOQ",
+    "dist": "SOS/FSTP (1450597-2025)"
    },
    {
     "id": "ad585564-318f-49ac-9af9-fee7a68b14be",
@@ -11095,13 +11032,31 @@
     "dist": "SOS (1348788-2025)"
    },
    {
-    "id": "a114ca42-a8fd-4361-aed8-5a8036bc6452",
-    "titel": "Förderzusage für Sockelsanierung (648490-2026)",
+    "id": "0baede8a-7c9c-444d-85e6-33a24c952163",
+    "titel": "Förderzusage für Sockelsanierung (1348857-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-07-02",
-    "link": "https://www.data.gv.at/datasets/a114ca42-a8fd-4361-aed8-5a8036bc6452?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/Yjc2MTVkMzItOTJjMy00MTBiLWIxMGItMWZkYTlkMGNlNzQxLTVjZDE4MTFiLWYwNGEtNGY4Yy05MGMzLTBmMGU4YjFhZmU0Mg",
-    "dist": "SOS/DG (648490-2026)"
+    "datum": "2026-04-03",
+    "link": "https://www.data.gv.at/datasets/0baede8a-7c9c-444d-85e6-33a24c952163?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZDQ3NTY1OWYtNTJjYi00Mzk1LWFiNDgtODZlMDE4YmIzM2VmLTRlYTQ5N2EzLWRiNzEtNDdlOS1hYjk0LTY2NjJkYmMxYTc1YQ",
+    "dist": "SOS (1348857-2025)"
+   },
+   {
+    "id": "3eba0ad3-8137-41a4-9194-26d7851128ed",
+    "titel": "Förderzusage für Erhaltungsarbeiten (1406316-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-10-21",
+    "link": "https://www.data.gv.at/datasets/3eba0ad3-8137-41a4-9194-26d7851128ed?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZGU5Zjk4ZjMtOWFlOS00NGI1LTg4YzMtNjNmYWI3NmNkYmJhLTg0N2NiODgxLWJhMjMtNDAxZi04NDVmLWUyMzIzZjZkOGQ4OA",
+    "dist": "ERH (1406316-2025)"
+   },
+   {
+    "id": "407559be-92c9-4923-b0ca-2f700ab22834",
+    "titel": "Förderzusage für Sockelsanierung (1333430-2024)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-04-02",
+    "link": "https://www.data.gv.at/datasets/407559be-92c9-4923-b0ca-2f700ab22834?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/YzRiZTU1MzYtOTA0Mi00OGY2LThiMDEtYzEzZThlOWUzYzUzLTVkMWVjZDhkLWU0MTktNGExOS1hNzAzLTEwNWFhYzY1MGEwOA",
+    "dist": "SOS/DG/FSTP (1333430-2024)"
    },
    {
     "id": "7e8d19d9-6dc4-4408-a5f2-a13b5163d881",
@@ -11140,31 +11095,40 @@
     "dist": "ZHA/FW (472006-2023)"
    },
    {
-    "id": "0baede8a-7c9c-444d-85e6-33a24c952163",
-    "titel": "Förderzusage für Sockelsanierung (1348857-2025)",
+    "id": "a114ca42-a8fd-4361-aed8-5a8036bc6452",
+    "titel": "Förderzusage für Sockelsanierung (648490-2026)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-03",
-    "link": "https://www.data.gv.at/datasets/0baede8a-7c9c-444d-85e6-33a24c952163?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZDQ3NTY1OWYtNTJjYi00Mzk1LWFiNDgtODZlMDE4YmIzM2VmLTRlYTQ5N2EzLWRiNzEtNDdlOS1hYjk0LTY2NjJkYmMxYTc1YQ",
-    "dist": "SOS (1348857-2025)"
+    "datum": "2026-07-02",
+    "link": "https://www.data.gv.at/datasets/a114ca42-a8fd-4361-aed8-5a8036bc6452?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/Yjc2MTVkMzItOTJjMy00MTBiLWIxMGItMWZkYTlkMGNlNzQxLTVjZDE4MTFiLWYwNGEtNGY4Yy05MGMzLTBmMGU4YjFhZmU0Mg",
+    "dist": "SOS/DG (648490-2026)"
    },
    {
-    "id": "3eba0ad3-8137-41a4-9194-26d7851128ed",
-    "titel": "Förderzusage für Erhaltungsarbeiten (1406316-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-10-21",
-    "link": "https://www.data.gv.at/datasets/3eba0ad3-8137-41a4-9194-26d7851128ed?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZGU5Zjk4ZjMtOWFlOS00NGI1LTg4YzMtNjNmYWI3NmNkYmJhLTg0N2NiODgxLWJhMjMtNDAxZi04NDVmLWUyMzIzZjZkOGQ4OA",
-    "dist": "ERH (1406316-2025)"
-   },
-   {
-    "id": "407559be-92c9-4923-b0ca-2f700ab22834",
-    "titel": "Förderzusage für Sockelsanierung (1333430-2024)",
+    "id": "c9a4aedc-3b74-4adc-b174-6491da50834d",
+    "titel": "Förderzusage für Sockelsanierung (643879-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-04-02",
-    "link": "https://www.data.gv.at/datasets/407559be-92c9-4923-b0ca-2f700ab22834?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/YzRiZTU1MzYtOTA0Mi00OGY2LThiMDEtYzEzZThlOWUzYzUzLTVkMWVjZDhkLWU0MTktNGExOS1hNzAzLTEwNWFhYzY1MGEwOA",
-    "dist": "SOS/DG/FSTP (1333430-2024)"
+    "link": "https://www.data.gv.at/datasets/c9a4aedc-3b74-4adc-b174-6491da50834d?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/YzQ5MzVhYjAtZmYyZi00N2VmLWFiYWUtZDdiMmRmNGI0NTI4LTRiNGM3YTIyLTcxY2ItNDQ3Yy04YzYwLWIyODQ3ZGE4NzI2OQ",
+    "dist": "SOS (643879-2025)"
+   },
+   {
+    "id": "46f5fb6d-68de-4ab6-b325-d7b94243f252",
+    "titel": "Förderzusage für Sockelsanierung (1504596-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-04-03",
+    "link": "https://www.data.gv.at/datasets/46f5fb6d-68de-4ab6-b325-d7b94243f252?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZWViMjQxMWYtMTViMy00ODZhLTgwYWQtOTU1OTMxMzJmOTMxLTYxY2UzYzY4LWU3MTctNDJkMS05MTUyLThmZDVkODQwNzNkOQ",
+    "dist": "SOS (1504596-2025)"
+   },
+   {
+    "id": "6cc3f301-a118-4ff3-975d-1be0b51a015e",
+    "titel": "Förderzusage für Sockelsanierung (1626332-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-04-02",
+    "link": "https://www.data.gv.at/datasets/6cc3f301-a118-4ff3-975d-1be0b51a015e?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NDFiMjA1NDAtYjg1My00ZTM0LWFkMGEtNDRhYmQ2NzJhZTM2LTI1MTJkMTY1LTg3ODItNDNkYi1hMDg1LTczOGZhOGJlOGMyYQ",
+    "dist": "SOS/FSTP (1626332-2025)"
    },
    {
     "id": "3617f6df-3a7d-4945-a128-932c4b88cf15",
@@ -11176,13 +11140,31 @@
     "dist": "DG (1080052-2026)"
    },
    {
-    "id": "0bdc85e2-7989-4f81-9467-f6bf6ce98c6c",
-    "titel": "Förderzusage für energetische Sanierung (775889-2026)",
+    "id": "1259cfe3-b749-4c07-b704-4d28b08b1730",
+    "titel": "Förderzusage für energetische Sanierung (1263502-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-11-06",
-    "link": "https://www.data.gv.at/datasets/0bdc85e2-7989-4f81-9467-f6bf6ce98c6c?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NWI0NWVjZDEtZGY2My00ODE4LWE4MzUtZjkxMDU4Yjg5ZTc3LWFmYmJiNTljLTRlNWItNDRjMC1hNjgyLWUxYjA2YmU2NWIwMQ",
-    "dist": "HEAES/UGL/RB/LWG (775889-2026)"
+    "link": "https://www.data.gv.at/datasets/1259cfe3-b749-4c07-b704-4d28b08b1730?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZWU0MzNiOGYtYzVmZC00NGQ1LWFjMTgtZWEwMjljYzUyNjM5LTk1MjQ2MjNlLTJjZWMtNGFhYy1hMWNiLWI4YzJhNDFhYjMwNg",
+    "dist": "HEAES/UGL/RB/LWG (1263502-2025)"
+   },
+   {
+    "id": "5caf870c-03b4-46f5-aa1b-489ddf2c1722",
+    "titel": "Förderzusage für energetische Sanierung (600291-2023)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-06-30",
+    "link": "https://www.data.gv.at/datasets/5caf870c-03b4-46f5-aa1b-489ddf2c1722?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MmY4MjI4YWEtNTA0Ny00Nzc4LTgwZDQtM2Q5N2ZjODc4ODBmLWU2ZTI2N2Q1LTc2NWEtNDRlMy1iNjhmLTE0ZGQ5MTIwY2EyOQ",
+    "dist": "HEAES/UGL/RB/LWG_inkl_18/2 (600291-2023)"
+   },
+   {
+    "id": "e47487e8-8cd8-4f54-88bf-ff64e535ebc4",
+    "titel": "Förderzusage für energetische Sanierung (1342416-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-11-06",
+    "link": "https://www.data.gv.at/datasets/e47487e8-8cd8-4f54-88bf-ff64e535ebc4?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/Y2RiMmU1MDktODgwNC00MzliLWIxM2QtMGJmMGFjMzZjNzY2LTBiYjZjYWEwLWE1MjEtNGY2NS04MjQxLWM0YjE4OWE1ZjI5MA",
+    "dist": "HEAES (1342416-2025)"
    },
    {
     "id": "49f95c71-18be-49cf-a217-f6b989722c5e",
@@ -11203,31 +11185,13 @@
     "dist": "HEAES (518373-2026)"
    },
    {
-    "id": "e47487e8-8cd8-4f54-88bf-ff64e535ebc4",
-    "titel": "Förderzusage für energetische Sanierung (1342416-2025)",
+    "id": "0bdc85e2-7989-4f81-9467-f6bf6ce98c6c",
+    "titel": "Förderzusage für energetische Sanierung (775889-2026)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-11-06",
-    "link": "https://www.data.gv.at/datasets/e47487e8-8cd8-4f54-88bf-ff64e535ebc4?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/Y2RiMmU1MDktODgwNC00MzliLWIxM2QtMGJmMGFjMzZjNzY2LTBiYjZjYWEwLWE1MjEtNGY2NS04MjQxLWM0YjE4OWE1ZjI5MA",
-    "dist": "HEAES (1342416-2025)"
-   },
-   {
-    "id": "5caf870c-03b4-46f5-aa1b-489ddf2c1722",
-    "titel": "Förderzusage für energetische Sanierung (600291-2023)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-06-30",
-    "link": "https://www.data.gv.at/datasets/5caf870c-03b4-46f5-aa1b-489ddf2c1722?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MmY4MjI4YWEtNTA0Ny00Nzc4LTgwZDQtM2Q5N2ZjODc4ODBmLWU2ZTI2N2Q1LTc2NWEtNDRlMy1iNjhmLTE0ZGQ5MTIwY2EyOQ",
-    "dist": "HEAES/UGL/RB/LWG_inkl_18/2 (600291-2023)"
-   },
-   {
-    "id": "1259cfe3-b749-4c07-b704-4d28b08b1730",
-    "titel": "Förderzusage für energetische Sanierung (1263502-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-11-06",
-    "link": "https://www.data.gv.at/datasets/1259cfe3-b749-4c07-b704-4d28b08b1730?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZWU0MzNiOGYtYzVmZC00NGQ1LWFjMTgtZWEwMjljYzUyNjM5LTk1MjQ2MjNlLTJjZWMtNGFhYy1hMWNiLWI4YzJhNDFhYjMwNg",
-    "dist": "HEAES/UGL/RB/LWG (1263502-2025)"
+    "link": "https://www.data.gv.at/datasets/0bdc85e2-7989-4f81-9467-f6bf6ce98c6c?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NWI0NWVjZDEtZGY2My00ODE4LWE4MzUtZjkxMDU4Yjg5ZTc3LWFmYmJiNTljLTRlNWItNDRjMC1hNjgyLWUxYjA2YmU2NWIwMQ",
+    "dist": "HEAES/UGL/RB/LWG (775889-2026)"
    },
    {
     "id": "a4391bdb-17d0-424c-9896-031c8f12e453",
@@ -11293,13 +11257,22 @@
     "dist": "HEAES/UGL/RB/LWG (957387-2025)"
    },
    {
-    "id": "251c2de6-37bf-421a-8aae-0e09dbdfb273",
-    "titel": "Förderzusage fürthermisch-energetische Sanierung (817673-2025)",
+    "id": "597755ea-2f31-4524-92b5-c88fae0ada8b",
+    "titel": "Förderzusage, thermisch-energetische Sanierung (1373304-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-03",
-    "link": "https://www.data.gv.at/datasets/251c2de6-37bf-421a-8aae-0e09dbdfb273?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MDY5YzM0ZmEtMWU5Yi00ZTI1LThmNzgtOWVjOTY0MzY5YjUwLWEzNDFmNGU3LTkzZmUtNDc0MC04MTBhLWI4MjUyZDQzYWYxZg",
-    "dist": "TES (817673-2025)"
+    "datum": "2026-08-05",
+    "link": "https://www.data.gv.at/datasets/597755ea-2f31-4524-92b5-c88fae0ada8b?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/M2Q4ZjdmYWItNDQ4ZC00MWRkLTk1NzgtZjNjYWY0ZDgwZDBkLTVjNmYxYTg5LTE1OTEtNDhkOC1iODAzLTQ0ZmY2YTYyZWJiMQ",
+    "dist": "TES (1373304-2025)"
+   },
+   {
+    "id": "7b33f860-d10d-412a-a896-8341f5880bf3",
+    "titel": "Förderzusage, thermisch-energetische Sanierungsmaßnahme (1344884-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-08-05",
+    "link": "https://www.data.gv.at/datasets/7b33f860-d10d-412a-a896-8341f5880bf3?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/N2Y2NGUzODEtNTZiYS00ZDZhLTlmYmMtOGU1Njc4OWNiMjNjLThjZWZjYmE1LTc2MTQtNDIzMi1hNTdjLTZlNTNjNmU4OGNlOA",
+    "dist": "TES (1344884-2025)"
    },
    {
     "id": "0026f874-ed1c-4fa1-bcae-e66411040b9c",
@@ -11309,6 +11282,15 @@
     "link": "https://www.data.gv.at/datasets/0026f874-ed1c-4fa1-bcae-e66411040b9c?locale=de",
     "share": "https://dms.wien.gv.at/share/ifg/ZDkyNDE4ZTUtNzA4Yi00NWNjLTg5NzktYTU5MWU5NjU1NDVhLTg2YjE0N2QzLWM5ODYtNDVjZC04OTM4LTMxNDM1ZTQ5ZjkzMA",
     "dist": "ERH (481363-2026)"
+   },
+   {
+    "id": "22ae5763-c48d-47b4-93d2-7f20f96aeabf",
+    "titel": "Förderzusage, thermisch-energetische Sanierungsmaßnahme (573866-2026)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-08-05",
+    "link": "https://www.data.gv.at/datasets/22ae5763-c48d-47b4-93d2-7f20f96aeabf?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZjI0NmViNGEtNDE2NS00NTk5LWI0YjktYjBhNTdhNDFkMzQzLWMwOWY0Mjg5LTViZTMtNDRjNy1iNmIyLWRkNDAwODBjZDJmYQ",
+    "dist": "TES (573866-2026)"
    },
    {
     "id": "5a3ec325-e533-47a2-97bb-8222c861f71e",
@@ -11329,31 +11311,13 @@
     "dist": "TES (481565-2026)"
    },
    {
-    "id": "22ae5763-c48d-47b4-93d2-7f20f96aeabf",
-    "titel": "Förderzusage, thermisch-energetische Sanierungsmaßnahme (573866-2026)",
+    "id": "251c2de6-37bf-421a-8aae-0e09dbdfb273",
+    "titel": "Förderzusage fürthermisch-energetische Sanierung (817673-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-08-05",
-    "link": "https://www.data.gv.at/datasets/22ae5763-c48d-47b4-93d2-7f20f96aeabf?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZjI0NmViNGEtNDE2NS00NTk5LWI0YjktYjBhNTdhNDFkMzQzLWMwOWY0Mjg5LTViZTMtNDRjNy1iNmIyLWRkNDAwODBjZDJmYQ",
-    "dist": "TES (573866-2026)"
-   },
-   {
-    "id": "597755ea-2f31-4524-92b5-c88fae0ada8b",
-    "titel": "Förderzusage, thermisch-energetische Sanierung (1373304-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-08-05",
-    "link": "https://www.data.gv.at/datasets/597755ea-2f31-4524-92b5-c88fae0ada8b?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/M2Q4ZjdmYWItNDQ4ZC00MWRkLTk1NzgtZjNjYWY0ZDgwZDBkLTVjNmYxYTg5LTE1OTEtNDhkOC1iODAzLTQ0ZmY2YTYyZWJiMQ",
-    "dist": "TES (1373304-2025)"
-   },
-   {
-    "id": "7b33f860-d10d-412a-a896-8341f5880bf3",
-    "titel": "Förderzusage, thermisch-energetische Sanierungsmaßnahme (1344884-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-08-05",
-    "link": "https://www.data.gv.at/datasets/7b33f860-d10d-412a-a896-8341f5880bf3?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/N2Y2NGUzODEtNTZiYS00ZDZhLTlmYmMtOGU1Njc4OWNiMjNjLThjZWZjYmE1LTc2MTQtNDIzMi1hNTdjLTZlNTNjNmU4OGNlOA",
-    "dist": "TES (1344884-2025)"
+    "datum": "2026-04-03",
+    "link": "https://www.data.gv.at/datasets/251c2de6-37bf-421a-8aae-0e09dbdfb273?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MDY5YzM0ZmEtMWU5Yi00ZTI1LThmNzgtOWVjOTY0MzY5YjUwLWEzNDFmNGU3LTkzZmUtNDc0MC04MTBhLWI4MjUyZDQzYWYxZg",
+    "dist": "TES (817673-2025)"
    },
    {
     "id": "cb5f0c0d-cb11-4b87-896d-a918ad3c2664",
@@ -11365,94 +11329,112 @@
     "dist": "DG (367443-2016)"
    },
    {
-    "id": "badfb13c-928a-44e0-8135-fb0f7727a9ae",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (634722-2026)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-07-02",
-    "link": "https://www.data.gv.at/datasets/badfb13c-928a-44e0-8135-fb0f7727a9ae?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/Yjg2ZTc0NDktNmVhMi00NTdlLTg4MjEtYzdjMzdiMDA0MTM1LWU1N2Q4OTcyLTUwMTYtNGM0ZC05OWMxLWM1NTg0YjI3NGVmYQ",
-    "dist": "TES (634722-2026)"
-   },
-   {
-    "id": "89923cb2-8ed4-4b27-b7d3-a040c407fd57",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (206771-2024)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-03",
-    "link": "https://www.data.gv.at/datasets/89923cb2-8ed4-4b27-b7d3-a040c407fd57?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZDA2ODRjNjgtMDVmYS00YjBhLThjN2YtODhhZTVmMDVhNmFlLTFhMmNmY2FlLWU2MzktNGZkMi1hZWNmLWExM2UwYjJjZGNmNw",
-    "dist": "TES (206771-2024)"
-   },
-   {
-    "id": "f6d82b9f-7b78-40ab-8ecb-7144fb964486",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (957389-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-10-21",
-    "link": "https://www.data.gv.at/datasets/f6d82b9f-7b78-40ab-8ecb-7144fb964486?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NTc2Zjk5ZTktNjhmOC00MjE1LWI4MjYtYmJkYWUyNDM4YjAyLTM3N2VhNGVmLTUxYjYtNDNjMi1iN2RlLWI1ZTA1OWM4YTFiNw",
-    "dist": "EWK (957389-2025)"
-   },
-   {
-    "id": "d4ab5b3c-4eb0-4a33-a692-7aa45094a28a",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (16482-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-02",
-    "link": "https://www.data.gv.at/datasets/d4ab5b3c-4eb0-4a33-a692-7aa45094a28a?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NDAxY2I0YzQtOWI1YS00ZWZhLTkwNWUtYTQ5NzEwNmFhNzk4LTI3NjE0NDc1LThmNWMtNGRhYi05MWE2LWY5YmRiZjE4MzRkYg",
-    "dist": "TES (16482-2025)"
-   },
-   {
-    "id": "dcf5b8c0-bc63-42f0-9c99-225d43616ba1",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (160032-2025)",
+    "id": "5a620bab-311e-4324-a102-d3acfb95dd7b",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (993309-2026)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-11-05",
-    "link": "https://www.data.gv.at/datasets/dcf5b8c0-bc63-42f0-9c99-225d43616ba1?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/N2UwMmY3NmYtMmZjYS00YjAwLTkyYTEtMWVjOGI4MGUwY2FkLWRlN2Q4M2I1LTZlYzYtNDdlZi05YjU5LTVlM2I0ZTU3YjRjYQ",
-    "dist": "TES (160032-2025)"
+    "link": "https://www.data.gv.at/datasets/5a620bab-311e-4324-a102-d3acfb95dd7b?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/OWFmYjcxODAtZjY0YS00N2FiLWJjOTQtZTVkMmMzZDU4ODRjLTY1MzI5OTg2LWUzZTEtNDY5YS04NWI5LWFkODRhNjNmMTBkMw",
+    "dist": "EWK (993309-2026)"
    },
    {
-    "id": "dcd30f86-f99e-4f12-9a09-3bf5cdb928b0",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (824203-2025)",
+    "id": "54b8f749-b87b-4559-96d6-e906cdc5ff84",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (993287-2026)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-11-05",
+    "link": "https://www.data.gv.at/datasets/54b8f749-b87b-4559-96d6-e906cdc5ff84?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/M2NkNjA2ODYtNTBiMC00OGMxLWE5ZjYtM2M1NDMyNjEwMmUwLTFkYzVhZTgzLWRmNTEtNGU2Ni05ZWU1LTk2NTM4MjY3YmM0Zg",
+    "dist": "TES (993287-2026)"
+   },
+   {
+    "id": "2d437a6a-5b09-46ad-a38e-084e23133cc3",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (817577-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-04-03",
-    "link": "https://www.data.gv.at/datasets/dcd30f86-f99e-4f12-9a09-3bf5cdb928b0?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MWViYzZiOTYtOTQwYy00MDQzLWJkNjMtYTZhYzUyMDIwODIyLTI3MWQzOGJjLTMyYjgtNDFiZi1iNzBkLWNhNjQwMjM2ZmFkMA",
-    "dist": "EWK (824203-2025)"
+    "link": "https://www.data.gv.at/datasets/2d437a6a-5b09-46ad-a38e-084e23133cc3?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZWM2MmUwZDAtYjNmNS00N2YyLTk5MWQtMjQyZjk3Yjc2ZTk4LWM3MGI4MzE0LTFmNGEtNGE0Yy04YWIzLWVlMWE2MjhlZDg1OA",
+    "dist": "ERH (817577-2025)"
    },
    {
-    "id": "d63736c7-cd69-468c-9a2d-edd2d18691d3",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (993293-2026)",
+    "id": "7c558142-64c4-447a-abc1-1e9b1bce9f64",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (728872-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-04-02",
+    "link": "https://www.data.gv.at/datasets/7c558142-64c4-447a-abc1-1e9b1bce9f64?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/YTA1NWNlNTktNmViZC00OGEwLTg4MjktY2E2NmMwOWIzMGViLTlmY2U5M2FlLWZlMmQtNDVkOS1hMGI5LWM0ZmRlN2VlMGFiZA",
+    "dist": "TES (728872-2025)"
+   },
+   {
+    "id": "0c0e8b3c-3bf5-4114-8b46-f184f7f26254",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (233559-2020)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungsverordnung 2008",
+    "datum": "2026-11-06",
+    "link": "https://www.data.gv.at/datasets/0c0e8b3c-3bf5-4114-8b46-f184f7f26254?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MDEzOGUwZWEtZTY4Mi00OTRhLThkMzctZWFjMGFlYjYwZDg2LWEwY2NmMzEwLTgzZGUtNDA4NS05ODFkLTAwYTI2Yjc3ZWRkMw",
+    "dist": "GBS/BF (233559-2020)"
+   },
+   {
+    "id": "df7acae0-4f9a-4b20-a899-7f85cc864e0e",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (160034-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-11-06",
-    "link": "https://www.data.gv.at/datasets/d63736c7-cd69-468c-9a2d-edd2d18691d3?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NThhMjI1MzktYTkyNi00MmY3LTljYjctY2U2NTBmNDJjNWU2LWQ1ZjAyZmVhLWI5YTItNGM3ZC05YmQxLTQyOTM1ZDU3YmFhOA",
-    "dist": "GBS/BF (993293-2026)"
+    "link": "https://www.data.gv.at/datasets/df7acae0-4f9a-4b20-a899-7f85cc864e0e?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NDJiOWY1ZDEtN2JhYy00MzA1LWEwMDktMDQwNmI5NTI0NDliLTg5N2Y1MjczLWM1NzQtNDVlMi05Zjc4LWJlMzQ4OTdkOTVmYw",
+    "dist": "HEAES/UGL/RB/LWG (160034-2025)"
    },
    {
-    "id": "b9efda5a-23b8-468a-bb57-e15e4822aebc",
-    "titel": "Förderzusage für die Errichtung eines Wohnheimes (1246397-2024)",
-    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
-    "datum": "2026-04-27",
-    "link": "https://www.data.gv.at/datasets/b9efda5a-23b8-468a-bb57-e15e4822aebc?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZWM1NmNkZmEtMzk3MC00OTM5LTg1YmEtNDY3NjZlYmI1NjAzLTRkZTNiOWQ0LTVjMzUtNGM0Yy04M2NhLTIxYTNkNGNmODUyYQ",
-    "dist": "10, Theodor-Sickel-Gasse 8 (1246397-2024)"
-   },
-   {
-    "id": "12c0edd3-f3d5-4fde-a8e3-bc36f34f9687",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (367935-2025)",
+    "id": "51893857-88fe-48a0-9dca-99baf45220fe",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (367939-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-04-09",
-    "link": "https://www.data.gv.at/datasets/12c0edd3-f3d5-4fde-a8e3-bc36f34f9687?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NWNlZTVhYWItNDc4YS00NTVjLWI1YmItMDJjZmViNjczM2VhLThiNWIwMzg2LWNiODktNDUwMy1iOTgxLWFkMDEyYTMxNTlhMA",
-    "dist": "TES/EBT (367935-2025)"
+    "link": "https://www.data.gv.at/datasets/51893857-88fe-48a0-9dca-99baf45220fe?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NmUxNDY4NWQtM2VkMS00OTE3LWFhZGQtZDUyOTQ0N2QyNGI4LTUxYWY1ZmY4LTEzOTItNDFmZC04NDc1LTFmNjlhY2UzMDRlMQ",
+    "dist": "ERH (367939-2025)"
    },
    {
-    "id": "11aadcad-1454-47ba-84fd-390575352c67",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (368087-2025)",
+    "id": "e6056f4f-58eb-4464-bdff-675a1810c8da",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (928106-2026)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-07-02",
-    "link": "https://www.data.gv.at/datasets/11aadcad-1454-47ba-84fd-390575352c67?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/YzgxMjQ0Y2ItMjY5OC00Nzc2LWEyYzktMGNkM2RhZGEzMDViLTI1M2E5OWVjLTk2MmItNDdkYy04NmQ1LWYwMGMzN2ZhZDg5Nw",
-    "dist": "ERH (368087-2025)"
+    "datum": "2026-11-05",
+    "link": "https://www.data.gv.at/datasets/e6056f4f-58eb-4464-bdff-675a1810c8da?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/OThjOWYyMTQtOGZiYS00YWVhLWEwNGYtMTYwMjQzNTU1MWUxLTkyNDQ1Nzg1LWIxNTItNDgwYi05ZDE5LTUxYzZiZmMyNjIzOA",
+    "dist": "TES (928106-2026)"
+   },
+   {
+    "id": "adce6390-15bd-4010-a874-fd85072ec53e",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (993303-2026)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-11-05",
+    "link": "https://www.data.gv.at/datasets/adce6390-15bd-4010-a874-fd85072ec53e?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/OWY5NWNmMzUtODMzYS00YjA3LTg1OWQtZWZkYjY0YjA5MGExLTU2NWY5OGE3LTQyZTYtNGU0Zi05ODY0LTU4ZTY1MWI0YzVjNA",
+    "dist": "ERH (993303-2026)"
+   },
+   {
+    "id": "bedd6bdd-d4de-48dc-ae09-81a6fdacb880",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (368096-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-06-30",
+    "link": "https://www.data.gv.at/datasets/bedd6bdd-d4de-48dc-ae09-81a6fdacb880?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NjNkYzMzYTItY2YzNi00MDk4LWEwYzgtMzA0MmEwZmVhZGQ2LWM3NDdmMDg4LWRhNDktNGEwZi05MjYwLWM5YjM2N2UyNTMxYg",
+    "dist": "EWK (368096-2025)"
+   },
+   {
+    "id": "640e18af-8f11-4adb-9f3d-fae50c022317",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (16502-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-04-02",
+    "link": "https://www.data.gv.at/datasets/640e18af-8f11-4adb-9f3d-fae50c022317?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZDIyZTU0NjAtZjczZi00MGRkLTliZjAtODkxMzU4YzkzODQ5LTdjYjViNDQxLTY0MzYtNGY0MS04YTQ1LWRmOTk0OTkyZWM1NA",
+    "dist": "ERH (16502-2025)"
+   },
+   {
+    "id": "284957e8-e2ad-4ca4-9540-30e2ff7a3b8e",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (481673-2026)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-06-30",
+    "link": "https://www.data.gv.at/datasets/284957e8-e2ad-4ca4-9540-30e2ff7a3b8e?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/Mjg5YmNiOTQtNWFkOC00MjI4LTk0ZjUtZTgyNjcxNTdiMzU4LTI4MGRlOTgyLTVmNzAtNDEzNC04MTMwLTg5ZWFlNmY3YWM4OQ",
+    "dist": "TES (481673-2026)"
    },
    {
     "id": "115e0d9e-ed37-4b7f-b9ee-0402b994d32e",
@@ -11482,211 +11464,85 @@
     "dist": "ERH (824198-2025)"
    },
    {
-    "id": "d0ee399f-20e5-4aaf-87d8-1155bf4696f0",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (824160-2025)",
+    "id": "d4ab5b3c-4eb0-4a33-a692-7aa45094a28a",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (16482-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-04-02",
+    "link": "https://www.data.gv.at/datasets/d4ab5b3c-4eb0-4a33-a692-7aa45094a28a?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NDAxY2I0YzQtOWI1YS00ZWZhLTkwNWUtYTQ5NzEwNmFhNzk4LTI3NjE0NDc1LThmNWMtNGRhYi05MWE2LWY5YmRiZjE4MzRkYg",
+    "dist": "TES (16482-2025)"
+   },
+   {
+    "id": "dcf5b8c0-bc63-42f0-9c99-225d43616ba1",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (160032-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-11-05",
+    "link": "https://www.data.gv.at/datasets/dcf5b8c0-bc63-42f0-9c99-225d43616ba1?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/N2UwMmY3NmYtMmZjYS00YjAwLTkyYTEtMWVjOGI4MGUwY2FkLWRlN2Q4M2I1LTZlYzYtNDdlZi05YjU5LTVlM2I0ZTU3YjRjYQ",
+    "dist": "TES (160032-2025)"
+   },
+   {
+    "id": "badfb13c-928a-44e0-8135-fb0f7727a9ae",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (634722-2026)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-07-02",
+    "link": "https://www.data.gv.at/datasets/badfb13c-928a-44e0-8135-fb0f7727a9ae?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/Yjg2ZTc0NDktNmVhMi00NTdlLTg4MjEtYzdjMzdiMDA0MTM1LWU1N2Q4OTcyLTUwMTYtNGM0ZC05OWMxLWM1NTg0YjI3NGVmYQ",
+    "dist": "TES (634722-2026)"
+   },
+   {
+    "id": "89923cb2-8ed4-4b27-b7d3-a040c407fd57",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (206771-2024)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-04-03",
-    "link": "https://www.data.gv.at/datasets/d0ee399f-20e5-4aaf-87d8-1155bf4696f0?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/N2M5MWFhODAtMTFhOC00NDVkLTllMmMtYTA2ZGU1ODc4ZTRjLTkxOGQyZWYzLWEwZWEtNDkxYi04MzVhLWE4MWYyZDk2OGFmOQ",
-    "dist": "TES (824160-2025)"
+    "link": "https://www.data.gv.at/datasets/89923cb2-8ed4-4b27-b7d3-a040c407fd57?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZDA2ODRjNjgtMDVmYS00YjBhLThjN2YtODhhZTVmMDVhNmFlLTFhMmNmY2FlLWU2MzktNGZkMi1hZWNmLWExM2UwYjJjZGNmNw",
+    "dist": "TES (206771-2024)"
    },
    {
-    "id": "b8d03a24-3ba3-424c-88fb-f26b3bf89dd1",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (382187-2026)",
+    "id": "f6d82b9f-7b78-40ab-8ecb-7144fb964486",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (957389-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-07-02",
-    "link": "https://www.data.gv.at/datasets/b8d03a24-3ba3-424c-88fb-f26b3bf89dd1?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/Y2ViMTcyZjgtMGQ3Ny00NDg2LTgyNTEtYTVmYmJkZjc5MWY4LTA4MzM5NWVhLWM2ZmYtNGRhZS1iZGQ0LWI1YTczNjkzNWIwZA",
-    "dist": "TES (382187-2026)"
+    "datum": "2026-10-21",
+    "link": "https://www.data.gv.at/datasets/f6d82b9f-7b78-40ab-8ecb-7144fb964486?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NTc2Zjk5ZTktNjhmOC00MjE1LWI4MjYtYmJkYWUyNDM4YjAyLTM3N2VhNGVmLTUxYjYtNDNjMi1iN2RlLWI1ZTA1OWM4YTFiNw",
+    "dist": "EWK (957389-2025)"
    },
    {
-    "id": "d1b9060e-5149-4c9c-9e3f-27b5961fd620",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (368092-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-06-30",
-    "link": "https://www.data.gv.at/datasets/d1b9060e-5149-4c9c-9e3f-27b5961fd620?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ODY1OTQxM2YtZDY5ZC00ZDQxLTgzYTEtMmM0OThmYjdkNmUxLWE5NjcxNDEyLWJkZTktNDg5YS1hM2U1LTAxMzliMDNmNDMzYw",
-    "dist": "AUF (368092-2025)"
+    "id": "b9efda5a-23b8-468a-bb57-e15e4822aebc",
+    "titel": "Förderzusage für die Errichtung eines Wohnheimes (1246397-2024)",
+    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
+    "datum": "2026-04-27",
+    "link": "https://www.data.gv.at/datasets/b9efda5a-23b8-468a-bb57-e15e4822aebc?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZWM1NmNkZmEtMzk3MC00OTM5LTg1YmEtNDY3NjZlYmI1NjAzLTRkZTNiOWQ0LTVjMzUtNGM0Yy04M2NhLTIxYTNkNGNmODUyYQ",
+    "dist": "10, Theodor-Sickel-Gasse 8 (1246397-2024)"
    },
    {
-    "id": "33d31f87-c0a7-4e37-8366-3d8c5adbae13",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (368085-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-07-02",
-    "link": "https://www.data.gv.at/datasets/33d31f87-c0a7-4e37-8366-3d8c5adbae13?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZWJmYjUxNzUtNjNiMy00M2NmLWE5NTItMDQ1YWJjYzA0NTI4LWY2NWZmMDM0LTc4MWQtNGZhYi05NzEzLTFjZDI0ZDZiZDZhZQ",
-    "dist": "TES (368085-2025)"
-   },
-   {
-    "id": "51893857-88fe-48a0-9dca-99baf45220fe",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (367939-2025)",
+    "id": "12c0edd3-f3d5-4fde-a8e3-bc36f34f9687",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (367935-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-04-09",
-    "link": "https://www.data.gv.at/datasets/51893857-88fe-48a0-9dca-99baf45220fe?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NmUxNDY4NWQtM2VkMS00OTE3LWFhZGQtZDUyOTQ0N2QyNGI4LTUxYWY1ZmY4LTEzOTItNDFmZC04NDc1LTFmNjlhY2UzMDRlMQ",
-    "dist": "ERH (367939-2025)"
+    "link": "https://www.data.gv.at/datasets/12c0edd3-f3d5-4fde-a8e3-bc36f34f9687?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NWNlZTVhYWItNDc4YS00NTVjLWI1YmItMDJjZmViNjczM2VhLThiNWIwMzg2LWNiODktNDUwMy1iOTgxLWFkMDEyYTMxNTlhMA",
+    "dist": "TES/EBT (367935-2025)"
    },
    {
-    "id": "5a620bab-311e-4324-a102-d3acfb95dd7b",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (993309-2026)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-11-05",
-    "link": "https://www.data.gv.at/datasets/5a620bab-311e-4324-a102-d3acfb95dd7b?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/OWFmYjcxODAtZjY0YS00N2FiLWJjOTQtZTVkMmMzZDU4ODRjLTY1MzI5OTg2LWUzZTEtNDY5YS04NWI5LWFkODRhNjNmMTBkMw",
-    "dist": "EWK (993309-2026)"
-   },
-   {
-    "id": "54b8f749-b87b-4559-96d6-e906cdc5ff84",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (993287-2026)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-11-05",
-    "link": "https://www.data.gv.at/datasets/54b8f749-b87b-4559-96d6-e906cdc5ff84?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/M2NkNjA2ODYtNTBiMC00OGMxLWE5ZjYtM2M1NDMyNjEwMmUwLTFkYzVhZTgzLWRmNTEtNGU2Ni05ZWU1LTk2NTM4MjY3YmM0Zg",
-    "dist": "TES (993287-2026)"
-   },
-   {
-    "id": "e6056f4f-58eb-4464-bdff-675a1810c8da",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (928106-2026)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-11-05",
-    "link": "https://www.data.gv.at/datasets/e6056f4f-58eb-4464-bdff-675a1810c8da?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/OThjOWYyMTQtOGZiYS00YWVhLWEwNGYtMTYwMjQzNTU1MWUxLTkyNDQ1Nzg1LWIxNTItNDgwYi05ZDE5LTUxYzZiZmMyNjIzOA",
-    "dist": "TES (928106-2026)"
-   },
-   {
-    "id": "284957e8-e2ad-4ca4-9540-30e2ff7a3b8e",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (481673-2026)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-06-30",
-    "link": "https://www.data.gv.at/datasets/284957e8-e2ad-4ca4-9540-30e2ff7a3b8e?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/Mjg5YmNiOTQtNWFkOC00MjI4LTk0ZjUtZTgyNjcxNTdiMzU4LTI4MGRlOTgyLTVmNzAtNDEzNC04MTMwLTg5ZWFlNmY3YWM4OQ",
-    "dist": "TES (481673-2026)"
-   },
-   {
-    "id": "7c558142-64c4-447a-abc1-1e9b1bce9f64",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (728872-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-02",
-    "link": "https://www.data.gv.at/datasets/7c558142-64c4-447a-abc1-1e9b1bce9f64?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/YTA1NWNlNTktNmViZC00OGEwLTg4MjktY2E2NmMwOWIzMGViLTlmY2U5M2FlLWZlMmQtNDVkOS1hMGI5LWM0ZmRlN2VlMGFiZA",
-    "dist": "TES (728872-2025)"
-   },
-   {
-    "id": "adce6390-15bd-4010-a874-fd85072ec53e",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (993303-2026)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-11-05",
-    "link": "https://www.data.gv.at/datasets/adce6390-15bd-4010-a874-fd85072ec53e?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/OWY5NWNmMzUtODMzYS00YjA3LTg1OWQtZWZkYjY0YjA5MGExLTU2NWY5OGE3LTQyZTYtNGU0Zi05ODY0LTU4ZTY1MWI0YzVjNA",
-    "dist": "ERH (993303-2026)"
-   },
-   {
-    "id": "bedd6bdd-d4de-48dc-ae09-81a6fdacb880",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (368096-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-06-30",
-    "link": "https://www.data.gv.at/datasets/bedd6bdd-d4de-48dc-ae09-81a6fdacb880?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NjNkYzMzYTItY2YzNi00MDk4LWEwYzgtMzA0MmEwZmVhZGQ2LWM3NDdmMDg4LWRhNDktNGEwZi05MjYwLWM5YjM2N2UyNTMxYg",
-    "dist": "EWK (368096-2025)"
-   },
-   {
-    "id": "0c0e8b3c-3bf5-4114-8b46-f184f7f26254",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (233559-2020)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungsverordnung 2008",
-    "datum": "2026-11-06",
-    "link": "https://www.data.gv.at/datasets/0c0e8b3c-3bf5-4114-8b46-f184f7f26254?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MDEzOGUwZWEtZTY4Mi00OTRhLThkMzctZWFjMGFlYjYwZDg2LWEwY2NmMzEwLTgzZGUtNDA4NS05ODFkLTAwYTI2Yjc3ZWRkMw",
-    "dist": "GBS/BF (233559-2020)"
-   },
-   {
-    "id": "df7acae0-4f9a-4b20-a899-7f85cc864e0e",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (160034-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-11-06",
-    "link": "https://www.data.gv.at/datasets/df7acae0-4f9a-4b20-a899-7f85cc864e0e?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NDJiOWY1ZDEtN2JhYy00MzA1LWEwMDktMDQwNmI5NTI0NDliLTg5N2Y1MjczLWM1NzQtNDVlMi05Zjc4LWJlMzQ4OTdkOTVmYw",
-    "dist": "HEAES/UGL/RB/LWG (160034-2025)"
-   },
-   {
-    "id": "2d437a6a-5b09-46ad-a38e-084e23133cc3",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (817577-2025)",
+    "id": "dcd30f86-f99e-4f12-9a09-3bf5cdb928b0",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (824203-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-04-03",
-    "link": "https://www.data.gv.at/datasets/2d437a6a-5b09-46ad-a38e-084e23133cc3?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZWM2MmUwZDAtYjNmNS00N2YyLTk5MWQtMjQyZjk3Yjc2ZTk4LWM3MGI4MzE0LTFmNGEtNGE0Yy04YWIzLWVlMWE2MjhlZDg1OA",
-    "dist": "ERH (817577-2025)"
+    "link": "https://www.data.gv.at/datasets/dcd30f86-f99e-4f12-9a09-3bf5cdb928b0?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MWViYzZiOTYtOTQwYy00MDQzLWJkNjMtYTZhYzUyMDIwODIyLTI3MWQzOGJjLTMyYjgtNDFiZi1iNzBkLWNhNjQwMjM2ZmFkMA",
+    "dist": "EWK (824203-2025)"
    },
    {
-    "id": "640e18af-8f11-4adb-9f3d-fae50c022317",
-    "titel": "Förderzusage für thermisch-energetische Sanierung (16502-2025)",
+    "id": "d63736c7-cd69-468c-9a2d-edd2d18691d3",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (993293-2026)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-02",
-    "link": "https://www.data.gv.at/datasets/640e18af-8f11-4adb-9f3d-fae50c022317?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZDIyZTU0NjAtZjczZi00MGRkLTliZjAtODkxMzU4YzkzODQ5LTdjYjViNDQxLTY0MzYtNGY0MS04YTQ1LWRmOTk0OTkyZWM1NA",
-    "dist": "ERH (16502-2025)"
-   },
-   {
-    "id": "e99a249f-3be4-4837-8fa7-3d682ea4af0d",
-    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (1449840-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverorndung 2024",
-    "datum": "2026-04-02",
-    "link": "https://www.data.gv.at/datasets/e99a249f-3be4-4837-8fa7-3d682ea4af0d?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ODUyNzA1ZTktMDFmZC00MmUyLTk3MTAtNDA3ZGMwMDgxZThjLTllNTc1ODU1LTE3NzgtNGEwNi05ZmMxLWIyMTQzZjQ1M2E4Zg",
-    "dist": "TES (1449840-2025)"
-   },
-   {
-    "id": "b7369fe5-4c6e-410b-8d40-545745cdcfee",
-    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (677434-2026)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-10-14",
-    "link": "https://www.data.gv.at/datasets/b7369fe5-4c6e-410b-8d40-545745cdcfee?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/M2VhMmZkNTItOTlhNi00OTNjLTk1M2YtMmQxNDYwZDZmMDNiLWU5Nzg0MDhmLTJiYzAtNDAyZi1hNTM0LThjMGVjNjhlNGZmOQ",
-    "dist": "EWK (677434-2026)"
-   },
-   {
-    "id": "42b3ef45-aef4-4622-9175-6159aec3d774",
-    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (1452627-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-10-21",
-    "link": "https://www.data.gv.at/datasets/42b3ef45-aef4-4622-9175-6159aec3d774?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NDUwMGQ0MTctYWFlMy00MDlhLWFkNzYtMGZjZmZhM2YzMzI4LWE5ZTkxYzA4LWRjYTktNGU1NC1iZWQ5LWRjMmZhZDA5NWMxNw",
-    "dist": "TES (1452627-2025)"
-   },
-   {
-    "id": "d859099e-1a50-42a8-93e7-2b303ed62cca",
-    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (1388283-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-10-21",
-    "link": "https://www.data.gv.at/datasets/d859099e-1a50-42a8-93e7-2b303ed62cca?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/OTkyYWQ5YjctYjIyYy00NDBkLTk1YzAtYjNlMmU1YTg4NGY3LWIyMjQ5NjA1LTZiNWUtNGJiYS05ODc4LWUwMjQ5YWMwMGI4Ng",
-    "dist": "TES (1388283-2025)"
-   },
-   {
-    "id": "4e9a65db-c451-4663-9f3e-811c059ac49e",
-    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (222899-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-02",
-    "link": "https://www.data.gv.at/datasets/4e9a65db-c451-4663-9f3e-811c059ac49e?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NzM2MTg1ODktMzNkOC00MjNmLTllNDktNjM5YzdiYTE2ZGFlLWY2YTRjMzRjLTI0ZmYtNGM0MC04OTgwLTFjNGY1M2Q2MDk1Zg",
-    "dist": "ERH (222899-2025)"
-   },
-   {
-    "id": "e230d00c-e5ea-48b4-8858-b7c99a992fff",
-    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (929616-2026)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-10-14",
-    "link": "https://www.data.gv.at/datasets/e230d00c-e5ea-48b4-8858-b7c99a992fff?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZjM4ZTUwMzUtYjQ5OC00NjhjLWI4YWYtZDc2ZDQwYjdhYWQxLTE3ZjcwYzFjLTc3ZTQtNGY2MC1hY2MwLTI1MDFmYjBhMDQ0ZQ",
-    "dist": "EWK (929616-2026)"
-   },
-   {
-    "id": "4af9d223-7bcc-4a10-b7f2-093ace82f846",
-    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (222869-2025)",
-    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-02",
-    "link": "https://www.data.gv.at/datasets/4af9d223-7bcc-4a10-b7f2-093ace82f846?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NzU0ZTJhODYtMTUwZC00NWU2LWE2NjMtMDI3YWM4NTJlNzZkLTdiMDg4YmI4LTc5YjktNGVlYi1hMWNiLWRiYzMzNWRjZGQ5MQ",
-    "dist": "TES (222869-2025)"
+    "datum": "2026-11-06",
+    "link": "https://www.data.gv.at/datasets/d63736c7-cd69-468c-9a2d-edd2d18691d3?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NThhMjI1MzktYTkyNi00MmY3LTljYjctY2U2NTBmNDJjNWU2LWQ1ZjAyZmVhLWI5YTItNGM3ZC05YmQxLTQyOTM1ZDU3YmFhOA",
+    "dist": "GBS/BF (993293-2026)"
    },
    {
     "id": "81bd405e-bfd8-4538-aa43-67b1ee91f6bd",
@@ -11743,13 +11599,40 @@
     "dist": "TES (1496243-2024)"
    },
    {
-    "id": "cb896385-5386-451e-a68c-7f27e72ff625",
-    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (1036436-2026)",
+    "id": "e99a249f-3be4-4837-8fa7-3d682ea4af0d",
+    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (1449840-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverorndung 2024",
+    "datum": "2026-04-02",
+    "link": "https://www.data.gv.at/datasets/e99a249f-3be4-4837-8fa7-3d682ea4af0d?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ODUyNzA1ZTktMDFmZC00MmUyLTk3MTAtNDA3ZGMwMDgxZThjLTllNTc1ODU1LTE3NzgtNGEwNi05ZmMxLWIyMTQzZjQ1M2E4Zg",
+    "dist": "TES (1449840-2025)"
+   },
+   {
+    "id": "b7369fe5-4c6e-410b-8d40-545745cdcfee",
+    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (677434-2026)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
     "datum": "2026-10-14",
-    "link": "https://www.data.gv.at/datasets/cb896385-5386-451e-a68c-7f27e72ff625?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZGJjNDJlODQtZmQzZi00OTEwLWExYjQtYmM4NDMxZDJkOTQ4LWFiYzdmZmU1LTk0MjctNDRlYi1hZTJjLWFkY2I4ZjFhNzk2Nw",
-    "dist": "TES (1036436-2026)"
+    "link": "https://www.data.gv.at/datasets/b7369fe5-4c6e-410b-8d40-545745cdcfee?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/M2VhMmZkNTItOTlhNi00OTNjLTk1M2YtMmQxNDYwZDZmMDNiLWU5Nzg0MDhmLTJiYzAtNDAyZi1hNTM0LThjMGVjNjhlNGZmOQ",
+    "dist": "EWK (677434-2026)"
+   },
+   {
+    "id": "e230d00c-e5ea-48b4-8858-b7c99a992fff",
+    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (929616-2026)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-10-14",
+    "link": "https://www.data.gv.at/datasets/e230d00c-e5ea-48b4-8858-b7c99a992fff?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZjM4ZTUwMzUtYjQ5OC00NjhjLWI4YWYtZDc2ZDQwYjdhYWQxLTE3ZjcwYzFjLTc3ZTQtNGY2MC1hY2MwLTI1MDFmYjBhMDQ0ZQ",
+    "dist": "EWK (929616-2026)"
+   },
+   {
+    "id": "4af9d223-7bcc-4a10-b7f2-093ace82f846",
+    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (222869-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-04-02",
+    "link": "https://www.data.gv.at/datasets/4af9d223-7bcc-4a10-b7f2-093ace82f846?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NzU0ZTJhODYtMTUwZC00NWU2LWE2NjMtMDI3YWM4NTJlNzZkLTdiMDg4YmI4LTc5YjktNGVlYi1hMWNiLWRiYzMzNWRjZGQ5MQ",
+    "dist": "TES (222869-2025)"
    },
    {
     "id": "67d0b982-2f48-427c-83ea-50e6a2efba54",
@@ -11768,6 +11651,24 @@
     "link": "https://www.data.gv.at/datasets/e7eaa382-b82e-4c2f-a968-f4eb7c95181d?locale=de",
     "share": "https://dms.wien.gv.at/share/ifg/NDgxNWVkYjEtMzg5MS00MDc0LWE2ZjItNjQwNGQ1ZWFhNjU1LTMzM2MyNzIyLWE0NjQtNGViYi1hN2NkLWEzMjk5N2FlOTE0Zg",
     "dist": "TES (730608-2025)"
+   },
+   {
+    "id": "d022cea9-8bf6-4a42-8a47-ddf0760175d9",
+    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (1449872-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-04-02",
+    "link": "https://www.data.gv.at/datasets/d022cea9-8bf6-4a42-8a47-ddf0760175d9?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/OTI3ZTU4ZTctODY4Yy00YTViLTllNzMtODFiYmIxZmU1OWUyLTNlNTZiMDg1LWY5NTMtNGMzNy1iMzIwLTJhNGEwMTQzYTM5Zg",
+    "dist": "HEAES (1449872-2025)"
+   },
+   {
+    "id": "4e9a65db-c451-4663-9f3e-811c059ac49e",
+    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (222899-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-04-02",
+    "link": "https://www.data.gv.at/datasets/4e9a65db-c451-4663-9f3e-811c059ac49e?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NzM2MTg1ODktMzNkOC00MjNmLTllNDktNjM5YzdiYTE2ZGFlLWY2YTRjMzRjLTI0ZmYtNGM0MC04OTgwLTFjNGY1M2Q2MDk1Zg",
+    "dist": "ERH (222899-2025)"
    },
    {
     "id": "3b3d2289-0306-4e1f-94e2-5fe72a2dec85",
@@ -11797,85 +11698,31 @@
     "dist": "TES (1076162-2026)"
    },
    {
-    "id": "d022cea9-8bf6-4a42-8a47-ddf0760175d9",
-    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (1449872-2025)",
+    "id": "cb896385-5386-451e-a68c-7f27e72ff625",
+    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (1036436-2026)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-02",
-    "link": "https://www.data.gv.at/datasets/d022cea9-8bf6-4a42-8a47-ddf0760175d9?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/OTI3ZTU4ZTctODY4Yy00YTViLTllNzMtODFiYmIxZmU1OWUyLTNlNTZiMDg1LWY5NTMtNGMzNy1iMzIwLTJhNGEwMTQzYTM5Zg",
-    "dist": "HEAES (1449872-2025)"
+    "datum": "2026-10-14",
+    "link": "https://www.data.gv.at/datasets/cb896385-5386-451e-a68c-7f27e72ff625?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZGJjNDJlODQtZmQzZi00OTEwLWExYjQtYmM4NDMxZDJkOTQ4LWFiYzdmZmU1LTk0MjctNDRlYi1hZTJjLWFkY2I4ZjFhNzk2Nw",
+    "dist": "TES (1036436-2026)"
    },
    {
-    "id": "781d0073-cd0b-4872-88d2-896ec5e68116",
-    "titel": "Förderzusage für die Errichtung einer Wohnhausanlage (1396862-2024)",
-    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
-    "datum": "2026-03-03",
-    "link": "https://www.data.gv.at/datasets/781d0073-cd0b-4872-88d2-896ec5e68116?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MDE5ZDgxMDUtNDljMC00YzBiLTgxYjktYzRkMjNjMGM2MjU5LTI5N2RlNzNkLTMxOTgtNDE5Zi1hYmQ5LTkzMzRmZTAyYTYxOA",
-    "dist": "10, Am Wienerfeld West (1396862-2024)"
-   },
-   {
-    "id": "f0249258-4814-49a0-a819-255b58f49125",
-    "titel": "Förderzusage für thermische Sanierung der Gebäudehülle (141577-2025)",
+    "id": "42b3ef45-aef4-4622-9175-6159aec3d774",
+    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (1452627-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-02",
-    "link": "https://www.data.gv.at/datasets/f0249258-4814-49a0-a819-255b58f49125?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/YTRlODg4YTUtNzY1Ni00MTVmLTk0OTQtMDFiMDI3YWE2ODUyLWEwNmU2ZjU2LWNlYTQtNDBiNS04YjNlLTZlZjcwNDliODk4Ng",
-    "dist": "TES (141577-2025)"
+    "datum": "2026-10-21",
+    "link": "https://www.data.gv.at/datasets/42b3ef45-aef4-4622-9175-6159aec3d774?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NDUwMGQ0MTctYWFlMy00MDlhLWFkNzYtMGZjZmZhM2YzMzI4LWE5ZTkxYzA4LWRjYTktNGU1NC1iZWQ5LWRjMmZhZDA5NWMxNw",
+    "dist": "TES (1452627-2025)"
    },
    {
-    "id": "a52d9e28-f9c2-45e6-9fde-779360bcf971",
-    "titel": "Förderzusage für die Errichtung einer Wohnhausanlage (1068690-2024)",
-    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
-    "datum": "2026-03-04",
-    "link": "https://www.data.gv.at/datasets/a52d9e28-f9c2-45e6-9fde-779360bcf971?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/YTZjNTk3OTAtNWZkZC00MDkyLTk1NjktZTlmOTA2ZWI5ZWJiLTI3NjhlNmFjLWIyMmUtNGY2ZS1iOTlkLWJkMTQxM2E5YjJjNQ",
-    "dist": "22, Am Rain Süd (1068690-2024)"
-   },
-   {
-    "id": "fb484d0d-cf8d-4f1b-84be-3bb03e4e6270",
-    "titel": "Förderzusage für die Errichtung einer Wohnhausanlage (566960-2023)",
-    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
-    "datum": "2026-09-30",
-    "link": "https://www.data.gv.at/datasets/fb484d0d-cf8d-4f1b-84be-3bb03e4e6270?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MWNlODVkOTAtOWVmMy00ODQ2LTkzNGQtZjNlYzE0ODgxZmY1LWY0NmZhNTNiLTFhMjctNDI3My05NjJiLTE2N2ZmNTEwZWY2YQ",
-    "dist": "23, Meischlgasse BAG 4, Bpl. 4C (566960-2023)"
-   },
-   {
-    "id": "5c0766e2-1d59-427c-9d94-c0023f4f4886",
-    "titel": "Förderzusage für die Errichtung einer Wohnhausanlage (1092565-2024)",
-    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
-    "datum": "2026-09-11",
-    "link": "https://www.data.gv.at/datasets/5c0766e2-1d59-427c-9d94-c0023f4f4886?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZDM3YWRlOTgtM2M5YS00ODdhLWIxZmYtNjE5ODE4OGZmODI5LWQxM2I5NDFkLWRkMGUtNDRlZS04MzBhLTMwOTlkZTcyYWE1MA",
-    "dist": "02, Nordbahnhof, BPl. 3D (1092565-2024)"
-   },
-   {
-    "id": "1994ffbb-db6e-49b8-874a-bb0651ed0e39",
-    "titel": "Förderzusage für die Errichtung einer Wohnhausanlage (671840-2024)",
-    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
-    "datum": "2026-10-01",
-    "link": "https://www.data.gv.at/datasets/1994ffbb-db6e-49b8-874a-bb0651ed0e39?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/YTFkNTBmYWItMjc1NS00MmIyLTgxZmItZGQ3MjhhMTEzZDY1LTdmZWFjYjhkLTQwNTMtNGI0Mi1iOTY3LTVkNzQ5NTlhMTJiZA",
-    "dist": "10, Kurbadstraße, BAG 6 (BPl. 6+7) (671840-2024)"
-   },
-   {
-    "id": "192afddc-7c41-48b5-b12b-56941f13d343",
-    "titel": "Förderzusage für die Errichtung einer Wohnhausanlage (1092569-2024)",
-    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
-    "datum": "2026-09-30",
-    "link": "https://www.data.gv.at/datasets/192afddc-7c41-48b5-b12b-56941f13d343?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MjhlNzhjOTAtZTA4NS00OWUzLTg3N2YtODU0MWRlNmY4YWZhLTc3OTBlZGQ1LTJmOTUtNDQyZC1hNjNlLTBiN2FhMTYyMWMxNg",
-    "dist": "02, Nordbahnhof, BPl. 3D (1092569-2024)"
-   },
-   {
-    "id": "4e19478c-e7b9-4001-a437-62116e02108c",
-    "titel": "Förderzusage für thermische Sanierung der Gebäudehülle (214968-2025)",
+    "id": "d859099e-1a50-42a8-93e7-2b303ed62cca",
+    "titel": "Förderzusage für thermisch-energetische Sanierungsmaßnahme (1388283-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-04-02",
-    "link": "https://www.data.gv.at/datasets/4e19478c-e7b9-4001-a437-62116e02108c?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NDJmY2Y0ZjktMmJiMi00MzEyLWI4NDgtOTZlOTdhOWMwYWJjLTRiZDMwMDYwLWExNWYtNDhiZS1iYWQ4LTdjMzNkNzg5MDUwMA",
-    "dist": "TES (214968-2025)"
+    "datum": "2026-10-21",
+    "link": "https://www.data.gv.at/datasets/d859099e-1a50-42a8-93e7-2b303ed62cca?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/OTkyYWQ5YjctYjIyYy00NDBkLTk1YzAtYjNlMmU1YTg4NGY3LWIyMjQ5NjA1LTZiNWUtNGJiYS05ODc4LWUwMjQ5YWMwMGI4Ng",
+    "dist": "TES (1388283-2025)"
    },
    {
     "id": "ad2761e0-9e4c-4e83-a5bf-078633b70bb1",
@@ -12112,6 +11959,78 @@
     "dist": "TES (741450-2026)"
    },
    {
+    "id": "f0249258-4814-49a0-a819-255b58f49125",
+    "titel": "Förderzusage für thermische Sanierung der Gebäudehülle (141577-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-04-02",
+    "link": "https://www.data.gv.at/datasets/f0249258-4814-49a0-a819-255b58f49125?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/YTRlODg4YTUtNzY1Ni00MTVmLTk0OTQtMDFiMDI3YWE2ODUyLWEwNmU2ZjU2LWNlYTQtNDBiNS04YjNlLTZlZjcwNDliODk4Ng",
+    "dist": "TES (141577-2025)"
+   },
+   {
+    "id": "a52d9e28-f9c2-45e6-9fde-779360bcf971",
+    "titel": "Förderzusage für die Errichtung einer Wohnhausanlage (1068690-2024)",
+    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
+    "datum": "2026-03-04",
+    "link": "https://www.data.gv.at/datasets/a52d9e28-f9c2-45e6-9fde-779360bcf971?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/YTZjNTk3OTAtNWZkZC00MDkyLTk1NjktZTlmOTA2ZWI5ZWJiLTI3NjhlNmFjLWIyMmUtNGY2ZS1iOTlkLWJkMTQxM2E5YjJjNQ",
+    "dist": "22, Am Rain Süd (1068690-2024)"
+   },
+   {
+    "id": "fb484d0d-cf8d-4f1b-84be-3bb03e4e6270",
+    "titel": "Förderzusage für die Errichtung einer Wohnhausanlage (566960-2023)",
+    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
+    "datum": "2026-09-30",
+    "link": "https://www.data.gv.at/datasets/fb484d0d-cf8d-4f1b-84be-3bb03e4e6270?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MWNlODVkOTAtOWVmMy00ODQ2LTkzNGQtZjNlYzE0ODgxZmY1LWY0NmZhNTNiLTFhMjctNDI3My05NjJiLTE2N2ZmNTEwZWY2YQ",
+    "dist": "23, Meischlgasse BAG 4, Bpl. 4C (566960-2023)"
+   },
+   {
+    "id": "781d0073-cd0b-4872-88d2-896ec5e68116",
+    "titel": "Förderzusage für die Errichtung einer Wohnhausanlage (1396862-2024)",
+    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
+    "datum": "2026-03-03",
+    "link": "https://www.data.gv.at/datasets/781d0073-cd0b-4872-88d2-896ec5e68116?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MDE5ZDgxMDUtNDljMC00YzBiLTgxYjktYzRkMjNjMGM2MjU5LTI5N2RlNzNkLTMxOTgtNDE5Zi1hYmQ5LTkzMzRmZTAyYTYxOA",
+    "dist": "10, Am Wienerfeld West (1396862-2024)"
+   },
+   {
+    "id": "1994ffbb-db6e-49b8-874a-bb0651ed0e39",
+    "titel": "Förderzusage für die Errichtung einer Wohnhausanlage (671840-2024)",
+    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
+    "datum": "2026-10-01",
+    "link": "https://www.data.gv.at/datasets/1994ffbb-db6e-49b8-874a-bb0651ed0e39?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/YTFkNTBmYWItMjc1NS00MmIyLTgxZmItZGQ3MjhhMTEzZDY1LTdmZWFjYjhkLTQwNTMtNGI0Mi1iOTY3LTVkNzQ5NTlhMTJiZA",
+    "dist": "10, Kurbadstraße, BAG 6 (BPl. 6+7) (671840-2024)"
+   },
+   {
+    "id": "4e19478c-e7b9-4001-a437-62116e02108c",
+    "titel": "Förderzusage für thermische Sanierung der Gebäudehülle (214968-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-04-02",
+    "link": "https://www.data.gv.at/datasets/4e19478c-e7b9-4001-a437-62116e02108c?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NDJmY2Y0ZjktMmJiMi00MzEyLWI4NDgtOTZlOTdhOWMwYWJjLTRiZDMwMDYwLWExNWYtNDhiZS1iYWQ4LTdjMzNkNzg5MDUwMA",
+    "dist": "TES (214968-2025)"
+   },
+   {
+    "id": "192afddc-7c41-48b5-b12b-56941f13d343",
+    "titel": "Förderzusage für die Errichtung einer Wohnhausanlage (1092569-2024)",
+    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
+    "datum": "2026-09-30",
+    "link": "https://www.data.gv.at/datasets/192afddc-7c41-48b5-b12b-56941f13d343?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MjhlNzhjOTAtZTA4NS00OWUzLTg3N2YtODU0MWRlNmY4YWZhLTc3OTBlZGQ1LTJmOTUtNDQyZC1hNjNlLTBiN2FhMTYyMWMxNg",
+    "dist": "02, Nordbahnhof, BPl. 3D (1092569-2024)"
+   },
+   {
+    "id": "5c0766e2-1d59-427c-9d94-c0023f4f4886",
+    "titel": "Förderzusage für die Errichtung einer Wohnhausanlage (1092565-2024)",
+    "beschreibung": "Gewährung einer Förderung gemäß Neubauverordnung 2007",
+    "datum": "2026-09-11",
+    "link": "https://www.data.gv.at/datasets/5c0766e2-1d59-427c-9d94-c0023f4f4886?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZDM3YWRlOTgtM2M5YS00ODdhLWIxZmYtNjE5ODE4OGZmODI5LWQxM2I5NDFkLWRkMGUtNDRlZS04MzBhLTMwOTlkZTcyYWE1MA",
+    "dist": "02, Nordbahnhof, BPl. 3D (1092565-2024)"
+   },
+   {
     "id": "1cd5c752-054c-45fb-ab7b-a9d62add56c3",
     "titel": "Förderzusage für energetische Sanierung der Gebäudetechnik (93954-2026)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
@@ -12148,40 +12067,121 @@
     "dist": "10, Kurbadstraße, BAG 5 (671832-2024)"
    },
    {
-    "id": "391d302c-7662-4546-a085-53d72a000a41",
-    "titel": "Förderzusage für Heizungssanierung (882691-2026)",
+    "id": "e819e8d0-900b-487e-ae91-56e823e3ff3b",
+    "titel": "Förderzusage (1186952-2024)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-10-21",
-    "link": "https://www.data.gv.at/datasets/391d302c-7662-4546-a085-53d72a000a41?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MGI5MzBlMWMtOWYyZi00NTQ4LWFiZjYtODZmOWM2YmNmMjA3LTE0ZDkzZmE3LWFjODQtNDlhNS1iZGY1LTk2ODZmODY5NWQ0NQ",
-    "dist": "HEAES/UGL/RB/LWG (882691-2026)"
+    "datum": "2026-01-22",
+    "link": "https://www.data.gv.at/datasets/e819e8d0-900b-487e-ae91-56e823e3ff3b?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MTUzYjkzZmUtNzIyOS00NTE0LTk5ZmUtYzNmNDAzNjk4MTk0LTUyNTBkNWRjLWVlOGEtNDA4ZS1hOTQ2LTBiZTRkMjRmM2JjNw",
+    "dist": "SOS (1186952-2024)"
    },
    {
-    "id": "efbe48b2-b424-4d36-8819-d4919f51a21f",
-    "titel": "Förderzusage für Heizungssanierung (82682-2025)",
+    "id": "d25d862a-e96d-474e-82c7-54a63ee1e562",
+    "titel": "Förderzusage (1241802-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-10-21",
-    "link": "https://www.data.gv.at/datasets/efbe48b2-b424-4d36-8819-d4919f51a21f?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/N2ZjYzdhYjYtMmEyNi00OWIyLWIzMWYtNmE3MTI4Njk4MGNlLTQ2MTkyYjA1LTQ3ZWMtNDYyNC1iMDk5LTY4NTEyMzc4OWIzNg",
-    "dist": "HEAES/UGL/RB/LWG (82682-2025)"
+    "datum": "2026-01-22",
+    "link": "https://www.data.gv.at/datasets/d25d862a-e96d-474e-82c7-54a63ee1e562?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/M2JmYmM4YmUtNTk2YS00MGY3LWJmNzktYjVmZGViYTE1Y2YyLWVhOTAxMTY3LTFmYmMtNGI1ZC1hMzk5LTRiOTcwZTE0NmMxNw",
+    "dist": "SOS (1241802-2025)"
    },
    {
-    "id": "c0675549-05da-490b-aaea-d25ac1b72899",
-    "titel": "Förderzusage für Erhaltungsarbeiten (677427-2026)",
+    "id": "1693729d-5884-4860-85bd-e08d8c16fc11",
+    "titel": "Förderzusage (1171994-2024)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-10-21",
-    "link": "https://www.data.gv.at/datasets/c0675549-05da-490b-aaea-d25ac1b72899?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/NjU2OTYwZTMtYjhkNy00ZTRjLTgyZDctMDkwNzcwMzc3MjlkLThmYmZhMTQ0LTdmZWMtNDU4Zi1iZmIyLTg5NTIzZDJiZThkNQ",
-    "dist": "ERH (677427-2026)"
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/1693729d-5884-4860-85bd-e08d8c16fc11?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MTdlNDg3MDctZmE2ZC00MzE4LWJlOTMtODlhYzhiZDJkNmMzLTc0NGQ4ZjYwLTBhNTgtNDFlOC1iOTRiLTM5YzZlYTg1ZDA4ZQ",
+    "dist": "ERH (1171994-2024)"
    },
    {
-    "id": "e0c48cc3-3c7f-4aa0-8564-f1566c213475",
-    "titel": "Förderzusage für Sockelsanierung (282608-2026)",
+    "id": "80f11490-1854-4899-820c-497b75c665da",
+    "titel": "Förderzusage (1486552-2025)",
     "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
-    "datum": "2026-10-21",
-    "link": "https://www.data.gv.at/datasets/e0c48cc3-3c7f-4aa0-8564-f1566c213475?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MTg5MDg1N2UtMDRhYy00NGFmLWIxZjAtZmZlYTFkZTYyODgxLWUxZjBjOTA5LWQxY2MtNDMwZS04OWQ4LTY1OTQyZmQ4Yzg3Zg",
-    "dist": "SOS (282608-2026)"
+    "datum": "2026-01-15",
+    "link": "https://www.data.gv.at/datasets/80f11490-1854-4899-820c-497b75c665da?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NGMyYTgxODAtMWNmNS00MWUwLWFiM2QtZDA4ZWE3Y2U3NTYwLTBhMGRjZGFmLWVkOWQtNDk3ZC05ODdkLWEzMDk4Y2M0NzU4YQ",
+    "dist": "HEAES/UGL/RB/LWG (1486552-2025)"
+   },
+   {
+    "id": "0933e73c-52ce-4ee2-919b-59a9b11ac85d",
+    "titel": "Förderzusage (1433688-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/0933e73c-52ce-4ee2-919b-59a9b11ac85d?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MGU1MDgzYjUtZTdjNy00ODljLWI2MzktNjRlOWU5OThiNWIzLTAzZWEzNDViLWU2ZTEtNDBjMi04M2Q4LTE3YmUwNmQ5Yjc5Yg",
+    "dist": "GBS/BF (1433688-2025)"
+   },
+   {
+    "id": "9e9eb622-8b70-4bb1-924c-ed485a6d6eda",
+    "titel": "Förderzusage (1355194-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-02-06",
+    "link": "https://www.data.gv.at/datasets/9e9eb622-8b70-4bb1-924c-ed485a6d6eda?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/Mzc3YzZlNTEtMDkwYi00MGNkLTg1YzUtNjVjYmI2YWE5MjZhLTgzZjRjYzI4LWM0MzMtNDA5Ny1hZGI4LWVmN2E3NDRhY2I5OA",
+    "dist": "SOS (1355194-2025)"
+   },
+   {
+    "id": "ff611cda-285a-4269-8f00-ce50cb5522b6",
+    "titel": "Förderzusage (1005970-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-01-16",
+    "link": "https://www.data.gv.at/datasets/ff611cda-285a-4269-8f00-ce50cb5522b6?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZTFiM2NlODgtNTg3Ni00YjFhLWI4ZDctYjE3YzE3NTA4NGQ3LTU3Zjk1MzE5LTdjYzgtNDgxMi05NDEwLTZhOWFkYzNiYTU3Yg",
+    "dist": "TOS (1005970-2025)"
+   },
+   {
+    "id": "6d249a58-d914-4c03-b8b7-4473d0d46c43",
+    "titel": "Förderzusage für Totalsanierung (809154-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-04-03",
+    "link": "https://www.data.gv.at/datasets/6d249a58-d914-4c03-b8b7-4473d0d46c43?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/NGQ1NWVlNjYtNzc5MS00ZTYwLWJlZjEtM2RhOTFlNjAxYzc2LWE1YTczODZlLWI4NzMtNDBiZS1hOTI2LWYzOWUwZDZkZmVkZA",
+    "dist": "TOS/FSTP (809154-2025)"
+   },
+   {
+    "id": "d0ee399f-20e5-4aaf-87d8-1155bf4696f0",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (824160-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-04-03",
+    "link": "https://www.data.gv.at/datasets/d0ee399f-20e5-4aaf-87d8-1155bf4696f0?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/N2M5MWFhODAtMTFhOC00NDVkLTllMmMtYTA2ZGU1ODc4ZTRjLTkxOGQyZWYzLWEwZWEtNDkxYi04MzVhLWE4MWYyZDk2OGFmOQ",
+    "dist": "TES (824160-2025)"
+   },
+   {
+    "id": "b8d03a24-3ba3-424c-88fb-f26b3bf89dd1",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (382187-2026)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-07-02",
+    "link": "https://www.data.gv.at/datasets/b8d03a24-3ba3-424c-88fb-f26b3bf89dd1?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/Y2ViMTcyZjgtMGQ3Ny00NDg2LTgyNTEtYTVmYmJkZjc5MWY4LTA4MzM5NWVhLWM2ZmYtNGRhZS1iZGQ0LWI1YTczNjkzNWIwZA",
+    "dist": "TES (382187-2026)"
+   },
+   {
+    "id": "d1b9060e-5149-4c9c-9e3f-27b5961fd620",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (368092-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-06-30",
+    "link": "https://www.data.gv.at/datasets/d1b9060e-5149-4c9c-9e3f-27b5961fd620?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ODY1OTQxM2YtZDY5ZC00ZDQxLTgzYTEtMmM0OThmYjdkNmUxLWE5NjcxNDEyLWJkZTktNDg5YS1hM2U1LTAxMzliMDNmNDMzYw",
+    "dist": "AUF (368092-2025)"
+   },
+   {
+    "id": "33d31f87-c0a7-4e37-8366-3d8c5adbae13",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (368085-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-07-02",
+    "link": "https://www.data.gv.at/datasets/33d31f87-c0a7-4e37-8366-3d8c5adbae13?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZWJmYjUxNzUtNjNiMy00M2NmLWE5NTItMDQ1YWJjYzA0NTI4LWY2NWZmMDM0LTc4MWQtNGZhYi05NzEzLTFjZDI0ZDZiZDZhZQ",
+    "dist": "TES (368085-2025)"
+   },
+   {
+    "id": "11aadcad-1454-47ba-84fd-390575352c67",
+    "titel": "Förderzusage für thermisch-energetische Sanierung (368087-2025)",
+    "beschreibung": "Gewährung einer Förderung gemäß Sanierungs- und Dekarbonisierungsverordnung 2024",
+    "datum": "2026-07-02",
+    "link": "https://www.data.gv.at/datasets/11aadcad-1454-47ba-84fd-390575352c67?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/YzgxMjQ0Y2ItMjY5OC00Nzc2LWEyYzktMGNkM2RhZGEzMDViLTI1M2E5OWVjLTk2MmItNDdkYy04NmQ1LWYwMGMzN2ZhZDg5Nw",
+    "dist": "ERH (368087-2025)"
    }
   ],
   "wgg": [
@@ -12661,16 +12661,6 @@
     "traeger": "wiener-wohnen"
    },
    {
-    "id": "2925ae61-b6e6-47ac-9594-42f2b8981600",
-    "titel": "Hilfe bei Mietzinsrückstand, Stadt Wien - Wiener Wohnen (1170264-2025)",
-    "beschreibung": "Anlaufstellen bei Mietschulden",
-    "datum": "2025-12-09",
-    "link": "https://www.data.gv.at/datasets/2925ae61-b6e6-47ac-9594-42f2b8981600?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZGFiZDQ3MzQtOTdhOC00M2I3LTgzMzMtNTY3MzQyYzgyMDJmLTQ1ODAwMDhlLWY5YjQtNDdiNi04OTI2LWQ1YmExN2M4MmUzNQ",
-    "dist": "1170264-2025",
-    "traeger": "wiener-wohnen"
-   },
-   {
     "id": "cd5373a4-d35d-4c2a-924e-567f25c99775",
     "titel": "Umgang mit Tauben, Stadt Wien - Wiener Wohnen (1169966-2025)",
     "beschreibung": "Tipps im Umgang mit Tauben",
@@ -12681,13 +12671,13 @@
     "traeger": "wiener-wohnen"
    },
    {
-    "id": "1f0a9a69-b984-45b3-8f3f-2673b780b51a",
-    "titel": "Wahlfibel zum Mitbestimmungsstatut, Stadt Wien - Wiener Wohnen (1170181-2025)",
-    "beschreibung": "Wahlfibel zur Erläuterung einzelner Bestimmungen des Mitbestimmungsstatuts 2015",
+    "id": "2925ae61-b6e6-47ac-9594-42f2b8981600",
+    "titel": "Hilfe bei Mietzinsrückstand, Stadt Wien - Wiener Wohnen (1170264-2025)",
+    "beschreibung": "Anlaufstellen bei Mietschulden",
     "datum": "2025-12-09",
-    "link": "https://www.data.gv.at/datasets/1f0a9a69-b984-45b3-8f3f-2673b780b51a?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/MDUzZGRkNTEtZGQ1ZC00ODk4LThmNTItNzA0MTFhNjYxZWY5LWMxMmJmYjBiLTQ1MjAtNDAyZi1hOTYwLWZjYmQ2OTQyMzA5ZA",
-    "dist": "1170181-2025",
+    "link": "https://www.data.gv.at/datasets/2925ae61-b6e6-47ac-9594-42f2b8981600?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZGFiZDQ3MzQtOTdhOC00M2I3LTgzMzMtNTY3MzQyYzgyMDJmLTQ1ODAwMDhlLWY5YjQtNDdiNi04OTI2LWQ1YmExN2M4MmUzNQ",
+    "dist": "1170264-2025",
     "traeger": "wiener-wohnen"
    },
    {
@@ -12698,6 +12688,16 @@
     "link": "https://www.data.gv.at/datasets/5ff3589d-76b0-4ba3-ae0b-3d7a8292d4b4?locale=de",
     "share": "https://dms.wien.gv.at/share/ifg/NGZkMWE2MzMtMmYwOS00NmJjLTkyNGQtNmIwZjBmOTYwZGQzLTEzNDkzNjgxLWRmMDktNDJjOS04M2Y0LTk1NTk3ODUyMzllMQ",
     "dist": "1169866-2025",
+    "traeger": "wiener-wohnen"
+   },
+   {
+    "id": "1f0a9a69-b984-45b3-8f3f-2673b780b51a",
+    "titel": "Wahlfibel zum Mitbestimmungsstatut, Stadt Wien - Wiener Wohnen (1170181-2025)",
+    "beschreibung": "Wahlfibel zur Erläuterung einzelner Bestimmungen des Mitbestimmungsstatuts 2015",
+    "datum": "2025-12-09",
+    "link": "https://www.data.gv.at/datasets/1f0a9a69-b984-45b3-8f3f-2673b780b51a?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/MDUzZGRkNTEtZGQ1ZC00ODk4LThmNTItNzA0MTFhNjYxZWY5LWMxMmJmYjBiLTQ1MjAtNDAyZi1hOTYwLWZjYmQ2OTQyMzA5ZA",
+    "dist": "1170181-2025",
     "traeger": "wiener-wohnen"
    },
    {
@@ -12731,16 +12731,6 @@
     "traeger": "wiener-wohnen"
    },
    {
-    "id": "51193e09-a559-455f-b4f7-f37560489aa6",
-    "titel": "Vergaberichtlinien Wohnungsvergabe NEU (971447-2026)",
-    "beschreibung": "Vergaberichtlinien Wohnungsvergabe NEU",
-    "datum": "2026-07-09",
-    "link": "https://www.data.gv.at/datasets/51193e09-a559-455f-b4f7-f37560489aa6?locale=de",
-    "share": "https://dms.wien.gv.at/share/ifg/ZTZlMzNjMGYtNGJjZi00ZDZlLTgyMDQtODMyYjM0NzgxYzM4LTM2ZDk3NDJmLTg0N2QtNGUwZi1hYWMxLTk5MzQ0NzcwMmRhZQ",
-    "dist": "971447-2026",
-    "traeger": "wiener-wohnen"
-   },
-   {
     "id": "aeae161c-f2a0-405f-8098-0cd9c1488875",
     "titel": "Zahlen, Daten, Fakten (1169719-2025)",
     "beschreibung": "Zahlen, Daten, Fakten über den Wiener Gemeindebau",
@@ -12748,6 +12738,16 @@
     "link": "https://www.data.gv.at/datasets/aeae161c-f2a0-405f-8098-0cd9c1488875?locale=de",
     "share": "https://dms.wien.gv.at/share/ifg/MDQ1MWFmMzAtMDVjNy00ZjJkLTlkMDctMDQ5NDIxY2Q0OTA1LTAwYjNiZGE4LWZjOTUtNGY5Ni1iY2FhLTM3ZDA0OGFhZjA2Ng",
     "dist": "1169719-2025",
+    "traeger": "wiener-wohnen"
+   },
+   {
+    "id": "51193e09-a559-455f-b4f7-f37560489aa6",
+    "titel": "Vergaberichtlinien Wohnungsvergabe NEU (971447-2026)",
+    "beschreibung": "Vergaberichtlinien Wohnungsvergabe NEU",
+    "datum": "2026-07-09",
+    "link": "https://www.data.gv.at/datasets/51193e09-a559-455f-b4f7-f37560489aa6?locale=de",
+    "share": "https://dms.wien.gv.at/share/ifg/ZTZlMzNjMGYtNGJjZi00ZDZlLTgyMDQtODMyYjM0NzgxYzM4LTM2ZDk3NDJmLTg0N2QtNGUwZi1hYWMxLTk5MzQ0NzcwMmRhZQ",
+    "dist": "971447-2026",
     "traeger": "wiener-wohnen"
    }
   ]
