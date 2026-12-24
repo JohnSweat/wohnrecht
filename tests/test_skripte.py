@@ -8,6 +8,8 @@ Open-Source-Clients). Ob die echte Schnittstelle genau so antwortet, zeigt erst 
 import datetime as dt
 import json
 import pathlib
+import re
+import shutil
 import sys
 import tempfile
 import unittest
@@ -555,6 +557,49 @@ class RisAbfrageTest(unittest.TestCase):
             self.assertFalse((basis / "neu.md").exists())
 
 
+    def lauf_mit_neuer_entscheidung(self, feed=None, texte=None, args=(), mindestens=1):
+        """Folgelauf mit einer neuen Entscheidung (5 Ob 50/26b); feed/texte: Ersatz, der z. B. einen Ausfall nachstellt."""
+        abruf.MIN_ENTSCHEIDUNGEN = mindestens
+        gesichert = abruf.abruf_feed, abruf.ergaenze_aus_texten
+        with tempfile.TemporaryDirectory() as tmp:
+            basis = pathlib.Path(tmp)
+            (basis / "data").mkdir()
+            alt = {"stand": "2026-12-07", "normen": abruf.NORMEN, "eintraege": [
+                {"id": i, "gz": [g], "neu_ab": "2025-01-01"} for i, g in (
+                    ("JJT_20190101_OGH0002_0050OB00001_19A0000_000", "5Ob1/19a"), ("GZ:5ob30/25c", "5Ob30/25c"), ("GZ:3ob44/24m", "3Ob44/24m"))]}
+            (basis / "data" / "ris.json").write_text(json.dumps(alt), encoding="utf-8")
+            if feed:
+                abruf.abruf_feed = feed
+            if texte:
+                abruf.ergaenze_aus_texten = texte
+            try:
+                rc = abruf.main([*args, "--basis", tmp])
+            finally:
+                abruf.abruf_feed, abruf.ergaenze_aus_texten = gesichert
+            ris = json.loads((basis / "data" / "ris.json").read_text(encoding="utf-8"))
+            md = (basis / "neu.md").read_text(encoding="utf-8") if (basis / "neu.md").exists() else None
+        return rc, len(ris["eintraege"]), md
+
+    @staticmethod
+    def ausfall(*_):
+        raise abruf.urllib.error.URLError("timed out")
+
+    def test_benachrichtigung_trotz_ausfall_des_feeds(self):
+        rc, anzahl, md = self.lauf_mit_neuer_entscheidung(feed=self.ausfall)
+        self.assertEqual((rc, anzahl), (1, 4))   # der Lauf gilt weiter als fehlgeschlagen
+        self.assertIn("5Ob50/26b", md)           # gespeichert, also auch gemeldet: der nächste Lauf kennt sie schon
+
+    def test_benachrichtigung_trotz_ausfall_der_entscheidungstexte(self):
+        rc, anzahl, md = self.lauf_mit_neuer_entscheidung(texte=self.ausfall, args=["--ohne-feed"])
+        self.assertEqual((rc, anzahl), (1, 4))
+        self.assertIn("5Ob50/26b", md)
+
+    def test_ohne_gespeicherten_bestand_keine_meldung(self):
+        # Unplausibel wenige Treffer: nichts gespeichert, also auch nichts melden (der nächste Lauf holt es nach)
+        rc, anzahl, md = self.lauf_mit_neuer_entscheidung(args=["--ohne-feed"], mindestens=500)
+        self.assertEqual((rc, anzahl, md), (1, 3, None))
+
+
 class FeedTest(unittest.TestCase):
     @unittest.skipIf(FEED is None, "keine Feed-Probe")
     def test_feed(self):
@@ -637,11 +682,34 @@ class SeiteTest(unittest.TestCase):
         self.assertEqual([x["n"] for x in tab], ["RS1", "RS2"])
         self.assertEqual(tab[0]["b"], {"2": "Beisatz zwei.", "1": "Beisatz eins."})   # nur gebrauchte Beisätze
         self.assertNotIn("b", tab[1])
-        self.assertTrue(tab[1]["t"].endswith(" …") and len(tab[1]["t"]) <= seite_bauen.RS_TEXT_MAX)
+        self.assertEqual(tab[1]["t"], lang.strip())   # voller Text, damit die Suche alles findet; die Seite kürzt nur die Anzeige
         self.assertEqual(eintraege[0]["r"], [[1, "s"], [0, "v", [2]]])   # erstmals hier zuerst
         self.assertEqual(eintraege[1]["r"], [[0, "a", [1]]])
         self.assertFalse(any("_rs" in e for e in eintraege))
         self.assertNotIn("r", eintraege[2])
+
+    def test_beisaetze_ungekuerzt(self):
+        lang = "Beisatz " * 40 + "Schimmel"
+        cache = {"RS1": {"id": "JJR_1", "text": "Grundsatz.", "t": {"T1": lang}}}
+        eintraege = [{"k": "a", "_rs": {"rs": ["RS1"], "rsa": {"RS1": f"Beis wie T1; Beisatz: {lang}"}, "rss": []}}]
+        tab = seite_bauen.verbinde_rechtssaetze(eintraege, cache)
+        self.assertEqual(tab[0]["b"], {"1": lang})
+        self.assertEqual(eintraege[0]["r"], [[0, "", [1, lang]]])
+
+    def test_stand_ist_der_letzte_ris_abruf(self):
+        def baue(ris):
+            with tempfile.TemporaryDirectory() as tmp:
+                basis = pathlib.Path(tmp)
+                (basis / "data").mkdir()
+                shutil.copytree(HIER.parent / "vorlage", basis / "vorlage")
+                if ris is not None:
+                    (basis / "data" / "ris.json").write_text(json.dumps(ris), encoding="utf-8")
+                self.assertEqual(seite_bauen.main(["--basis", tmp]), 0)
+                html = (basis / "dist" / "ogh-wohnrecht.html").read_text(encoding="utf-8")
+            return re.search(r'"stand":"([0-9-]+)"', html).group(1)
+        # Scheitert der RIS-Abruf, bleibt data/ris.json alt; die Seite darf dann nicht das heutige Datum zeigen
+        self.assertEqual(baue({"stand": "2026-11-02", "eintraege": []}), "2026-11-02")
+        self.assertEqual(baue(None), dt.datetime.now(dt.timezone.utc).date().isoformat())
 
     def test_thema_und_gz(self):
         self.assertEqual(seite_bauen.thema_aus_normen(["MRG §16 Abs1"]), "M")
@@ -780,6 +848,49 @@ class WienTest(unittest.TestCase):
         self.assertFalse(wien.zu_viele_fehler(5, 20))    # einzelne kaputte Freigaben
         self.assertTrue(wien.zu_viele_fehler(5, 10))
         self.assertTrue(wien.zu_viele_fehler(30, 30))
+
+    def lauf_ohne_antwort(self, fehler, args=()):
+        """Lauf mit 12 Förderzusagen in veralteter Fassung; die Freigaben der Stadt Wien liefern nur Fehler."""
+        ds = [{"id": f"z{i:02d}", "title": {"de": f"Förderzusage {i}"}, "issued": f"2026-10-{i + 1:02d}",
+               "publisher": {"name": "Stadt Wien"}, "contact_point": "MA 50",
+               "distributions": [{"access_url": [f"{wien.DMS}/share/ifg/z{i:02d}"]}]} for i in range(12)]
+        abrufe = []
+
+        def hole(url, accept="*/*", versuche=4, timeout=120):
+            if url.startswith(wien.DMS):
+                abrufe.append((versuche, timeout))
+            raise fehler
+        gesichert = wien.suche, wien.hole, wien.time.sleep
+        wien.suche = lambda q, max_treffer=3000: ds if "Förderzusage" in q else []
+        wien.hole, wien.time.sleep = hole, lambda s: None
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                daten = pathlib.Path(tmp) / "data"
+                daten.mkdir()
+                (daten / "wien_traeger.json").write_text('{"traeger": []}', encoding="utf-8")
+                (daten / "wien.json").write_text(json.dumps(
+                    {"foerderungen": [{"id": d["id"], "version": 0, "datum": d["issued"]} for d in ds]}), encoding="utf-8")
+                rc = wien.main([*args, "--basis", tmp])
+                neu = json.loads((daten / "wien.json").read_text(encoding="utf-8"))
+        finally:
+            wien.suche, wien.hole, wien.time.sleep = gesichert
+        return rc, abrufe, neu
+
+    def test_abbruch_wenn_die_stadt_nicht_antwortet(self):
+        rc, abrufe, neu = self.lauf_ohne_antwort(wien.urllib.error.URLError("timed out"))
+        self.assertEqual(len(abrufe), wien.DMS_MAX_FOLGE)    # nicht alle 12 abwarten
+        self.assertTrue(all(v * t <= 120 for v, t in abrufe))   # je Dokument höchstens zwei Minuten Wartezeit
+        self.assertEqual(rc, 1)
+        self.assertEqual(len(neu["foerderungen"]), 12)       # der bisherige Stand bleibt
+
+    def test_fehlende_dokumente_brechen_nicht_ab(self):
+        # 404: Der Server antwortet, nur die Freigabe fehlt. Das darf die übrigen nicht aufhalten
+        rc, abrufe, neu = self.lauf_ohne_antwort(wien.urllib.error.HTTPError(wien.DMS, 404, "weg", None, None))
+        self.assertEqual((len(abrufe), len(neu["foerderungen"])), (12, 12))
+
+    def test_zeitbudget_der_pdfs(self):
+        rc, abrufe, neu = self.lauf_ohne_antwort(wien.urllib.error.URLError("timed out"), ["--pdf-minuten", "-1"])
+        self.assertEqual((abrufe, len(neu["foerderungen"])), ([], 12))
 
     def test_traeger_zuordnung(self):
         faelle = {

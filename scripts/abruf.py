@@ -796,6 +796,7 @@ def main(argv=None) -> int:
 
     fehler = []
     neue_ids: list[str] = []
+    zu_melden: list[str] = []   # neue Entscheidungen, sobald sie gespeichert sind
     try:
         eintraege, neue_ids, st, rs_info = abruf_ris(args.ab, alt)
         gesamt = len(eintraege)
@@ -835,6 +836,7 @@ def main(argv=None) -> int:
                 "normen": NORMEN,
                 "eintraege": sorted(eintraege.values(), key=lambda e: e["id"]),
             })
+            zu_melden = neue_ids
             # Rechtssätze: Dokumentnummer und Beisätze aus diesem Lauf, fehlende Texte nachladen
             pfad_rs = basis / "data" / "cache" / "rechtssaetze.json"
             alt_rs = lade_json(pfad_rs, {})
@@ -860,7 +862,7 @@ def main(argv=None) -> int:
                   + (" – Zeitbudget aufgebraucht, der nächste Lauf macht weiter" if rst["zeit_um"] else ""), flush=True)
     except (RisFehler, urllib.error.URLError, OSError) as err:
         fehler.append(f"RIS: {err}")
-        eintraege, neue_ids = alt, []
+        eintraege = eintraege if zu_melden else alt
 
     feed_neu: list[dict] = []
     if not args.ohne_feed:
@@ -872,10 +874,12 @@ def main(argv=None) -> int:
         except (urllib.error.URLError, OSError, ET.ParseError) as err:
             fehler.append(f"OGH-Feed: {err}")
 
-    neu_md = baue_neu_md([eintraege[i] for i in neue_ids if i in eintraege],
+    # Gemeldet wird, was gespeichert ist, auch wenn ein anderer Teil des Laufs scheitert (z. B. der OGH-Feed):
+    # Der nächste Lauf kennt diese Entscheidungen schon und würde sie nicht mehr als neu melden.
+    neu_md = baue_neu_md([eintraege[i] for i in zu_melden if i in eintraege],
                          mit_bezug(feed_neu, eintraege) if alt else [], stand)
     ziel = basis / "neu.md"
-    if neu_md and alt and not fehler:
+    if neu_md and alt:
         ziel.write_text(neu_md, encoding="utf-8")
         print("neu.md geschrieben", flush=True)
     elif ziel.exists():

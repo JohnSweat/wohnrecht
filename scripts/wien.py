@@ -42,16 +42,23 @@ UA = "wohnrecht/1.0 (+https://github.com/JohnSweat/wohnrecht; nicht-kommerzielle
 PAUSE = 1.0
 PARSER_VERSION = 3
 
+# Freigaben der Stadt Wien (dms.wien.gv.at): Am 30.11.2026 antwortete der Server zwei Stunden lang nicht, jedes
+# Dokument kostete rund 8,5 Minuten. Deshalb kürzer warten, nach mehreren Ausfällen in Folge aufhören und
+# insgesamt ein Zeitbudget einhalten. Was offen bleibt, holt der nächste Lauf.
+DMS_ABRUF = {"versuche": 2, "timeout": 60}
+DMS_MAX_FOLGE = 5     # Abrufe ohne Antwort in Folge
+DMS_MINUTEN = 25      # Zeitbudget je Lauf; alle 217 Zusagen brauchten am 2.12.2026 rund 17 Minuten
+
 # ---------------------------------------------------------------------------
 # Netz
 # ---------------------------------------------------------------------------
 
-def hole(url: str, accept: str = "*/*", versuche: int = 4) -> bytes:
+def hole(url: str, accept: str = "*/*", versuche: int = 4, timeout: int = 120) -> bytes:
     letzter = None
     for i in range(versuche):
         try:
             req = urllib.request.Request(url, headers={"Accept": accept, "User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=120) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read()
         except urllib.error.HTTPError as err:
             letzter = err
@@ -66,6 +73,32 @@ def hole(url: str, accept: str = "*/*", versuche: int = 4) -> bytes:
                 continue
             raise
     raise RuntimeError(f"Abruf fehlgeschlagen: {letzter}")
+
+
+class Abrufgrenze:
+    """Zeitbudget und Abbruch nach mehreren Abrufen ohne Antwort in Folge."""
+
+    def __init__(self, minuten: float, max_folge: int = DMS_MAX_FOLGE):
+        self.ende = time.monotonic() + minuten * 60
+        self.max_folge = max_folge
+        self.in_folge = 0
+
+    @property
+    def keine_antwort(self) -> bool:
+        return self.in_folge >= self.max_folge
+
+    def frei(self) -> bool:
+        return not self.keine_antwort and time.monotonic() < self.ende
+
+    def erfolg(self) -> None:
+        self.in_folge = 0
+
+    def fehler(self, err: Exception) -> None:
+        # Ein HTTP-Fehler (z. B. 404) oder eine Freigabe ohne PDF ist eine Antwort: Der Server läuft
+        if isinstance(err, (urllib.error.HTTPError, ValueError)):
+            self.in_folge = 0
+        else:
+            self.in_folge += 1
 
 
 def t(x) -> str:
@@ -138,7 +171,7 @@ RE_PDF_LINK = re.compile(r'href="(/share/proxy/alfresco-noauth/api/internal/shar
 
 
 def pdf_links(share: str) -> list[tuple[str, str]]:
-    seite = hole(share, "text/html").decode("utf-8", "replace")
+    seite = hole(share, "text/html", **DMS_ABRUF).decode("utf-8", "replace")
     aus = []
     for pfad, name in RE_PDF_LINK.findall(seite):
         url = DMS + html.unescape(pfad)
@@ -767,6 +800,7 @@ def main(argv=None) -> int:
     ap.add_argument("--debug", type=int, default=0, help="für N Förderzusagen Strukturhinweise ausgeben")
     ap.add_argument("--nur-auswerten", action="store_true", help="nichts laden, nur den Textspeicher neu auswerten")
     ap.add_argument("--max-neu", type=int, default=500, help="höchstens so viele neue PDFs je Lauf laden")
+    ap.add_argument("--pdf-minuten", type=float, default=DMS_MINUTEN, help="Zeitbudget für Abrufe von dms.wien.gv.at")
     ap.add_argument("--basis", default=str(BASIS), help=argparse.SUPPRESS)
     args = ap.parse_args(argv)
 
@@ -828,7 +862,8 @@ def main(argv=None) -> int:
     # Förderzusagen: neue laden, alle (neu) auswerten
     alte_fz = {e["id"]: e for e in alt.get("foerderungen", [])}
     foerderungen = []
-    geladen = pdf_fehler = 0
+    geladen = pdf_fehler = offen = 0
+    grenze = Abrufgrenze(args.pdf_minuten)
     debug_rest = args.debug
     for ds in sorted(zusagen_ds, key=lambda x: x.get("datum") or "", reverse=True):
         textdatei = texte / f"{ds['id']}.txt"
@@ -842,17 +877,24 @@ def main(argv=None) -> int:
                 if vorher:
                     foerderungen.append(vorher)
                 continue
+            if not grenze.frei():
+                offen += 1
+                if vorher:
+                    foerderungen.append(vorher)
+                continue
             try:
                 links = [u for u, name in pdf_links(ds["share"]) if name.lower().endswith(".pdf")]
                 if not links:
                     raise ValueError("kein PDF in der Freigabe")
-                text = pdf_text(hole(links[0], "application/pdf"))
+                text = pdf_text(hole(links[0], "application/pdf", **DMS_ABRUF))
                 textdatei.write_text(text, encoding="utf-8")
                 geladen += 1
+                grenze.erfolg()
                 time.sleep(PAUSE)
             except (urllib.error.URLError, OSError, ValueError) as err:
-                print(f"  {ds['id']}: {err}", file=sys.stderr)
+                print(f"  {ds['id']}: {err}", file=sys.stderr, flush=True)
                 pdf_fehler += 1
+                grenze.fehler(err)
                 if vorher:
                     foerderungen.append(vorher)
                 continue
@@ -864,7 +906,8 @@ def main(argv=None) -> int:
             debug_ausgabe(e, text)
             debug_rest -= 1
     print(f"Förderzusagen: {len(foerderungen)} ausgewertet, {geladen} PDFs neu geladen"
-          + (f", {pdf_fehler} nicht ladbar" if pdf_fehler else ""), flush=True)
+          + (f", {pdf_fehler} nicht ladbar" if pdf_fehler else "")
+          + (f", {offen} offen für den nächsten Lauf" if offen else ""), flush=True)
     # Einzelne kaputte Freigaben kommen vor; scheitert aber mindestens die Hälfte (und mehr als eine Handvoll), stimmt etwas nicht
     if zu_viele_fehler(pdf_fehler, geladen + pdf_fehler):
         fehler.append(f"Förderzusagen: {pdf_fehler} von {geladen + pdf_fehler} PDFs nicht ladbar")
@@ -918,19 +961,23 @@ def main(argv=None) -> int:
     for ds in wgg_ds:
         e = alte_wgg.get(ds["id"]) or dict(ds)
         e["traeger"] = ordne_zu(ds["titel"], traeger)
-        if "gj" not in e and ds.get("share") and not args.nur_auswerten:
+        if "gj" not in e and ds.get("share") and not args.nur_auswerten and grenze.frei():
             wgg_versuche += 1
             try:
                 namen = [name for _, name in pdf_links(ds["share"])]
                 m = next((GJ.search(n) for n in namen if GJ.search(n)), None)
                 e["gj"] = int(m.group(1)) if m else None
+                grenze.erfolg()
                 time.sleep(PAUSE / 2)
             except (urllib.error.URLError, OSError) as err:
-                print(f"  WGG {ds['id']}: {err}", file=sys.stderr)
+                print(f"  WGG {ds['id']}: {err}", file=sys.stderr, flush=True)
                 wgg_fehler += 1
+                grenze.fehler(err)
         pruefberichte.append(e)
     if zu_viele_fehler(wgg_fehler, wgg_versuche):
         fehler.append(f"WGG-Prüfberichte: {wgg_fehler} von {wgg_versuche} Freigaben nicht lesbar")
+    if grenze.keine_antwort:
+        fehler.append(f"dms.wien.gv.at antwortet nicht: nach {DMS_MAX_FOLGE} Ausfällen in Folge abgebrochen, der bisherige Stand bleibt")
     bescheinigungen = []
     for ds in btvg_ds:
         e = dict(ds)

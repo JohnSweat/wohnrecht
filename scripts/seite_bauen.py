@@ -242,19 +242,15 @@ def baue_eintraege(auswahl: list[dict], feed: list[dict], ris: list[dict]) -> li
 # Rechtssätze: Text einmal je Rechtssatz, je Entscheidung nur Verweis, Beziehung und Beisätze
 # ---------------------------------------------------------------------------
 
-RS_TEXT_MAX = 280
-BEISATZ_MAX = 120
+# Texte ungekürzt, damit die Suche auf der Seite alles findet; lange Texte klappt sie nur in der Anzeige ein
 BEISATZ_TEXT = re.compile(r"\b(Beisatz|nur)\s*:\s*(.+?)\s*(?:\(T(\d+)\)|$)", re.S)
 BEISATZ_VERWEIS = re.compile(r"\b(Beis(?:atz)?|nur)\s+wie\s+T(\d+)|\bnur\s+T(\d+)", re.I)
 # Reihenfolge auf der Karte: erstmals hier, bestätigt, ähnlich, vergleichbar, nur teilweise, vgl. aber, abweichend
 RANG = {"s": 0, "a": 1, "": 2, "ae": 3, "v": 4, "n": 5, "va": 6, "g": 7}
 
 
-def kuerze_text(text: str, n: int) -> str:
-    text = re.sub(r"\s+", " ", text or "").strip()
-    if len(text) <= n:
-        return text
-    return text[: n - 1].rsplit(" ", 1)[0].rstrip(",;:") + " …"
+def glatt(text: str) -> str:
+    return re.sub(r"\s+", " ", text or "").strip()
 
 
 def beziehung(anm: str | None, stamm: bool) -> tuple[str, list[int], list[int], list[str]]:
@@ -281,7 +277,7 @@ def beziehung(anm: str | None, stamm: bool) -> tuple[str, list[int], list[int], 
         if m.group(3):
             (nur if m.group(1) == "nur" else beis).append(int(m.group(3)))
         else:
-            frei.append(("Nur: " if m.group(1) == "nur" else "") + kuerze_text(m.group(2), BEISATZ_MAX))
+            frei.append(("Nur: " if m.group(1) == "nur" else "") + glatt(m.group(2)))
     for m in BEISATZ_VERWEIS.finditer(a):
         if m.group(2):
             (nur if m.group(1).lower() == "nur" else beis).append(int(m.group(2)))
@@ -309,13 +305,13 @@ def verbinde_rechtssaetze(eintraege: list[dict], cache: dict) -> list[dict]:
                 continue
             if nr not in index:
                 index[nr] = len(tabelle)
-                tabelle.append({"n": nr, "j": c.get("id"), "t": kuerze_text(c["text"], RS_TEXT_MAX), "b": {}})
+                tabelle.append({"n": nr, "j": c.get("id"), "t": glatt(c["text"]), "b": {}})
             i = index[nr]
             rel, beis, nur, frei = beziehung(x["rsa"].get(nr), nr in x["rss"])
             t_texte = c.get("t") or {}
             for tnr in beis + nur:
                 if f"T{tnr}" in t_texte:
-                    tabelle[i]["b"][str(tnr)] = kuerze_text(t_texte[f"T{tnr}"], BEISATZ_MAX)
+                    tabelle[i]["b"][str(tnr)] = glatt(t_texte[f"T{tnr}"])
             beis = [t for t in beis if str(t) in tabelle[i]["b"]]
             nur = [t for t in nur if str(t) in tabelle[i]["b"]]
             ref = [i, rel, beis + frei, nur]
@@ -449,7 +445,7 @@ def fuer_web(html: str) -> str:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="Baut dist/ogh-wohnrecht.html aus data/.")
-    ap.add_argument("--stand", help="Datenstand JJJJ-MM-TT (Standard: heute, UTC)")
+    ap.add_argument("--stand", help="Datenstand JJJJ-MM-TT (Standard: letzter RIS-Abruf)")
     ap.add_argument("--basis", default=str(BASIS), help=argparse.SUPPRESS)
     args = ap.parse_args(argv)
 
@@ -460,7 +456,9 @@ def main(argv=None) -> int:
     ris = ris_datei.get("eintraege", []) if isinstance(ris_datei, dict) else []
 
     eintraege = baue_eintraege(auswahl, feed, ris)
-    stand = args.stand or dt.datetime.now(dt.timezone.utc).date().isoformat()
+    # Stand ist der letzte gelungene RIS-Abruf, nicht der Tag des Baus: Scheitert der Abruf, bleibt das alte Datum stehen
+    ris_stand = ris_datei.get("stand") if isinstance(ris_datei, dict) else None
+    stand = args.stand or ris_stand or dt.datetime.now(dt.timezone.utc).date().isoformat()
     quellen = (["ris"] if ris else []) + ["ogh"]
     rechtssaetze = verbinde_rechtssaetze(eintraege, lade(basis / "data" / "cache" / "rechtssaetze.json", {}))
     normen = normen_tabelle(eintraege)
