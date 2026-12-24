@@ -6784,14 +6784,14 @@
   "text": "Die von der Verwaltungsbehörde wegen Baugebrechen verfügte Anordnung des Abbruchs der Baulichkeit, die Bestandgegenstand ist oder der sich der Bestandgegenstand befindet, bewirkt nur und erst dann gemäß § 1112 ABGB die Auflösung des Bestandgegenstandes, wenn feststeht, dass die Baugebrechen nicht beseitigt werden können oder vom Bestandgeber nicht beseitigt werden müssen.",
   "geladen": "2026-11-18"
  },
- "RS0122970": {
-  "id": "JJR_20080108_OGH0002_0050OB00192_07G0000_001",
-  "text": "Ein Abbruchauftrag wegen Baugebrechen ist dann endgültig und bindend, wenn entweder die Baugebrechen, die zur Bescheiderlassung geführt haben, aus technischen Gründen nicht behoben werden können oder wenn der Bestandgeber sie nicht behebt und hiezu auch nicht verpflichtet ist.",
-  "geladen": "2026-11-18"
- },
  "RS0122971": {
   "id": "JJR_20080108_OGH0002_0050OB00192_07G0000_002",
   "text": "Ist eine „erhaltende\" Sanierung ausgeschlossen und sind praktisch einem Neubau gleichkommende Maßnahmen erforderlich, was zum „rechtlichen Untergang\" des Mietobjekts im Sinn des § 29 Abs 1 Z 2 MRG iVm § 1112 ABGB führt, dann kann sich der Bestandnehmer infolge Beendigung des Bestandverhältnisses nicht mehr erfolgreich auf § 3 Abs 3 Z 2 MRG berufen.",
+  "geladen": "2026-11-18"
+ },
+ "RS0122970": {
+  "id": "JJR_20080108_OGH0002_0050OB00192_07G0000_001",
+  "text": "Ein Abbruchauftrag wegen Baugebrechen ist dann endgültig und bindend, wenn entweder die Baugebrechen, die zur Bescheiderlassung geführt haben, aus technischen Gründen nicht behoben werden können oder wenn der Bestandgeber sie nicht behebt und hiezu auch nicht verpflichtet ist.",
   "geladen": "2026-11-18"
  },
  "RS0069990": {
@@ -9352,11 +9352,6 @@
   "text": "Wie die zur Annahme des Bestehens einer Wohngemeinschaft und Wirtschaftsgemeinschaft maßgeblichen Kriterien im konkreten Fall zu gewichten sind, hängt von den Umständen des Einzelfalles ab.",
   "geladen": "2026-11-18"
  },
- "RS0079718": {
-  "id": "JJR_19951128_OGH0002_0050OB00136_9500000_004",
-  "text": "Die bloße Bereitschaft, mit den vom Altmieter präsentierten Nachmietern einen Mietvertrag abzuschließen, ohne diesen Nachmietern - etwa bei der Höhe des Mietzinses - eine bessere Rechtsposition zu verschaffen als sie jeder beliebige Nachmieter hätte beanspruchen können, stellt keine gleichwertige Gegenleistung im Sinne des § 27 Abs 1 Z 1 MRG dar. Im konkreten Fall kommt dazu, daß die Antragsgegner selbst keinerlei Interesse bekundeten, der Antragstellerin die gemäß § 10 MRG ersatzfähigen Investitionen abzulösen. Die Antragstellerin war also zur Wahrung ihres Ersatzanspruches nach § 10 Abs 1 MRG ohnehin gehalten, sich um einen Nachmieter umzuschauen (§ 10 Abs 5 Z 1 MRG). Auch das mindert den \"Wert\" der Bereitschaft der Antragsgegner, die ihr von der Antragstellerin präsentierten Nachmieter zu akzeptieren.",
-  "geladen": "2026-11-18"
- },
  "RS0079715": {
   "id": "JJR_19951128_OGH0002_0050OB00136_9500000_001",
   "text": "Eine schematische Gleichsetzung jedes vom weichenden Mieter dem Vermieter für die Zustimmung zum Mieterwechsel bezahlten Entgelts mit den durch § 27 Abs 1 Z 5 MRG unter dem Gesichtspunkt der Sittenwidrigkeit verbotenen Ablösen wird dem Regelungszweck der genannten Norm nicht gerecht. Es ist vielmehr jeweils zu hinterfragen, welche zusätzlichen Argumente den Ausschlag für die Erfüllung des Verbotstatbestandes des § 27 Abs 1 Z 5 MRG gegeben haben.",
@@ -9365,6 +9360,11 @@
  "RS0079717": {
   "id": "JJR_19951128_OGH0002_0050OB00136_9500000_003",
   "text": "Eine nicht durch einen äquivalenten Leistungsaustausch gerechtfertigte Ablöse läßt der Gesetzgeber nur ausnahmsweise, etwa beim Verzicht des Vermieters auf bestimmte Kündigungsgründe (§ 27 Abs 2 lit b MRG), gelten. Auch im gegenständlichen Ablösefall - Entgelt für die Zustimmung des Vermieters zum Mieterwechsel (hier: Präsentationsrecht beziehungsweise nur das Recht auf Nachmieterbenennung ohne jede Festlegung der Vertragsbedingungen) - für den der Gesetzgeber keine Ausnahmeregelung getroffen hat, müßte daher ein Austausch vermögenswerter Leistungen nachgewiesen sein, um dem Mieter die Rückforderung des Geleisteten zu versagen.",
+  "geladen": "2026-11-18"
+ },
+ "RS0079718": {
+  "id": "JJR_19951128_OGH0002_0050OB00136_9500000_004",
+  "text": "Die bloße Bereitschaft, mit den vom Altmieter präsentierten Nachmietern einen Mietvertrag abzuschließen, ohne diesen Nachmietern - etwa bei der Höhe des Mietzinses - eine bessere Rechtsposition zu verschaffen als sie jeder beliebige Nachmieter hätte beanspruchen können, stellt keine gleichwertige Gegenleistung im Sinne des § 27 Abs 1 Z 1 MRG dar. Im konkreten Fall kommt dazu, daß die Antragsgegner selbst keinerlei Interesse bekundeten, der Antragstellerin die gemäß § 10 MRG ersatzfähigen Investitionen abzulösen. Die Antragstellerin war also zur Wahrung ihres Ersatzanspruches nach § 10 Abs 1 MRG ohnehin gehalten, sich um einen Nachmieter umzuschauen (§ 10 Abs 5 Z 1 MRG). Auch das mindert den \"Wert\" der Bereitschaft der Antragsgegner, die ihr von der Antragstellerin präsentierten Nachmieter zu akzeptieren.",
   "geladen": "2026-11-18"
  },
  "RS0069951": {
@@ -12972,17 +12972,17 @@
   "text": "Das Ausmalen eines Bestandobjekts oder die Wiederherstellung von Oberflächenbelägen als Maßnahmen einer Endrenovierung fallen weder im Vollanwendungsbereich, noch im Teil- und Nichtanwendungsbereich des MRG in die Erhaltungspflicht des Vermieters, sodass die Übertragung dieser Pflichten keinen Gewährleistungsausschluss bewirkt (§ 9 KSchG). In allen drei Anwendungsbereichen des MRG liegt somit bei Verbrauchergeschäften ebenso wie bei Verträgen zwischen Verbrauchern kein Hindernis zur Übertragung von „Endrenovierungspflichten“ auf den Mieter vor. Eine „Endrenovierungspflichten“ des Mieters vorsehende Klausel in Allgemeinen Geschäftsbedingungen unterliegt aber der Inhaltskontrolle nach § 879 Abs 3 ABGB.",
   "geladen": "2026-11-18"
  },
+ "RS0127700": {
+  "id": "JJR_20120227_OGH0002_0020OB00215_10X0000_015",
+  "text": "Sowohl im Vollausnahmebereich, als auch im Teil‑ und im Nichtanwendungsbereich des MRG sind Malerei‑, Tapezier‑, Fußbodenbelags‑ und Verfliesungsarbeiten idR als nicht anzeige‑ und genehmigungspflichtige unwesentliche Veränderungen zu qualifizieren.",
+  "geladen": "2026-11-18"
+ },
  "RS0127697": {
   "id": "JJR_20120227_OGH0002_0020OB00215_10X0000_012",
   "t": {
    "T1": "Da die Klausel ‑ bei „kundenfeindlichster“ Auslegung - auch eine Einschränkung der Erhaltungspflicht des Vermieters im Vollanwendungsbereich enthält, verstößt sie zusätzlich gegen § 3 Abs 2 Z 1 MRG."
   },
   "text": "Eine Klausel in Allgemeinen Geschäftsbedingungen bzw Vertragsformblättern und Textbausteinen, wonach die vorhandenen Versorgungsleitungen nur in einem solchen Umfang in Anspruch genommen werden dürfen, dass keine Überlastung eintritt, erweckt bei „kundenfeindlichster“ Auslegung den Eindruck, dass sich der Mieter eben mit den „vorhandenen“ Versorgungsleitungen abfinden muss, selbst wenn diese schadhaft oder so veraltet wären, dass sie den ‑ zumindest bei einer Wohnungsmiete im Regelfall geschuldeten ‑ üblichen Gebrauch des Bestandobjekts nicht gewährleisten würden und lässt überdies die Deutung zu, dass dem Mieter die ihm in Form des Zinsminderungsrechts zur Verfügung stehenden Gewährleistungsrechte genommen werden sollen, und zwar gleichgültig, ob es sich um eine schon bei Übergabe vorhandene oder erst nach der Übergabe (auch durch Vernachlässigung der geschuldeten Erhaltungspflicht) eingetretene Gebrauchsbeeinträchtigung handelt. Diese Klausel verstößt daher gegen die zwingende gesetzliche Bestimmung des § 1096 Abs 1 zweiter und dritter Satz ABGB, weshalb sie im Vollanwendungsbereich wie im Teilanwendungsbereich des MRG, bei Verbrauchergeschäften iSd § 1 KSchG ebenso wie bei Geschäften zwischen Verbrauchern, unzulässig ist.",
-  "geladen": "2026-11-18"
- },
- "RS0127700": {
-  "id": "JJR_20120227_OGH0002_0020OB00215_10X0000_015",
-  "text": "Sowohl im Vollausnahmebereich, als auch im Teil‑ und im Nichtanwendungsbereich des MRG sind Malerei‑, Tapezier‑, Fußbodenbelags‑ und Verfliesungsarbeiten idR als nicht anzeige‑ und genehmigungspflichtige unwesentliche Veränderungen zu qualifizieren.",
   "geladen": "2026-11-18"
  },
  "RS0127699": {
@@ -13518,14 +13518,14 @@
   "text": "Grundsätzlich sind Aufwendungen des Mieters zur Verbesserung des Mietgegenstandes ohne absolute Festlegung eines Zeitraumes, innerhalb dessen sie erfolgt sein müssen, bei der Mietzinsbestimmung angemessen zu berücksichtigen. Maßgebend für das Ausmaß der Berücksichtigung ist, daß die Aufwendungen im maßgebenden Beurteilungszeitpunkt (hier: Entscheidungszeitpunkt) noch von objektivem Nutzen sind.",
   "geladen": "2026-11-18"
  },
- "RS0126629": {
-  "id": "JJR_20110222_OGH0002_0080OB00004_11P0000_001",
-  "text": "Für die Rechtszuständigkeit von Schadenersatzansprüchen zufolge Verletzung der Anzeigepflicht nach § 12a Abs 3 MRG ist danach zu unterscheiden, in wessen Vermögen der geltend gemachte Schaden eingetreten ist. Mangels gegenteiliger Vereinbarung stehen bis zum Übertragungsstichtag entstandene Mietzinsentgänge dem Verkäufer der Mietsache zu.",
-  "geladen": "2026-11-18"
- },
  "RS0126630": {
   "id": "JJR_20110222_OGH0002_0080OB00004_11P0000_002",
   "text": "Eine ordnungsgemäße Anzeige nach § 12a Abs 3 MRG liegt nur vor, wenn sie durch die vertretungsbefugten Organe der Gesellschaft erfolgt und die eindeutige Feststellung des Machtwechsels in der Gesellschaft ermöglicht. Eine Verletzung der Anzeigepflicht ist der Gesellschaft zuzurechnen.",
+  "geladen": "2026-11-18"
+ },
+ "RS0126629": {
+  "id": "JJR_20110222_OGH0002_0080OB00004_11P0000_001",
+  "text": "Für die Rechtszuständigkeit von Schadenersatzansprüchen zufolge Verletzung der Anzeigepflicht nach § 12a Abs 3 MRG ist danach zu unterscheiden, in wessen Vermögen der geltend gemachte Schaden eingetreten ist. Mangels gegenteiliger Vereinbarung stehen bis zum Übertragungsstichtag entstandene Mietzinsentgänge dem Verkäufer der Mietsache zu.",
   "geladen": "2026-11-18"
  },
  "RS0110431": {
@@ -14461,14 +14461,14 @@
   "text": "Der Grundsatz, dass die Betriebskosten grundsätzlich nach dem Verhältnis der Nutzflächen der einzelnen Mietgegenstände aufzuteilen sind, wird auch insofern durchbrochen als demjenigen Mieter, der unverhältnismäßig hohe Betriebskosten verursacht, allein das Übermaß auferlegt werden kann. Dies wurde - (entgegen der vom Rekursgericht vertretenen Meinung) - ganz allgemein ausgesprochen; ein Anwendungsfall davon ist zB der unverhältnismäßig hohe Wasserverbrauch durch einen Gewerbebetrieb.",
   "geladen": "2026-11-18"
  },
- "RS0070742": {
-  "id": "JJR_19911010_OGH0002_0080OB00563_9100000_002",
-  "text": "Ob die Veräußerung des Hauses rechtswirksam als Kündigungsgrund für das Mietrechtsverhältnis einer darin gelegenen Wohnung vereinbart werden kann, richtet sich nicht allein nach der Anzahl der im Bestandobjekt befindlichen Wohnungen, sondern bedarf vielmehr einer Wertung im Einzelfall, vor allem einer Gegenüberstellung der für das Haus erzielbaren Kaufpreise mit und ohne Vermietung des strittigen Bestandobjektes. Ist bei Vermietung ein vernünftiger Kaufpreis nicht erzielbar und daher die Differenz der erzielbaren Kaufpreise sehr erheblich, muss der Kündigungsgrund der Veräußerung des Hauses als \"wichtig und bedeutsam\" angesehen werden.",
-  "geladen": "2026-11-18"
- },
  "RS0070703": {
   "id": "JJR_19911010_OGH0002_0080OB00563_9100000_001",
   "text": "Der Kündigungsgrund der Veräußerung des Hauses (§ 30 Abs 2 Z 13 MRG) kann nur dann rechtswirksam vereinbart werden, wenn bei Vermietung des strittigen Bestandobjektes ein vernünftiger Kaufpreis nicht erzielbar ist.",
+  "geladen": "2026-11-18"
+ },
+ "RS0070742": {
+  "id": "JJR_19911010_OGH0002_0080OB00563_9100000_002",
+  "text": "Ob die Veräußerung des Hauses rechtswirksam als Kündigungsgrund für das Mietrechtsverhältnis einer darin gelegenen Wohnung vereinbart werden kann, richtet sich nicht allein nach der Anzahl der im Bestandobjekt befindlichen Wohnungen, sondern bedarf vielmehr einer Wertung im Einzelfall, vor allem einer Gegenüberstellung der für das Haus erzielbaren Kaufpreise mit und ohne Vermietung des strittigen Bestandobjektes. Ist bei Vermietung ein vernünftiger Kaufpreis nicht erzielbar und daher die Differenz der erzielbaren Kaufpreise sehr erheblich, muss der Kündigungsgrund der Veräußerung des Hauses als \"wichtig und bedeutsam\" angesehen werden.",
   "geladen": "2026-11-18"
  },
  "RS0068307": {
