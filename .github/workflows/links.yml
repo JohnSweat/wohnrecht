@@ -42,24 +42,28 @@ jobs:
         if: github.event_name == 'pull_request'
         run: |
           python - <<'EOF'
-          import sys, re, base64; sys.path.insert(0, "scripts")
+          import sys, re, time, html, collections; sys.path.insert(0, "scripts")
           import links_pruefen as l
-          def zeig(u):
-              try:
-                  s, z, b = l.hole(u); t = b.decode("utf-8", "replace")
-                  ti = re.search(r"<title[^>]*>(.*?)</title>", t, re.S)
-                  print(s, len(b), u, "->", z, "| Titel:", ti and " ".join(ti.group(1).split()), "| PDF" if b[:5] == b"%PDF-" else "", "| dms-pdf" if l.RE_DMS_PDF.search(t) else "")
-                  k = re.sub(r"\s+", " ", re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", t, flags=re.S))
-                  print("     ", k[:60], "...", [k[max(0, m.start()-60):m.end()+80] for m in re.finditer(r"nicht gefunden|existiert nicht|keine Dokumente|Fehler|not found", k, re.I)][:3])
-              except Exception as e: print("AUSNAHME", u, repr(e))
-          for u in l.sammle(l.BASIS): zeig(u); zeig(l.pruefadresse(u)) if l.pruefadresse(u) != u else None
-          print("===== erfunden")
+          G = {"MRG": "10002531", "WGG": "10011509", "WEG 2002": "20001921", "ABGB": "10001622", "MieWeG": "20013068"}
           N = "https://www.ris.bka.gv.at/"
-          for u in ["https://www.data.gv.at/datasets/00000000-0000-4000-8000-000000000000?locale=de", "https://www.data.gv.at/api/hub/search/datasets/00000000-0000-4000-8000-000000000000",
-                    "https://dms.wien.gv.at/share/ifg/" + base64.b64encode(b"00000000-0000-4000-8000-000000000000-00000000-0000-4000-8000-000000000000").decode().rstrip("="),
-                    "https://www.wien.gv.at/spezial/studien/ma20/gibtesnicht.pdf", "https://www.wien.gv.at/wohnen/wohnbaufoerderung/gibtesnicht/", "https://www.statistik.at/fileadmin/pages/2114/gibtesnicht.pdf",
-                    "https://www.statistik.at/gibtesnicht", "https://www.ogh.gv.at/gibtesnicht/", N + "eli/bgbl/I/2025/99999", N + "Dokumente/BgblAuth/BGBLA_2023_II_99999/BGBLA_2023_II_99999.pdf",
-                    N + "GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=99999999", N + "NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=99999999&Paragraf=1", N + "gibtesnicht/"]: zeig(u)
+          def zeig(u):
+              for v in range(3):
+                  try:
+                      s, z, b = l.hole(u); break
+                  except Exception as e: s, b = repr(e), b""; time.sleep(5)
+              t = b.decode("utf-8", "replace"); ti = re.search(r"<title[^>]*>(.*?)</title>", t, re.S)
+              return s, html.unescape(" ".join(ti.group(1).split())) if ti else "", t
+          s, ti, t = zeig(N + "GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011509"); print("WGG Gesamt", s, ti)
+          print(collections.Counter(re.sub(r"Paragraf=[^&\"]*", "Paragraf=X", html.unescape(x)) for x in re.findall(r'href="([^"]*NormDokument[^"]*)"', t)).most_common(8))
+          B = N + "NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011509"
+          for z in ["&Artikel=1&Paragraf=1", "&Artikel=1&Paragraf=14&Anlage=&Uebergangsrecht=", "&Artikel=I&Paragraf=14", "&Artikel=&Paragraf=14&Anlage=&Uebergangsrecht=", "&Paragraf=14", "&Artikel=1&Paragraf=20", "&Artikel=1&Paragraf=999"]: print(z, *zeig(B + z)[:2])
+          for g, ps in {"MRG": ["15a", "16", "30", "34a", "29", "1", "37", "33", "21", "3", "10", "24", "27", "2", "58", "53", "14", "8", "12", "12a", "43", "15", "19", "49", "39", "18", "18a", "6", "20", "17", "4", "26", "9", "45", "46a", "46", "46b", "22", "40", "44", "34", "41", "31", "42", "23", "28", "46c", "25", "7", "16b", "18c", "32", "48", "47", "49g", "18b", "35", "49a", "49d", "13", "16a", "11"], "WEG 2002": ["52", "28", "32", "36", "20", "34", "16", "29", "2", "30", "4", "18", "27", "21", "56"], "ABGB": ["1118", "1097", "1090", "1120", "1095", "364a", "1096", "1094", "1100", "1114", "1098", "1109", "1092", "1112", "1116", "1115", "1104", "1113", "1121", "1111", "1091", "1101", "1093", "1102"], "WGG": ["14", "14a", "22", "15b", "16", "15c", "14d", "13", "20", "39", "21", "15g", "15d", "18", "23", "17", "17b", "28", "14e", "14c", "15a", "1"]}.items():
+              gut, weg = 0, []
+              for p in ps:
+                  s = zeig(N + "NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=" + G[g] + "&Paragraf=" + p)[0]; time.sleep(.3)
+                  if s == 200: gut += 1
+                  else: weg.append((p, s, zeig(B + "&Artikel=1&Paragraf=" + p)[0] if g == "WGG" else ""))
+              print("=====", g, "gut", gut, "weg", len(weg), weg, flush=True)
           EOF
 
       # Fehlschläge in Folge merkt sich der Zwischenspeicher von GitHub Actions. Geht er verloren, beginnt die Zählung neu.
