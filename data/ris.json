@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21",
+ "stand": "2026-12-24",
  "quelle": "Rechtsinformationssystem des Bundes (RIS), CC BY 4.0",
  "aufbau": "Entscheidungen aus den Ketten der Rechtssätze",
  "normen": [
@@ -17845,8 +17845,8 @@
     "RS0124813",
     "RS0124812",
     "RS0124817",
-    "RS0124816",
     "RS0124814",
+    "RS0124816",
     "RS0124815"
    ],
    "schlagworte": null,
@@ -17858,8 +17858,8 @@
     "RS0124813",
     "RS0124812",
     "RS0124817",
-    "RS0124816",
     "RS0124814",
+    "RS0124816",
     "RS0124815"
    ],
    "neu_ab": "2009-04-14",
@@ -19594,8 +19594,8 @@
     "RS0070461",
     "RS0124813",
     "RS0124812",
-    "RS0124816",
     "RS0124814",
+    "RS0124816",
     "RS0050060"
    ],
    "schlagworte": null,
@@ -19603,8 +19603,8 @@
     "RS0070461": "Vgl; Beis ähnlich wie T2",
     "RS0124813": "Vgl; Beisatz: Stets ist die Prämisse zu beachten, dass die Höchstgrenze für die Überwälzbarkeit als Betriebskosten iSd § 21 MRG in jedem Fall die Angemessenheit der Hausbetreuungskosten bildet. (T2)",
     "RS0124812": "Beisatz: Die Kernelemente der zu erbringenden Leistungen bilden daher die Reinhaltung, Wartung und Beaufsichtigung des Hauses bezogen auf Arbeiten an allgemeinen Teilen der Liegenschaft und die Betreuungspflicht des Liegenschaftseigentümers gemäß § 93 StVO für die Gehsteige (so schon 5 Ob 99/06d, 5 Ob 193/07d). (T1)",
-    "RS0124816": "Vgl; Beisatz: Auch Energiekosten, die in den als Arbeitsplatz für Hausbetreuer bereitgestellten Räumlichkeiten auflaufen, und die durch diese Einrichtung verursachten Kommunikationskosten sind nicht überwälzbar. (T1)",
     "RS0124814": "Beisatz: Die Zulässigkeit einer solchen Mischform steht unter der stets zu beachtenden Prämisse, dass die Höchstgrenze für die Überwälzbarkeit als Betriebskosten iSd § 21 MRG in jedem Fall die Angemessenheit der Hausbetreuungskosten bildet. (T1)",
+    "RS0124816": "Vgl; Beisatz: Auch Energiekosten, die in den als Arbeitsplatz für Hausbetreuer bereitgestellten Räumlichkeiten auflaufen, und die durch diese Einrichtung verursachten Kommunikationskosten sind nicht überwälzbar. (T1)",
     "RS0050060": "nur T2"
    },
    "neu_ab": "2009-09-01",
@@ -21552,8 +21552,8 @@
     "RS0121431",
     "RS0069807",
     "RS0069698",
-    "RS0070742",
-    "RS0070703"
+    "RS0070703",
+    "RS0070742"
    ],
    "schlagworte": null,
    "rsa": {
@@ -21566,8 +21566,8 @@
     "RS0121431": "Vgl; Bem: Hier: Mietvertragsklausel, bei welcher insbesondere durch die zweimalige Verwendung des Wortes „etc\" unklar bleibt, welche Aufwendungen „Bewirtschaftskosten\" darstellen. (T1)",
     "RS0069807": "Auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T2)",
     "RS0069698": "Auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T4)",
-    "RS0070742": "Vgl auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T1)",
-    "RS0070703": "Vgl auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T1)"
+    "RS0070703": "Vgl auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T1)",
+    "RS0070742": "Vgl auch; Bem: Hier: Zulässigkeit von Mietvertragsklauseln. (T1)"
    },
    "rss": [
     "RS0125597"
@@ -23094,9 +23094,9 @@
     "MRG §16 Abs2",
     "MRG §13 Abs3 Satz2",
     "MRG §46 Abs2",
-    "MRG §18 Abs1",
     "MRG §15a",
     "MRG §20 Abs1 Z1 litc",
+    "MRG §18 Abs1",
     "MRG §18 ff",
     "MRG §37 Abs3 Z3",
     "WEG 2002 §32"
@@ -23108,8 +23108,8 @@
     "RS0070204",
     "RS0069757",
     "RS0069638",
-    "RS0125901",
     "RS0125899",
+    "RS0125901",
     "RS0125900",
     "RS0070018",
     "RS0070031"
@@ -23126,8 +23126,8 @@
     "RS0070031": "Vgl; Beis ähnlich wie T1"
    },
    "rss": [
-    "RS0125901",
     "RS0125899",
+    "RS0125901",
     "RS0125900"
    ],
    "neu_ab": "2010-03-25",
@@ -25231,15 +25231,15 @@
     "MRG §9",
     "WEG §16 Abs2 Z2",
     "MRG §39",
-    "AußStrG 2005 §36",
-    "MRG §37 Abs1 Z6",
     "AußStrG 2005 §36 Abs3",
     "AußStrG 2005 §36 Abs4",
     "AußStrG 2005 §57 Z4",
     "AußStrG 2005 §66 Abs1 Z2 AIIA2",
     "MRG §37",
     "WEG 2002 §52",
-    "WGG 1979 §22"
+    "WGG 1979 §22",
+    "AußStrG 2005 §36",
+    "MRG §37 Abs1 Z6"
    ],
    "rs": [
     "RS0113606",
@@ -25250,8 +25250,8 @@
     "RS0126244",
     "RS0070401",
     "RS0069704",
-    "RS0126245",
     "RS0126243",
+    "RS0126245",
     "RS0069771"
    ],
    "schlagworte": null,
@@ -25268,8 +25268,8 @@
    },
    "rss": [
     "RS0126244",
-    "RS0126245",
-    "RS0126243"
+    "RS0126243",
+    "RS0126245"
    ],
    "neu_ab": "2010-09-23",
    "veroeffentlicht": "2010-11-26"
@@ -26127,6 +26127,7 @@
     "MRG §9 Abs1 Z5",
     "MRG §9 Abs1 Z6",
     "MRG §9 Abs2 Z5",
+    "MRG §9 Abs1",
     "EG Amsterdam Art28",
     "EG Amsterdam Art49",
     "EGV Maastricht Art30",
@@ -26134,20 +26135,19 @@
     "MRG §9",
     "MRK Art10 II4",
     "MRG allg",
-    "GRC Art11",
-    "MRG §9 Abs1"
+    "GRC Art11"
    ],
    "rs": [
     "RS0113606",
     "RS0069725",
-    "RS0118670",
     "RS0118671",
+    "RS0118670",
     "RS0109368"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0118670": "Vgl; Beisatz: Die Rechtsprechung (5 Ob 199/03f) anerkennt das Grundrecht auf Informationsfreiheit ganz allgemein, sodass nicht nur „Zuwanderern“ oder Personen, die sich eine für den Beruf angeeignete besondere Bildung nach ihrer Pensionierung erhalten wollen, ein gegenüber dem Hauseigentümer durchsetzbares Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne zu gewähren ist. (T1); Beisatz: Ob die Voraussetzungen für die Duldungspflicht des Vermieters gegeben sind, hängt von den besonderen Umständen des Einzelfalls ab. (T2)",
     "RS0118671": "Beisatz: Die Rechtsprechung (5 Ob 199/03f) anerkennt das Grundrecht auf Informationsfreiheit ganz allgemein, sodass nicht nur „Zuwanderern“ oder Personen, die sich eine für den Beruf angeeignete besondere Bildung nach ihrer Pensionierung erhalten wollen, ein gegenüber dem Hauseigentümer durchsetzbares Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne zu gewähren ist. (T1); Beisatz: Ob die Voraussetzungen für die Duldungspflicht des Vermieters gegeben sind, hängt von den besonderen Umständen des Einzelfalls ab. (T2)",
+    "RS0118670": "Vgl; Beisatz: Die Rechtsprechung (5 Ob 199/03f) anerkennt das Grundrecht auf Informationsfreiheit ganz allgemein, sodass nicht nur „Zuwanderern“ oder Personen, die sich eine für den Beruf angeeignete besondere Bildung nach ihrer Pensionierung erhalten wollen, ein gegenüber dem Hauseigentümer durchsetzbares Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne zu gewähren ist. (T1); Beisatz: Ob die Voraussetzungen für die Duldungspflicht des Vermieters gegeben sind, hängt von den besonderen Umständen des Einzelfalls ab. (T2)",
     "RS0109368": "Beis wie T3 nur: Die Errichtung einer Satellitenempfangsanlage kann einem Mieter nicht allein mit dem Argument verwehrt werden, ihm stehe ohnehin die Möglichkeit des Anschlusses an ein im Haus bereits vorhandenes Telekabel offen. (T4); Beisatz: Die Rechtsprechung (5 Ob 199/03f) anerkennt das Grundrecht auf Informationsfreiheit ganz allgemein, sodass nicht nur „Zuwanderern“ oder Personen, die sich eine für den Beruf angeeignete besondere Bildung nach ihrer Pensionierung erhalten wollen, ein gegenüber dem Hauseigentümer durchsetzbares Recht auf Nutzung der Empfangsmöglichkeiten einer Parabolantenne zu gewähren ist. (T5); Beisatz: Ob die Voraussetzungen für die Duldungspflicht des Vermieters gegeben sind, hängt von den besonderen Umständen des Einzelfalls ab. (T6)"
    },
    "neu_ab": "2010-11-16",
@@ -27216,8 +27216,8 @@
     "RS0124474",
     "RS0070470",
     "RS0110522",
-    "RS0126629",
-    "RS0126630"
+    "RS0126630",
+    "RS0126629"
    ],
    "schlagworte": null,
    "rsa": {
@@ -27226,12 +27226,12 @@
     "RS0124474": "nur T2; Veröff: SZ 2011/20",
     "RS0070470": "Auch; nur T7; Veröff: SZ 2011/20",
     "RS0110522": "Auch; Beis wie T4 nur: Bei der angemessenen Berücksichtigung des Verbesserungsaufwandes ist dem Gericht ein weiter Beurteilungsspielraum gegeben. (T6); Veröff: SZ 2011/20",
-    "RS0126629": "Veröff: SZ 2011/20",
-    "RS0126630": "Veröff: SZ 2011/20"
+    "RS0126630": "Veröff: SZ 2011/20",
+    "RS0126629": "Veröff: SZ 2011/20"
    },
    "rss": [
-    "RS0126629",
-    "RS0126630"
+    "RS0126630",
+    "RS0126629"
    ],
    "neu_ab": "2011-02-22",
    "veroeffentlicht": "2011-03-24"
@@ -32131,12 +32131,12 @@
     "ABGB §1041 CIII",
     "ABGB §879 BIIg",
     "KSchG §9",
+    "ABGB §1098 IIb",
     "ABGB §1096 Abs1 Satz2 A2",
     "ABGB §1096 Abs1 Satz2 C",
     "ABGB §1096 Abs1 Satz3 A2",
     "ABGB §1096 Abs1 Satz3 C",
     "KSchG §28 Abs1",
-    "ABGB §1098 IIb",
     "ABGB §1098 IId",
     "MRG §9",
     "WEG 1975 §14 Abs1 Z1"
@@ -32159,8 +32159,8 @@
     "RS0030286",
     "RS0122542",
     "RS0127698",
-    "RS0127697",
     "RS0127700",
+    "RS0127697",
     "RS0127699",
     "RS0116140"
    ],
@@ -32183,8 +32183,8 @@
     "RS0030286": "Vgl; Beisatz: Kommt die Fiktion gemäß § 34 Abs 2, § 35 Abs 1 MRG zum Tragen, hat der Vermieter für deren Dauer weiterhin Anspruch auf den vertraglichen Mietzins, für die Zeit einer allfälligen weiteren titellosen Benützung auf Zahlung eines auf § 1041 ABGB gestützten Benützungsentgelts. (T2); Auch Beis wie T1<br/>Veröff: SZ 2012/20",
     "RS0122542": "Vgl aber; Vgl Beis wie T2<br/>Veröff: SZ 2012/20",
     "RS0127698": "Veröff: SZ 2012/20",
-    "RS0127697": "Beisatz: Da die Klausel ‑ bei „kundenfeindlichster“ Auslegung - auch eine Einschränkung der Erhaltungspflicht des Vermieters im Vollanwendungsbereich enthält, verstößt sie zusätzlich gegen § 3 Abs 2 Z 1 MRG. (T1)<br/>Bem: Klausel 18. (T2)<br/>Veröff: SZ 2012/20",
     "RS0127700": "Veröff: SZ 2012/20",
+    "RS0127697": "Beisatz: Da die Klausel ‑ bei „kundenfeindlichster“ Auslegung - auch eine Einschränkung der Erhaltungspflicht des Vermieters im Vollanwendungsbereich enthält, verstößt sie zusätzlich gegen § 3 Abs 2 Z 1 MRG. (T1)<br/>Bem: Klausel 18. (T2)<br/>Veröff: SZ 2012/20",
     "RS0127699": "Veröff: SZ 2012/20",
     "RS0116140": "Auch<br/>Veröff: SZ 2012/20"
    },
@@ -32192,8 +32192,8 @@
     "RS0127701",
     "RS0127703",
     "RS0127698",
-    "RS0127697",
     "RS0127700",
+    "RS0127697",
     "RS0127699"
    ],
    "neu_ab": "2012-02-27",
@@ -43058,8 +43058,8 @@
     "RS0070485",
     "RS0116912",
     "RS0116942",
-    "RS0117376",
-    "RS0117374"
+    "RS0117374",
+    "RS0117376"
    ],
    "schlagworte": null,
    "rsa": {
@@ -45019,13 +45019,13 @@
    ],
    "rs": [
     "RS0069690",
-    "RS0117532",
-    "RS0117533"
+    "RS0117533",
+    "RS0117532"
    ],
    "schlagworte": null,
    "rsa": {
-    "RS0117532": "Auch; Beisatz: Reinigung der Dachrinne von Laub, Schutt und Taubenkot. (T1)",
-    "RS0117533": "Auch; Beisatz: Reinigung der Dachrinne von Laub, Schutt und Taubenkot. (T1)<br/>"
+    "RS0117533": "Auch; Beisatz: Reinigung der Dachrinne von Laub, Schutt und Taubenkot. (T1)<br/>",
+    "RS0117532": "Auch; Beisatz: Reinigung der Dachrinne von Laub, Schutt und Taubenkot. (T1)"
    },
    "neu_ab": "2015-02-24",
    "veroeffentlicht": "2015-05-16"
@@ -48262,25 +48262,25 @@
     "MRG §18a",
     "MRG §19 Abs3",
     "MRG §18",
+    "MRG §18b",
     "MRG §37 Abs1 Z10",
-    "MRG §18a Abs2",
-    "MRG §18b"
+    "MRG §18a Abs2"
    ],
    "rs": [
     "RS0070476",
     "RS0070224",
+    "RS0130414",
     "RS0130413",
-    "RS0130415",
-    "RS0130414"
+    "RS0130415"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0070476": "Auch; Beis wie T13"
    },
    "rss": [
+    "RS0130414",
     "RS0130413",
-    "RS0130415",
-    "RS0130414"
+    "RS0130415"
    ],
    "neu_ab": "2015-10-30",
    "veroeffentlicht": "2015-12-19"
@@ -49898,8 +49898,8 @@
     "MRG §3 Abs2 Z2",
     "WEG 1975 §14",
     "WEG 2002 §28 Abs1",
-    "MRG §49e Abs9",
     "MRG §8 Abs3",
+    "MRG §49e Abs9",
     "MRG §3 Abs1",
     "MRG §3 ABs2",
     "MRG §6"
@@ -49911,8 +49911,8 @@
     "RS0115742",
     "RS0108772",
     "RS0083089",
-    "RS0130829",
     "RS0130830",
+    "RS0130829",
     "RS0126512"
    ],
    "schlagworte": null,
@@ -49923,13 +49923,13 @@
     "RS0115742": "Auch; Veröff: SZ 2016/30",
     "RS0108772": "Auch; Veröff: SZ 2016/30",
     "RS0083089": "Auch; Beis wie T8; Veröff: SZ 2016/30",
-    "RS0130829": "Veröff: SZ 2016/30",
     "RS0130830": "Veröff: SZ 2016/30",
+    "RS0130829": "Veröff: SZ 2016/30",
     "RS0126512": "Auch; Veröff: SZ 2016/30"
    },
    "rss": [
-    "RS0130829",
-    "RS0130830"
+    "RS0130830",
+    "RS0130829"
    ],
    "neu_ab": "2016-03-16",
    "veroeffentlicht": "2016-04-05"
@@ -56229,11 +56229,11 @@
     "RS0124813",
     "RS0124812",
     "RS0124817",
-    "RS0131878",
     "RS0131879",
+    "RS0131878",
     "RS0111508",
-    "RS0124816",
     "RS0124814",
+    "RS0124816",
     "RS0069997"
    ],
    "schlagworte": null,
@@ -56242,16 +56242,16 @@
     "RS0124813": "Veröff: SZ 2017/147",
     "RS0124812": "Veröff: SZ 2017/147",
     "RS0124817": "Veröff: SZ 2017/147",
-    "RS0131878": "Veröff: SZ 2017/147",
     "RS0131879": "Veröff: SZ 2017/147",
+    "RS0131878": "Veröff: SZ 2017/147",
     "RS0111508": "Auch; Veröff: SZ 2017/147",
-    "RS0124816": "Veröff: SZ 2017/147",
     "RS0124814": "Veröff: SZ 2017/147",
+    "RS0124816": "Veröff: SZ 2017/147",
     "RS0069997": "Auch; Veröff: SZ 2017/147"
    },
    "rss": [
-    "RS0131878",
-    "RS0131879"
+    "RS0131879",
+    "RS0131878"
    ],
    "neu_ab": "2017-12-21",
    "veroeffentlicht": "2018-03-11"
@@ -61919,23 +61919,23 @@
     "MRG §27",
     "VersVG §165a",
     "MRG §27 Abs1 Z5",
-    "MRG 27",
     "MRG §27 Abs2 litb",
+    "MRG 27",
     "MRG §27 Abs1 Z1"
    ],
    "rs": [
     "RS0033737",
     "RS0079716",
-    "RS0079718",
     "RS0079715",
     "RS0079717",
+    "RS0079718",
     "RS0069951"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0033737": "Beis wie T6; Beis wie T7; Beis wie T11",
-    "RS0079718": "Vgl",
     "RS0079717": "Auch",
+    "RS0079718": "Vgl",
     "RS0069951": "Vgl aber; nur T1"
    },
    "neu_ab": "2019-04-25",
@@ -65496,16 +65496,16 @@
    ],
    "rs": [
     "RS0034039",
-    "RS0133223",
-    "RS0133222"
+    "RS0133222",
+    "RS0133223"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0034039": "Vgl; Beisatz: Hier: Fiktive Anrechnung unterlassener, aber rechtskräftig bewilligter Einhebung von Erhaltungs‑ und Verbesserungsbeiträgen nach § 14 WGG. (T2)"
    },
    "rss": [
-    "RS0133223",
-    "RS0133222"
+    "RS0133222",
+    "RS0133223"
    ],
    "neu_ab": "2020-07-21",
    "veroeffentlicht": "2020-10-22"
@@ -79274,8 +79274,8 @@
     "MRG §37",
     "WEG 2002 §52",
     "WGG 1979 §22",
-    "MRG §37 Abs1 Z8",
     "MRG §16 Abs8",
+    "MRG §37 Abs1 Z8",
     "MRG idF 3.WÄG §16 Abs8",
     "MRG idF 3.WÄG §26 Abs3",
     "MRG idF WRN 2000 §26 Abs4",
@@ -79283,8 +79283,8 @@
    ],
    "rs": [
     "RS0005948",
-    "RS0135311",
     "RS0135312",
+    "RS0135311",
     "RS0109837"
    ],
    "schlagworte": null,
@@ -79293,8 +79293,8 @@
     "RS0109837": "vgl; Beisatz: Die Präklusivfrist nach § 16 Abs 8 MRG ist auch auf \"Altverträge\" anzuwenden, die bereits vor Inkrafttreten des MRG abgeschlossen wurden. (T15)"
    },
    "rss": [
-    "RS0135311",
-    "RS0135312"
+    "RS0135312",
+    "RS0135311"
    ],
    "neu_ab": "2025-01-30",
    "veroeffentlicht": "2025-02-24"
@@ -85148,7 +85148,8 @@
     "RS0069987": "Beisatz wie T17<br/>Beisatz: Hier: Verbandsverfahren zu Betriebskostenklauseln (T31)",
     "RS0070297": "nur T3; Beisatz wie T4; Beisatz wie T10<br/>Beisatz: Hier: Verbandsverfahren zu Betriebskostenklauseln (T17)"
    },
-   "neu_ab": "2026-12-21"
+   "neu_ab": "2026-12-21",
+   "veroeffentlicht": null
   },
   {
    "id": "JJT_20260929_OGH0002_0060OB00153_25F0000_000",
