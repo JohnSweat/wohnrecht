@@ -6784,14 +6784,14 @@
   "text": "Die von der Verwaltungsbehörde wegen Baugebrechen verfügte Anordnung des Abbruchs der Baulichkeit, die Bestandgegenstand ist oder der sich der Bestandgegenstand befindet, bewirkt nur und erst dann gemäß § 1112 ABGB die Auflösung des Bestandgegenstandes, wenn feststeht, dass die Baugebrechen nicht beseitigt werden können oder vom Bestandgeber nicht beseitigt werden müssen.",
   "geladen": "2026-11-18"
  },
- "RS0122971": {
-  "id": "JJR_20080108_OGH0002_0050OB00192_07G0000_002",
-  "text": "Ist eine „erhaltende\" Sanierung ausgeschlossen und sind praktisch einem Neubau gleichkommende Maßnahmen erforderlich, was zum „rechtlichen Untergang\" des Mietobjekts im Sinn des § 29 Abs 1 Z 2 MRG iVm § 1112 ABGB führt, dann kann sich der Bestandnehmer infolge Beendigung des Bestandverhältnisses nicht mehr erfolgreich auf § 3 Abs 3 Z 2 MRG berufen.",
-  "geladen": "2026-11-18"
- },
  "RS0122970": {
   "id": "JJR_20080108_OGH0002_0050OB00192_07G0000_001",
   "text": "Ein Abbruchauftrag wegen Baugebrechen ist dann endgültig und bindend, wenn entweder die Baugebrechen, die zur Bescheiderlassung geführt haben, aus technischen Gründen nicht behoben werden können oder wenn der Bestandgeber sie nicht behebt und hiezu auch nicht verpflichtet ist.",
+  "geladen": "2026-11-18"
+ },
+ "RS0122971": {
+  "id": "JJR_20080108_OGH0002_0050OB00192_07G0000_002",
+  "text": "Ist eine „erhaltende\" Sanierung ausgeschlossen und sind praktisch einem Neubau gleichkommende Maßnahmen erforderlich, was zum „rechtlichen Untergang\" des Mietobjekts im Sinn des § 29 Abs 1 Z 2 MRG iVm § 1112 ABGB führt, dann kann sich der Bestandnehmer infolge Beendigung des Bestandverhältnisses nicht mehr erfolgreich auf § 3 Abs 3 Z 2 MRG berufen.",
   "geladen": "2026-11-18"
  },
  "RS0069990": {
@@ -8649,14 +8649,14 @@
   "text": "Ausgenommen bei Mietobjekten nach § 1 Abs 4 und 5 MRG durchbricht § 7 MRG die Vorschrift des § 1112 ABGB über das Erlöschen der Mietverhältnisse durch Untergang der Bestandsache.",
   "geladen": "2026-11-18"
  },
- "RS0133223": {
-  "id": "JJR_20200721_OGH0002_0050OB00115_20B0000_002",
-  "text": "Bei der Berechnung eines allfälligen EVB‑Passivums hat sich die GBV, die verpflichtet ist, EVB vorzuschreiben, einen rechtskräftig bewilligten Erhöhungsbetrag des EVB für die Zwecke der Ermittlung eines Deckungsfehlbetrags im Verfahren nach § 14 Abs 2 WGG soweit anrechnen zu lassen, als sie diesen Erhöhungsbetrag tatsächlich zur Finanzierung von dem Erhöhungsverfahren zugrunde liegenden Erhaltungsarbeiten verwenden hätte können.",
-  "geladen": "2026-11-18"
- },
  "RS0133222": {
   "id": "JJR_20200721_OGH0002_0050OB00115_20B0000_001",
   "text": "Die Berücksichtigung von Beträgen, die zu einem EVB‑Passivum geführt haben, hat bei Berechnung des Deckungserfordernisses in einem Verfahren nach § 14 Abs 2 WGG aF nicht zur Voraussetzung, dass die GBV die in § 14d Abs 4 und 6 WGG aF vorgesehenen Formvorschriften vor Durchführung der vorfinanzierten Erhaltungsarbeiten eingehalten hat. Die GBV hat allerdings zu beweisen, dass sie den EVB im Sinn des § 14d Abs 7 WGG widmungsgemäß für Erhaltungsarbeiten verwendet hat.",
+  "geladen": "2026-11-18"
+ },
+ "RS0133223": {
+  "id": "JJR_20200721_OGH0002_0050OB00115_20B0000_002",
+  "text": "Bei der Berechnung eines allfälligen EVB‑Passivums hat sich die GBV, die verpflichtet ist, EVB vorzuschreiben, einen rechtskräftig bewilligten Erhöhungsbetrag des EVB für die Zwecke der Ermittlung eines Deckungsfehlbetrags im Verfahren nach § 14 Abs 2 WGG soweit anrechnen zu lassen, als sie diesen Erhöhungsbetrag tatsächlich zur Finanzierung von dem Erhöhungsverfahren zugrunde liegenden Erhaltungsarbeiten verwenden hätte können.",
   "geladen": "2026-11-18"
  },
  "RS0118666": {
@@ -9352,11 +9352,6 @@
   "text": "Wie die zur Annahme des Bestehens einer Wohngemeinschaft und Wirtschaftsgemeinschaft maßgeblichen Kriterien im konkreten Fall zu gewichten sind, hängt von den Umständen des Einzelfalles ab.",
   "geladen": "2026-11-18"
  },
- "RS0079718": {
-  "id": "JJR_19951128_OGH0002_0050OB00136_9500000_004",
-  "text": "Die bloße Bereitschaft, mit den vom Altmieter präsentierten Nachmietern einen Mietvertrag abzuschließen, ohne diesen Nachmietern - etwa bei der Höhe des Mietzinses - eine bessere Rechtsposition zu verschaffen als sie jeder beliebige Nachmieter hätte beanspruchen können, stellt keine gleichwertige Gegenleistung im Sinne des § 27 Abs 1 Z 1 MRG dar. Im konkreten Fall kommt dazu, daß die Antragsgegner selbst keinerlei Interesse bekundeten, der Antragstellerin die gemäß § 10 MRG ersatzfähigen Investitionen abzulösen. Die Antragstellerin war also zur Wahrung ihres Ersatzanspruches nach § 10 Abs 1 MRG ohnehin gehalten, sich um einen Nachmieter umzuschauen (§ 10 Abs 5 Z 1 MRG). Auch das mindert den \"Wert\" der Bereitschaft der Antragsgegner, die ihr von der Antragstellerin präsentierten Nachmieter zu akzeptieren.",
-  "geladen": "2026-11-18"
- },
  "RS0079715": {
   "id": "JJR_19951128_OGH0002_0050OB00136_9500000_001",
   "text": "Eine schematische Gleichsetzung jedes vom weichenden Mieter dem Vermieter für die Zustimmung zum Mieterwechsel bezahlten Entgelts mit den durch § 27 Abs 1 Z 5 MRG unter dem Gesichtspunkt der Sittenwidrigkeit verbotenen Ablösen wird dem Regelungszweck der genannten Norm nicht gerecht. Es ist vielmehr jeweils zu hinterfragen, welche zusätzlichen Argumente den Ausschlag für die Erfüllung des Verbotstatbestandes des § 27 Abs 1 Z 5 MRG gegeben haben.",
@@ -9365,6 +9360,11 @@
  "RS0079717": {
   "id": "JJR_19951128_OGH0002_0050OB00136_9500000_003",
   "text": "Eine nicht durch einen äquivalenten Leistungsaustausch gerechtfertigte Ablöse läßt der Gesetzgeber nur ausnahmsweise, etwa beim Verzicht des Vermieters auf bestimmte Kündigungsgründe (§ 27 Abs 2 lit b MRG), gelten. Auch im gegenständlichen Ablösefall - Entgelt für die Zustimmung des Vermieters zum Mieterwechsel (hier: Präsentationsrecht beziehungsweise nur das Recht auf Nachmieterbenennung ohne jede Festlegung der Vertragsbedingungen) - für den der Gesetzgeber keine Ausnahmeregelung getroffen hat, müßte daher ein Austausch vermögenswerter Leistungen nachgewiesen sein, um dem Mieter die Rückforderung des Geleisteten zu versagen.",
+  "geladen": "2026-11-18"
+ },
+ "RS0079718": {
+  "id": "JJR_19951128_OGH0002_0050OB00136_9500000_004",
+  "text": "Die bloße Bereitschaft, mit den vom Altmieter präsentierten Nachmietern einen Mietvertrag abzuschließen, ohne diesen Nachmietern - etwa bei der Höhe des Mietzinses - eine bessere Rechtsposition zu verschaffen als sie jeder beliebige Nachmieter hätte beanspruchen können, stellt keine gleichwertige Gegenleistung im Sinne des § 27 Abs 1 Z 1 MRG dar. Im konkreten Fall kommt dazu, daß die Antragsgegner selbst keinerlei Interesse bekundeten, der Antragstellerin die gemäß § 10 MRG ersatzfähigen Investitionen abzulösen. Die Antragstellerin war also zur Wahrung ihres Ersatzanspruches nach § 10 Abs 1 MRG ohnehin gehalten, sich um einen Nachmieter umzuschauen (§ 10 Abs 5 Z 1 MRG). Auch das mindert den \"Wert\" der Bereitschaft der Antragsgegner, die ihr von der Antragstellerin präsentierten Nachmieter zu akzeptieren.",
   "geladen": "2026-11-18"
  },
  "RS0069951": {
@@ -10381,14 +10381,14 @@
   "text": "\"Verbesserungsarbeit\" strebt an, aus dem bestehenden Zustand einen besseren, vorteilhafteren, aus verschiedenen Gründen positiver bewerteten zu machen (Krejci in: Korinek-Krejci, Handbuch zum MRG, 238). Dies kann nicht abstrakt, sondern nur unter Berücksichtigung aller im Einzelfall die Erreichung dieses Zustandes fördernden oder hindernden Umstände beurteilt werden.",
   "geladen": "2026-11-18"
  },
- "RS0131982": {
-  "id": "JJR_20180221_OGH0002_0030OB00013_18K0000_003",
-  "text": "Bei der Zurverfügungstellung von Firmendomizilen ohne räumliche Unterbringung handelt es sich schon begrifflich um keine „Überlassung des Mietgegenstands“ iSd § 30 Abs 2 Z 4 MRG.",
-  "geladen": "2026-11-18"
- },
  "RS0131981": {
   "id": "JJR_20180221_OGH0002_0030OB00013_18K0000_002",
   "text": "Wenn der Vermieter dem Mieter die Betriebskosten gemäß § 21 Abs 4 MRG vorschreibt, wäre es nicht sachgerecht, bei der Ermittlung der Höhe der Mietzinszahlung des Beklagten im Zeitpunkt der Aufkündigung nur darauf abzustellen, ob er in diesem Monat Betriebskosten zu zahlen hatte; vielmehr erscheint es geboten, für den Monat der Zustellung der Aufkündigung ein Zwölftel der in den letzten zwölf Monaten vor der Aufkündigung insgesamt vorgeschriebenen Betriebskosten anzusetzen.",
+  "geladen": "2026-11-18"
+ },
+ "RS0131982": {
+  "id": "JJR_20180221_OGH0002_0030OB00013_18K0000_003",
+  "text": "Bei der Zurverfügungstellung von Firmendomizilen ohne räumliche Unterbringung handelt es sich schon begrifflich um keine „Überlassung des Mietgegenstands“ iSd § 30 Abs 2 Z 4 MRG.",
   "geladen": "2026-11-18"
  },
  "RS0070671": {
@@ -10401,14 +10401,14 @@
   "text": "Ist die durchschnittliche Dauer eines auf unbestimmte Zeit geschlossenen Untermietverhältnisses länger als die voraussichtliche Nutzungsdauer der dem Untermieter zugutekommenden Investitionen des Hausmieters, dann ist der Gebrauchswert im Zeitpunkt der Untervermietung unter Berücksichtigung einer nach betriebswirtschaftlichen Grundsätzen vorzunehmenden Verzinsung des darin ausgedrückten Kapitals auf die der durchschnittlichen Vertragsdauer entsprechende Anzahl der Mietzinsperioden umzulegen. Wenn aber die durchschnittliche Vertragsdauer kürzer als die Nutzungsdauer oder dieser gleich ist, wird durch letztere die Anzahl der Mietzinsperioden bestimmt, auf die der Gebrauchswert (zuzüglich Verzinsung) umzulegen ist.",
   "geladen": "2026-11-18"
  },
- "RS0131941": {
-  "id": "JJR_20180220_OGH0002_0040OB00016_18H0000_002",
-  "text": "Ein besonderer Grund, der für die Notwendigkeit eigener Mietrechte eines Minderjährigen spricht, kann auch darin gelegen sein, dass ein allenfalls bestehender familienrechtlicher Wohnungsanspruch nicht durchsetzbar ist.",
-  "geladen": "2026-11-18"
- },
  "RS0131940": {
   "id": "JJR_20180220_OGH0002_0040OB00016_18H0000_001",
   "text": "Im gerichtlichen Aufkündigungsverfahren nach § 30 Abs 2 Z 5 MRG sind die Eintrittsvoraussetzungen für jede potenziell eintrittsberechtigte Person konkret zu prüfen. Die gerichtliche Prüfung wird dabei durch die Einwendungen begrenzt. Sie erfasst nicht auch dritte Personen, deren mögliche Eintrittsrechte nicht zum Gegenstand der Einwendungen gemacht werden.",
+  "geladen": "2026-11-18"
+ },
+ "RS0131941": {
+  "id": "JJR_20180220_OGH0002_0040OB00016_18H0000_002",
+  "text": "Ein besonderer Grund, der für die Notwendigkeit eigener Mietrechte eines Minderjährigen spricht, kann auch darin gelegen sein, dass ein allenfalls bestehender familienrechtlicher Wohnungsanspruch nicht durchsetzbar ist.",
   "geladen": "2026-11-18"
  },
  "RS0070032": {
@@ -10496,14 +10496,14 @@
   "text": "Maßgeblich ist nur die ausreichende rechtliche Absicherung, auf eine Gleichwertigkeit der aufgekündigten Wohnung, mit jener auf die der Eintrittsberechtigte verwiesen werden kann, kommt es nicht an.",
   "geladen": "2026-11-18"
  },
- "RS0131878": {
-  "id": "JJR_20171221_OGH0002_0050OB00138_17F0000_001",
-  "text": "Aufwendungen für den Betriebsrat iSd § 134b ArbVG stellen – zusätzlich zu den in § 23 MRG aufgezählten Aufwendungen – Betriebskosten dar.",
-  "geladen": "2026-11-18"
- },
  "RS0131879": {
   "id": "JJR_20171221_OGH0002_0050OB00138_17F0000_002",
   "text": "Die für die Anschaffung von diversen Einrichtungsgegenständen (Regale, Schreibtische, Sessel, Türgarderobe, Spiegelschrank), von Büromaterial (Stifte, Textmarker, Schreibblock, Papier, Schere) und Bürogeräten (PC samt Internetprogrammen, Drucker, Kopierer) für ein Hausbetreuungszentrum aufgewendeten Kosten können nicht als Betriebskosten überwälzt werden.",
+  "geladen": "2026-11-18"
+ },
+ "RS0131878": {
+  "id": "JJR_20171221_OGH0002_0050OB00138_17F0000_001",
+  "text": "Aufwendungen für den Betriebsrat iSd § 134b ArbVG stellen – zusätzlich zu den in § 23 MRG aufgezählten Aufwendungen – Betriebskosten dar.",
   "geladen": "2026-11-18"
  },
  "RS0111508": {
@@ -10520,20 +10520,20 @@
   "text": "Überwälzbar sind gemäß § 21 Abs 1 Z 8 MRG alle zur Abgeltung von Entgelts- und Ersatzansprüchen des Hausbesorgers geleisteten Zahlungen, sofern sich diese Ansprüche auf den im HBG geregelten Aufgabenbereich des Hausbesorgers beziehen. Dazu gehören auch die einer besonderen Vereinbarung überlassenen Entlohnungsansprüche des Hausbesorgers nach § 12 HBG für andere Dienstleistungen, die mit dem Hausbetrieb im Zusammenhang stehen (§ 4 Abs 3 HBG). Die Kosten der für solche Dienstleistungen erforderlichen Geräte und Materialien sind zu den überwälzbaren Betriebskosten zu zählen, wenn es sich um nicht besonders ins Gewicht fallende Ausgaben handelt. Anschaffungskosten für teures technisches Gerät oder für Gegenstände, von denen es nicht als üblich angesehen werden kann, daß sie dem Hausbesorger vom Vermieter zur Verfügung gestellt werden, sind daher als Erhaltungsaufwand und nicht als Betriebskosten zu behandeln.",
   "geladen": "2026-11-18"
  },
- "RS0124816": {
-  "id": "JJR_20090414_OGH0002_0050OB00270_08D0000_005",
-  "t": {
-   "T1": "Auch Energiekosten, die in den als Arbeitsplatz für Hausbetreuer bereitgestellten Räumlichkeiten auflaufen, und die durch diese Einrichtung verursachten Kommunikationskosten sind nicht überwälzbar."
-  },
-  "text": "Kosten, die aus der im AschG normierten Pflicht, Arbeitsstätten entsprechend den Vorschriften dieses Bundesgesetzes sowie den dazu erlassenen Verordnungen (zB der AStV) und entsprechend den für sie geltenden behördlichen Vorschreibungen einzurichten und zu betreiben, resultieren, fallen nicht unter § 23 Abs 2 lit a MRG und sind daher nicht überwälzbar.",
-  "geladen": "2026-11-18"
- },
  "RS0124814": {
   "id": "JJR_20090414_OGH0002_0050OB00270_08D0000_003",
   "t": {
    "T1": "Die Zulässigkeit einer solchen Mischform steht unter der stets zu beachtenden Prämisse, dass die Höchstgrenze für die Überwälzbarkeit als Betriebskosten iSd § 21 MRG in jedem Fall die Angemessenheit der Hausbetreuungskosten bildet."
   },
   "text": "Eine Mischform der Hausbetreuung ist zulässig. Diesfalls setzt sich die Betriebskostenposition für Hausbetreuung eben aus mehreren unterschiedlichen Komponenten zusammen (so schon 5 Ob 99/06d, 5 Ob 193/07d).",
+  "geladen": "2026-11-18"
+ },
+ "RS0124816": {
+  "id": "JJR_20090414_OGH0002_0050OB00270_08D0000_005",
+  "t": {
+   "T1": "Auch Energiekosten, die in den als Arbeitsplatz für Hausbetreuer bereitgestellten Räumlichkeiten auflaufen, und die durch diese Einrichtung verursachten Kommunikationskosten sind nicht überwälzbar."
+  },
+  "text": "Kosten, die aus der im AschG normierten Pflicht, Arbeitsstätten entsprechend den Vorschriften dieses Bundesgesetzes sowie den dazu erlassenen Verordnungen (zB der AStV) und entsprechend den für sie geltenden behördlichen Vorschreibungen einzurichten und zu betreiben, resultieren, fallen nicht unter § 23 Abs 2 lit a MRG und sind daher nicht überwälzbar.",
   "geladen": "2026-11-18"
  },
  "RS0069997": {
@@ -11625,14 +11625,14 @@
   "text": "Die Mietzinsüberprüfung zufolge § 46 Abs 2 MRG erfasst nur eine sich aus der Anhebung ergebende Unwirksamkeit des Hauptmietzinses, eröffnet jedoch nicht zusätzlich und selbstständig ein Recht auf Überprüfung auch der bis dahin maßgeblich gewesenen Mietzinsvereinbarung. Sofern daher der Antragsteller nicht konkret darlegt, dass ihm auch noch ein nicht präkludiertes Recht auf Überprüfung der zum Zeitpunkt seines Mietvertragseintritts maßgeblichen Mietzinsvereinbarung zustünde und sich die vom Antragsgegner vorgenommene Anhebung als gänzlich unberechtigt erweist, wird der zu diesem Zeitpunkt vereinbart gewesene Hauptmietzins als der zum Eintrittszeitpunkt zulässig gewesene festzustellen sein.",
   "geladen": "2026-11-18"
  },
- "RS0130230": {
-  "id": "JJR_20150714_OGH0002_0050OB00232_14Z0000_002",
-  "text": "Die Regelung des § 14 Abs 2 WGG ist erkennbar den §§ 18ff MRG nachgebildet.",
-  "geladen": "2026-11-18"
- },
  "RS0130229": {
   "id": "JJR_20150714_OGH0002_0050OB00232_14Z0000_001",
   "text": "Die GBV ist im Fall einer Antragstellung nach § 14 Abs 2 WGG berechtigt, ein EVB‑Passivum im Rahmen der Berechnung des Deckungsfehlbetrags geltend zu machen. Als EVB‑Passivum kann die GBV die Berücksichtigung jener Beträge ansprechen, die sie für Zwecke verwendet hat, für die der EVB gesetzlich vorgesehen ist.",
+  "geladen": "2026-11-18"
+ },
+ "RS0130230": {
+  "id": "JJR_20150714_OGH0002_0050OB00232_14Z0000_002",
+  "text": "Die Regelung des § 14 Abs 2 WGG ist erkennbar den §§ 18ff MRG nachgebildet.",
   "geladen": "2026-11-18"
  },
  "RS0069988": {
@@ -13044,14 +13044,14 @@
   "text": "Im Verfahren auf Beseitigung eines Mehrheitsbeschlusses führt das passive Verhalten der übrigen Mit‑ und Wohnungseigentümer nach Billigkeitserwägungen zu deren Kostenersatzpflicht.",
   "geladen": "2026-11-18"
  },
- "RS0127707": {
-  "id": "JJR_20111213_OGH0002_0050OB00117_11H0000_001",
-  "text": "Ein Anspruch auf Legung von Einzelrechnungen und deren Überprüfbarkeit auf ihre Angemessenheit besteht nach dem Wesen eines Generalunternehmervertrags nicht, sodass nur qualitative und quantitative Minderleistungen im Verhältnis zum Leistungsverzeichnis eingewendet werden können.",
-  "geladen": "2026-11-18"
- },
  "RS0127708": {
   "id": "JJR_20111213_OGH0002_0050OB00117_11H0000_002",
   "text": "Der Berechnung des zulässigen Entgelts sind neben den „eigentlichen“ Baukosten auch die „sonstigen Kosten“ des § 13 Abs 2 Z 3 WGG zugrunde zu legen. Unter diesem Aspekt ist eine behauptete Doppelverrechnung durch pauschal in Rechnung gestellte Bauverwaltungskosten, Planungskosten und Kosten örtlicher Bauaufsicht mit den Baukosten beachtlich. § 4 Abs 1 ERVO 1994 regelt nämlich in Ausführung des § 13 WGG, dass derartige Kosten (nur) insoweit zugrunde zu legen sind, als sie nicht schon bei den in §§ 1 bis 3 ERVO aufgezählten Kosten (etwa Baukosten) Berücksichtigung fanden. Technische Eigenleistungen (§ 4 Abs 5 Z 1 ERVO 1994) dürfen (nur) soweit der Entgeltbildung zu Grunde gelegt werden, als sie nicht durch Bauverwaltungskosten (§ 4 Abs 3 ERVO 1994) abgegolten sind.",
+  "geladen": "2026-11-18"
+ },
+ "RS0127707": {
+  "id": "JJR_20111213_OGH0002_0050OB00117_11H0000_001",
+  "text": "Ein Anspruch auf Legung von Einzelrechnungen und deren Überprüfbarkeit auf ihre Angemessenheit besteht nach dem Wesen eines Generalunternehmervertrags nicht, sodass nur qualitative und quantitative Minderleistungen im Verhältnis zum Leistungsverzeichnis eingewendet werden können.",
   "geladen": "2026-11-18"
  },
  "RS0125911": {

@@ -10677,8 +10677,8 @@
    ],
    "rs": [
     "RS0027764",
-    "RS0122971",
     "RS0122970",
+    "RS0122971",
     "RS0069990"
    ],
    "schlagworte": null,
@@ -10687,8 +10687,8 @@
     "RS0069990": "Auch; Beisatz: Ist eine „erhaltende\" Sanierung ausgeschlossen und sind praktisch einem Neubau gleichkommende Maßnahmen erforderlich, was zum „rechtlichen Untergang\" des Mietobjekts im Sinn des § 29 Abs 1 Z 2 MRG iVm § 1112 ABGB führt, dann kann sich der Bestandnehmer infolge Beendigung des Bestandverhältnisses nicht mehr erfolgreich auf § 3 Abs 3 Z 2 MRG berufen. (T2)"
    },
    "rss": [
-    "RS0122971",
-    "RS0122970"
+    "RS0122970",
+    "RS0122971"
    ],
    "neu_ab": "2008-01-08",
    "veroeffentlicht": "2008-02-07"
@@ -17845,8 +17845,8 @@
     "RS0124813",
     "RS0124812",
     "RS0124817",
-    "RS0124816",
     "RS0124814",
+    "RS0124816",
     "RS0124815"
    ],
    "schlagworte": null,
@@ -17858,8 +17858,8 @@
     "RS0124813",
     "RS0124812",
     "RS0124817",
-    "RS0124816",
     "RS0124814",
+    "RS0124816",
     "RS0124815"
    ],
    "neu_ab": "2009-04-14",
@@ -19594,8 +19594,8 @@
     "RS0070461",
     "RS0124813",
     "RS0124812",
-    "RS0124816",
     "RS0124814",
+    "RS0124816",
     "RS0050060"
    ],
    "schlagworte": null,
@@ -19603,8 +19603,8 @@
     "RS0070461": "Vgl; Beis ähnlich wie T2",
     "RS0124813": "Vgl; Beisatz: Stets ist die Prämisse zu beachten, dass die Höchstgrenze für die Überwälzbarkeit als Betriebskosten iSd § 21 MRG in jedem Fall die Angemessenheit der Hausbetreuungskosten bildet. (T2)",
     "RS0124812": "Beisatz: Die Kernelemente der zu erbringenden Leistungen bilden daher die Reinhaltung, Wartung und Beaufsichtigung des Hauses bezogen auf Arbeiten an allgemeinen Teilen der Liegenschaft und die Betreuungspflicht des Liegenschaftseigentümers gemäß § 93 StVO für die Gehsteige (so schon 5 Ob 99/06d, 5 Ob 193/07d). (T1)",
-    "RS0124816": "Vgl; Beisatz: Auch Energiekosten, die in den als Arbeitsplatz für Hausbetreuer bereitgestellten Räumlichkeiten auflaufen, und die durch diese Einrichtung verursachten Kommunikationskosten sind nicht überwälzbar. (T1)",
     "RS0124814": "Beisatz: Die Zulässigkeit einer solchen Mischform steht unter der stets zu beachtenden Prämisse, dass die Höchstgrenze für die Überwälzbarkeit als Betriebskosten iSd § 21 MRG in jedem Fall die Angemessenheit der Hausbetreuungskosten bildet. (T1)",
+    "RS0124816": "Vgl; Beisatz: Auch Energiekosten, die in den als Arbeitsplatz für Hausbetreuer bereitgestellten Räumlichkeiten auflaufen, und die durch diese Einrichtung verursachten Kommunikationskosten sind nicht überwälzbar. (T1)",
     "RS0050060": "nur T2"
    },
    "neu_ab": "2009-09-01",
@@ -31162,21 +31162,21 @@
    "normen": [
     "WGG 1979 §13 Abs1",
     "WGG 1979 §14",
+    "ERVO §4",
     "WGG §13",
     "WGG §22 Abs2a",
-    "ERVO §4",
     "WGG 1979 §13 Abs2, WGG 1979 §22 Abs1 Z6, WGG 1979 §22 Abs2"
    ],
    "rs": [
     "RS0083326",
-    "RS0127707",
     "RS0127708",
+    "RS0127707",
     "RS0125911"
    ],
    "schlagworte": null,
    "rss": [
-    "RS0127707",
-    "RS0127708"
+    "RS0127708",
+    "RS0127707"
    ],
    "rsa": {
     "RS0125911": "Beisatz: Hier: § 22 Abs 2a WGG. (T1)"
@@ -47185,13 +47185,13 @@
     "WGG §14"
    ],
    "rs": [
-    "RS0130230",
-    "RS0130229"
+    "RS0130229",
+    "RS0130230"
    ],
    "schlagworte": null,
    "rss": [
-    "RS0130230",
-    "RS0130229"
+    "RS0130229",
+    "RS0130230"
    ],
    "neu_ab": "2015-07-14",
    "veroeffentlicht": "2015-10-04"
@@ -56229,11 +56229,11 @@
     "RS0124813",
     "RS0124812",
     "RS0124817",
-    "RS0131878",
     "RS0131879",
+    "RS0131878",
     "RS0111508",
-    "RS0124816",
     "RS0124814",
+    "RS0124816",
     "RS0069997"
    ],
    "schlagworte": null,
@@ -56242,16 +56242,16 @@
     "RS0124813": "Veröff: SZ 2017/147",
     "RS0124812": "Veröff: SZ 2017/147",
     "RS0124817": "Veröff: SZ 2017/147",
-    "RS0131878": "Veröff: SZ 2017/147",
     "RS0131879": "Veröff: SZ 2017/147",
+    "RS0131878": "Veröff: SZ 2017/147",
     "RS0111508": "Auch; Veröff: SZ 2017/147",
-    "RS0124816": "Veröff: SZ 2017/147",
     "RS0124814": "Veröff: SZ 2017/147",
+    "RS0124816": "Veröff: SZ 2017/147",
     "RS0069997": "Auch; Veröff: SZ 2017/147"
    },
    "rss": [
-    "RS0131878",
-    "RS0131879"
+    "RS0131879",
+    "RS0131878"
    ],
    "neu_ab": "2017-12-21",
    "veroeffentlicht": "2018-03-11"
@@ -56843,13 +56843,13 @@
    ],
    "rs": [
     "RS0107852",
-    "RS0131941",
-    "RS0131940"
+    "RS0131940",
+    "RS0131941"
    ],
    "schlagworte": null,
    "rss": [
-    "RS0131941",
-    "RS0131940"
+    "RS0131940",
+    "RS0131941"
    ],
    "neu_ab": "2018-02-20",
    "veroeffentlicht": "2018-03-21"
@@ -56873,8 +56873,8 @@
     "RS0070593",
     "RS0068242",
     "RS0131980",
-    "RS0131982",
     "RS0131981",
+    "RS0131982",
     "RS0070671",
     "RS0070452"
    ],
@@ -56884,15 +56884,15 @@
     "RS0070593": "Beisatz: Hier: 2 getrennte Untermietverträge  (T8)<br/>Veröff: SZ 2018/14",
     "RS0068242": "Beis wie T2; Veröff: SZ 2018/14",
     "RS0131980": "Veröff: SZ 2018/14",
-    "RS0131982": "Veröff: SZ 2018/14",
     "RS0131981": "Veröff: SZ 2018/14",
+    "RS0131982": "Veröff: SZ 2018/14",
     "RS0070671": "Auch; Veröff: SZ 2018/14",
     "RS0070452": "Veröff: SZ 2018/14"
    },
    "rss": [
     "RS0131980",
-    "RS0131982",
-    "RS0131981"
+    "RS0131981",
+    "RS0131982"
    ],
    "neu_ab": "2018-02-21",
    "veroeffentlicht": "2018-03-07"
@@ -61919,23 +61919,23 @@
     "MRG §27",
     "VersVG §165a",
     "MRG §27 Abs1 Z5",
-    "MRG 27",
     "MRG §27 Abs2 litb",
+    "MRG 27",
     "MRG §27 Abs1 Z1"
    ],
    "rs": [
     "RS0033737",
     "RS0079716",
-    "RS0079718",
     "RS0079715",
     "RS0079717",
+    "RS0079718",
     "RS0069951"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0033737": "Beis wie T6; Beis wie T7; Beis wie T11",
-    "RS0079718": "Vgl",
     "RS0079717": "Auch",
+    "RS0079718": "Vgl",
     "RS0069951": "Vgl aber; nur T1"
    },
    "neu_ab": "2019-04-25",
@@ -65496,16 +65496,16 @@
    ],
    "rs": [
     "RS0034039",
-    "RS0133223",
-    "RS0133222"
+    "RS0133222",
+    "RS0133223"
    ],
    "schlagworte": null,
    "rsa": {
     "RS0034039": "Vgl; Beisatz: Hier: Fiktive Anrechnung unterlassener, aber rechtskräftig bewilligter Einhebung von Erhaltungs‑ und Verbesserungsbeiträgen nach § 14 WGG. (T2)"
    },
    "rss": [
-    "RS0133223",
-    "RS0133222"
+    "RS0133222",
+    "RS0133223"
    ],
    "neu_ab": "2020-07-21",
    "veroeffentlicht": "2020-10-22"
@@ -72866,8 +72866,8 @@
    ],
    "rs": [
     "RS0027764",
-    "RS0122971",
     "RS0122970",
+    "RS0122971",
     "RS0069990",
     "RS0020813"
    ],
