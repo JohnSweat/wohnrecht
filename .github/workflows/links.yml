@@ -1,0 +1,94 @@
+name: Links
+
+# Prüft täglich die fest eingetragenen Links der Seite (scripts/links_pruefen.py). Ein toter Link wird als Issue
+# gemeldet, aber erst nach zwei Fehlschlägen in Folge. Gelöscht oder geändert wird nichts.
+on:
+  schedule:
+    - cron: "43 6 * * *"
+  workflow_dispatch:
+  # Bei Änderungen an der Prüfung oder an den Links selbst: nur anzeigen, nichts melden
+  pull_request:
+    paths:
+      - ".github/workflows/links.yml"
+      - "scripts/links_pruefen.py"
+      - "data/dokumente.json"
+      - "data/richtwerte.json"
+
+permissions: {}
+
+concurrency:
+  group: links-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      issues: write     # Meldung toter Links
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Links prüfen (nur anzeigen)
+        if: github.event_name == 'pull_request'
+        run: python scripts/links_pruefen.py
+
+      - name: Gegenprobe (vorläufig)
+        if: github.event_name == 'pull_request'
+        run: |
+          python - <<'EOF'
+          import sys, re, base64; sys.path.insert(0, "scripts")
+          import links_pruefen as l
+          def zeig(u):
+              try:
+                  s, z, b = l.hole(u); t = b.decode("utf-8", "replace")
+                  ti = re.search(r"<title[^>]*>(.*?)</title>", t, re.S)
+                  print(s, len(b), u, "->", z, "| Titel:", ti and " ".join(ti.group(1).split()), "| PDF" if b[:5] == b"%PDF-" else "", "| dms-pdf" if l.RE_DMS_PDF.search(t) else "")
+                  k = re.sub(r"\s+", " ", re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", t, flags=re.S))
+                  print("     ", k[:60], "...", [k[max(0, m.start()-60):m.end()+80] for m in re.finditer(r"nicht gefunden|existiert nicht|keine Dokumente|Fehler|not found", k, re.I)][:3])
+              except Exception as e: print("AUSNAHME", u, repr(e))
+          for u in l.sammle(l.BASIS): zeig(u); zeig(l.pruefadresse(u)) if l.pruefadresse(u) != u else None
+          print("===== erfunden")
+          N = "https://www.ris.bka.gv.at/"
+          for u in ["https://www.data.gv.at/datasets/00000000-0000-4000-8000-000000000000?locale=de", "https://www.data.gv.at/api/hub/search/datasets/00000000-0000-4000-8000-000000000000",
+                    "https://dms.wien.gv.at/share/ifg/" + base64.b64encode(b"00000000-0000-4000-8000-000000000000-00000000-0000-4000-8000-000000000000").decode().rstrip("="),
+                    "https://www.wien.gv.at/spezial/studien/ma20/gibtesnicht.pdf", "https://www.wien.gv.at/wohnen/wohnbaufoerderung/gibtesnicht/", "https://www.statistik.at/fileadmin/pages/2114/gibtesnicht.pdf",
+                    "https://www.statistik.at/gibtesnicht", "https://www.ogh.gv.at/gibtesnicht/", N + "eli/bgbl/I/2025/99999", N + "Dokumente/BgblAuth/BGBLA_2023_II_99999/BGBLA_2023_II_99999.pdf",
+                    N + "GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=99999999", N + "NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=99999999&Paragraf=1", N + "gibtesnicht/"]: zeig(u)
+          EOF
+
+      # Fehlschläge in Folge merkt sich der Zwischenspeicher von GitHub Actions. Geht er verloren, beginnt die Zählung neu.
+      - name: Stand der letzten Prüfung laden
+        if: github.event_name != 'pull_request'
+        uses: actions/cache/restore@v6
+        with:
+          path: links_stand.json
+          key: links-stand-${{ github.run_id }}
+          restore-keys: links-stand-
+
+      - name: Links prüfen
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue list --state open --author "app/github-actions" --limit 200 --json body --jq '.[].body' > offen.txt
+          python scripts/links_pruefen.py --stand links_stand.json --bericht links.md --schon-gemeldet offen.txt
+
+      - name: Tote Links melden
+        if: hashFiles('links.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Tote Links auf der Seite – $(date -u +%d.%m.%Y)" --body-file links.md
+
+      # Erst nach der Meldung speichern: Scheitert sie, versucht es der nächste Lauf wieder
+      - name: Stand speichern
+        if: github.event_name != 'pull_request'
+        uses: actions/cache/save@v6
+        with:
+          path: links_stand.json
+          key: links-stand-${{ github.run_id }}
