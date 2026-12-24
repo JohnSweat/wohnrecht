@@ -8,6 +8,9 @@ import pathlib
 import re
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "scripts"))
+
+import links_pruefen  # noqa: E402
 from browser_hilfe import ausgabeordner, chrome_optionen
 from playwright.sync_api import sync_playwright
 
@@ -102,6 +105,14 @@ with sync_playwright() as p:
     suche(page, "")
     links = page.locator("a.norm").evaluate_all("els => els.map(e => e.href)")
     pruefe("Paragrafen verlinken auf das RIS", any("Gesetzesnummer=10002531&Paragraf=" in u for u in links), str(links[:2]))
+    # dieselben Adressen, die die tägliche Linkprüfung abruft (scripts/links_pruefen.py)
+    vorlage = (pathlib.Path(__file__).resolve().parent.parent / "vorlage" / "seite.html").read_text(encoding="utf-8")
+    soll = set(links_pruefen.paragrafenlinks(vorlage, html))
+    suche(page, "§ 14 WGG")
+    links += page.locator("a.norm").evaluate_all("els => els.map(e => e.href)")
+    pruefe("Paragrafenlinks stimmen mit der Linkprüfung überein", set(links) <= soll and any("&Artikel=1&Paragraf=14" in u for u in links),
+           f"{len(set(links))} verschiedene, nicht geprüft: {sorted(set(links) - soll)[:2]}")
+    suche(page, "")
 
     # ---------- Merkliste, verwaiste Notizen, Import ----------
     page.evaluate("""() => {

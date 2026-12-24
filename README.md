@@ -78,6 +78,6 @@ Automatisch verdichtete Texte und ausgelesene Werte sind keine amtlichen Angaben
 
 ## Automatische Prüfungen
 
-- **Links** (`.github/workflows/links.yml`, täglich): `scripts/links_pruefen.py` ruft die von Hand gepflegten Links, die festen Links der Seite und je Gesetz einen Paragrafenlink ab. Nach zwei Fehlschlägen in Folge entsteht ein Issue. Gelöscht wird nichts. Die Links aus den Abrufen (Entscheidungen, Förderzusagen) sind nicht dabei.
+- **Links** (`.github/workflows/links.yml`, täglich): `scripts/links_pruefen.py` ruft die von Hand gepflegten Links, die festen Links der Seite und alle Paragrafenlinks ins RIS ab. Nach zwei Fehlschlägen in Folge entsteht ein Issue. Gelöscht wird nichts. Die Links aus den Abrufen (Entscheidungen, Förderzusagen) sind nicht dabei.
 - **Seite vor dem Veröffentlichen** (`.github/workflows/aktualisieren.yml`): Die neu gebaute Seite läuft durch die Browsertests. Besteht sie auch im zweiten Versuch nicht, werden nur die Daten gespeichert, die Seite bleibt auf dem letzten geprüften Stand, und ein Issue nennt die gescheiterten Prüfungen.
 - **Code** (`.github/workflows/tests.yml`): Unittests, Probebau und Browsertests bei jedem Push und Pull Request.

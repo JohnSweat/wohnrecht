@@ -1,7 +1,7 @@
 """Prüft die fest eingetragenen Links der Seite und meldet tote Links.
 
 Geprüft werden die von Hand gepflegten Links (data/dokumente.json, data/richtwerte.json), die festen Links der Vorlage
-und je Gesetz ein Paragrafenlink ins RIS. Nicht geprüft werden die vielen Links aus den Abrufen (Entscheidungen,
+und alle Paragrafenlinks der fertigen Seite ins RIS (je Paragraf einmal). Nicht geprüft werden die vielen Links aus den Abrufen (Entscheidungen,
 Förderzusagen): Sie kommen bei jedem Lauf frisch aus der Quelle.
 
 Gemeldet wird ein Link erst nach zwei Fehlschlägen in Folge (Fehlalarme durch kurze Ausfälle), und jeder tote Link nur
@@ -13,6 +13,7 @@ Aufruf: python scripts/links_pruefen.py [--stand links_stand.json] [--bericht li
 from __future__ import annotations
 
 import argparse
+import collections
 import concurrent.futures
 import datetime
 import html
@@ -28,10 +29,12 @@ import urllib.request
 BASIS = pathlib.Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (compatible; Linkpruefung/1.0)"
 MELDEN_AB = 2          # Fehlschläge in Folge
-VERSUCHE = 3           # je Link und Lauf
-WARTEN = (10, 30)      # Sekunden zwischen den Versuchen
+VERSUCHE = 4           # je Link und Lauf
+WARTEN = (15, 45, 120) # Sekunden zwischen den Versuchen
 TIMEOUT = 45
 MAX_BYTES = 400_000
+SERVER_AUS_AB = 3      # so viele Links eines Servers ohne Antwort: die übrigen nicht mehr einzeln abwarten
+EINZELN_BIS = 10       # mehr tote Links desselben Servers fasst der Bericht zusammen
 
 RE_URL = re.compile(r"""https://[^\s"'<>`\\]+""")
 RE_DATENSATZ = re.compile(r"^https://www\.data\.gv\.at/datasets/([^/?#]+)")
@@ -74,10 +77,29 @@ def sammle(basis: pathlib.Path) -> dict[str, dict]:
         if url.endswith("="):   # Anfang eines Links, den die Seite erst zusammensetzt
             continue
         dazu(url, "fester Link der Seite (vorlage/seite.html)")
-    gesetze = re.search(r"var GESETZ_NR = (\{[^}]*\});", vorlage)
-    for gesetz, nr in (json.loads(gesetze.group(1)) if gesetze else {}).items():
-        dazu(f"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer={nr}&Paragraf=1",
-             f"Paragrafenlinks zum {gesetz} (vorlage/seite.html)")
+    seite = basis / "docs" / "index.html"
+    for url, wo in paragrafenlinks(vorlage, seite.read_text(encoding="utf-8") if seite.exists() else "").items():
+        dazu(url, wo)
+    return aus
+
+
+def paragrafenlinks(vorlage: str, seite: str) -> dict[str, str]:
+    """Links auf die Paragrafen, die in den Einträgen der fertigen Seite vorkommen; gebaut wie normLink() der Vorlage."""
+    def konstante(name):
+        return json.loads(re.search(rf"^var {name} = (\{{.*\}});$", vorlage, re.M).group(1))
+    nummern, artikel, ohne = (konstante(n) for n in ("GESETZ_NR", "GESETZ_ARTIKEL", "PARAGRAF_OHNE_LINK"))
+    m = re.search(r'<script type="application/json" id="daten">(.*?)</script>', seite, re.S)
+    daten = json.loads(m.group(1).replace("<\\/", "</")) if m else {}
+    normen, aus = daten.get("normen") or [], {}
+    for e in daten.get("eintraege") or []:
+        for n in e.get("n") or []:
+            t = re.match(r"(.*?)\s*§\s*(\d+[a-z]?)\b", str(normen[n] if isinstance(n, int) else n).strip())
+            if not t or t.group(1) not in nummern or t.group(2) in ohne.get(t.group(1), []):
+                continue
+            g, p = t.groups()
+            url = (f"https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer={nummern[g]}"
+                   + (f"&Artikel={artikel[g]}" if g in artikel else "") + f"&Paragraf={p}")
+            aus[url] = f"Paragrafenlink {g} § {p} bei den Entscheidungen"
     return aus
 
 
@@ -119,18 +141,29 @@ def pruefadresse(url: str) -> str:
     return f"https://www.data.gv.at/api/hub/search/datasets/{m.group(1)}" if m else url
 
 
-def pruefe(url: str, art: str = "", warten=WARTEN) -> str | None:
-    grund = None
+def server(url: str) -> str:
+    return urllib.parse.urlsplit(url).netloc
+
+
+def pruefe(url: str, art: str = "", warten=WARTEN, ohne_antwort: collections.Counter | None = None) -> str | None:
+    """Grund des Fehlschlags oder None. ohne_antwort zählt je Server die Links, bei denen keine Antwort kam."""
+    ohne_antwort = collections.Counter() if ohne_antwort is None else ohne_antwort
+    grund, antwort = None, False
     for i in range(VERSUCHE):
+        if ohne_antwort[server(url)] >= SERVER_AUS_AB:
+            return grund or "nicht erreichbar (der Server antwortet nicht)"
         if i:
             time.sleep(warten[min(i - 1, len(warten) - 1)])
         try:
             status, _, inhalt = hole(pruefadresse(url))
+            antwort = True
             grund = beurteile(url, art, status, inhalt)
             if grund is None or status in (404, 410):
                 return grund
         except (OSError, ValueError) as err:   # URLError, Zeitüberschreitung, TLS, abgebrochene Verbindung
             grund = f"nicht erreichbar ({getattr(err, 'reason', None) or err})"
+    if not antwort:
+        ohne_antwort[server(url)] += 1
     return grund
 
 
@@ -159,8 +192,16 @@ def zu_melden(stand: dict, offen: str) -> list[str]:
 def bericht(urls: list[str], stand: dict, links: dict) -> str:
     zeilen = ["Diese Links auf der Seite haben bei mindestens zwei Prüfungen in Folge nicht funktioniert. "
               "Geändert wurde nichts, der Link steht weiter auf der Seite.", ""]
+    je_server = collections.Counter(server(u) for u in urls)
+    for name, zahl in je_server.items():
+        if zahl > EINZELN_BIS:
+            gruende = collections.Counter(stand[u]["grund"] for u in urls if server(u) == name)
+            zeilen += [f"- {zahl} Links zu `{name}`, zum Beispiel `{next(u for u in urls if server(u) == name)}`",
+                       "  - Gründe: " + "; ".join(f"{g} ({n}-mal)" for g, n in gruende.most_common(3))]
     for u in urls:
         s = stand[u]
+        if je_server[server(u)] > EINZELN_BIS:
+            continue
         # Adresse als Code, damit hier kein toter Link zum Anklicken steht
         zeilen += [f"- {links[u]['wo']}", f"  - Adresse: `{u}`", f"  - Grund: {s['grund']}",
                    f"  - fehlt seit der Prüfung vom {datetime.date.fromisoformat(s['seit']):%d.%m.%Y}"]
@@ -184,8 +225,9 @@ def main(argv=None) -> int:
     ap.add_argument("--probe", nargs="+")
     a = ap.parse_args(argv)
     links = {u: {"wo": "Probe", "art": ""} for u in a.probe} if a.probe else sammle(a.basis)
+    ohne_antwort: collections.Counter = collections.Counter()
     with concurrent.futures.ThreadPoolExecutor(4) as pool:
-        ergebnis = dict(zip(links, pool.map(lambda u: pruefe(u, links[u]["art"]), links)))
+        ergebnis = dict(zip(links, pool.map(lambda u: pruefe(u, links[u]["art"], ohne_antwort=ohne_antwort), links)))
     for u, grund in ergebnis.items():
         print(("FEHLT " if grund else "OK    ") + u + (f"  [{grund}]" if grund else ""))
     print(f"{sum(1 for g in ergebnis.values() if not g)} von {len(ergebnis)} Links in Ordnung")

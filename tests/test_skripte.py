@@ -1138,8 +1138,16 @@ class LinksPruefen(unittest.TestCase):
             self.assertIn(d["datensatz"], links)
             self.assertIn(d["datei"], links)
         self.assertIn("https://www.statistik.at/Indexrechner", links)
-        self.assertTrue(any("NormDokument" in u and "10002531" in u for u in links))
         self.assertFalse(any(u.endswith("=") for u in links))   # keine halben Links
+
+    def test_paragrafenlinks(self):
+        vorlage = (HIER.parent / "vorlage" / "seite.html").read_text(encoding="utf-8")
+        daten = {"normen": ["MRG §37 Abs1 Z8", "WGG §14d", "MRG §44", "WEG 1975 §2"],
+                 "eintraege": [{"n": [0, 1, 2, 3, "ABGB §1096"]}, {"n": [0]}, {}]}
+        seite = '<script type="application/json" id="daten">' + json.dumps(daten) + "</script>"
+        basis = "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer="
+        self.assertEqual(list(links_pruefen.paragrafenlinks(vorlage, seite)),
+                         [basis + "10002531&Paragraf=37", basis + "10011509&Artikel=1&Paragraf=14d", basis + "10001622&Paragraf=1096"])
 
     def test_beurteilung(self):
         b = links_pruefen.beurteile
@@ -1173,9 +1181,31 @@ class LinksPruefen(unittest.TestCase):
     def test_ganz_ohne_verbindung_zaehlt_nicht(self):
         self.assertEqual(links_pruefen.neuer_stand({}, {self.U: "weg", "https://x.at/": "weg"}, "2026-12-24"), {})
 
+    def test_server_ohne_antwort_haelt_nicht_auf(self):
+        alt, aufrufe, zaehler = links_pruefen.hole, [], links_pruefen.collections.Counter()
+
+        def hole(url):
+            aufrufe.append(url)
+            raise TimeoutError("timed out")
+        links_pruefen.hole = hole
+        try:
+            gruende = [links_pruefen.pruefe(f"https://x.at/{i}", warten=(0,), ohne_antwort=zaehler) for i in range(20)]
+        finally:
+            links_pruefen.hole = alt
+        self.assertTrue(all("nicht erreichbar" in g for g in gruende))
+        self.assertEqual(len(aufrufe), links_pruefen.SERVER_AUS_AB * links_pruefen.VERSUCHE)
+
+    def test_bericht_fasst_viele_links_eines_servers_zusammen(self):
+        urls = [f"https://x.at/{i}" for i in range(30)] + [self.U]
+        stand = {u: {"grund": "weg", "seit": "2026-12-24", "folge": 2} for u in urls}
+        text = links_pruefen.bericht(urls, stand, {u: {"wo": "Stelle"} for u in urls})
+        self.assertIn("30 Links zu `x.at`", text)
+        self.assertIn(self.U, text)
+        self.assertLess(len(text.splitlines()), 12)
+
     def test_lauf_schreibt_bericht_ohne_klickbaren_link(self):
         alt = links_pruefen.pruefe
-        links_pruefen.pruefe = lambda u, art="": "Seite gibt es nicht mehr (HTTP 404)" if "Indexrechner" in u else None
+        links_pruefen.pruefe = lambda u, art="", **_: "Seite gibt es nicht mehr (HTTP 404)" if "Indexrechner" in u else None
         try:
             with tempfile.TemporaryDirectory() as tmp:
                 stand, ber = pathlib.Path(tmp) / "stand.json", pathlib.Path(tmp) / "links.md"
