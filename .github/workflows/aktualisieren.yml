@@ -4,6 +4,20 @@ on:
   schedule:
     # Täglicher Anstoß um 05:17 UTC; ob wirklich aktualisiert wird, entscheidet der Job "faellig" (unten).
     - cron: "17 5 * * *"
+  # Änderungen an der Seite, an den Skripten oder an handgepflegten Daten gehen ohne Handgriff auf die Seite.
+  # Die Datencommits dieses Ablaufs lösen ihn nicht erneut aus.
+  push:
+    branches: [main]
+    paths:
+      - "vorlage/**"
+      - "scripts/abruf.py"
+      - "scripts/wien.py"
+      - "scripts/vpi.py"
+      - "scripts/seite_bauen.py"
+      - "data/dokumente.json"
+      - "data/ogh_auswahl.json"
+      - "data/richtwerte.json"
+      - "data/wien_traeger.json"
   workflow_dispatch:
     inputs:
       voll:
@@ -35,7 +49,7 @@ jobs:
   # neuen Repositories (der erste Montagslauf am 23.11.2026 kam nie). Deshalb stößt der Zeitplan täglich an,
   # gerechnet wird aber nur montags oder wenn die letzte erfolgreiche RIS-Abfrage 7 oder mehr Tage zurückliegt.
   # So holt der nächste Tag einen ausgefallenen Montag nach, und ein gescheiterter RIS-Abruf wird täglich wiederholt.
-  # Von Hand gestartet läuft der Ablauf immer.
+  # Von Hand gestartet oder nach einer Änderung am Code läuft der Ablauf immer.
   faellig:
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -70,7 +84,7 @@ jobs:
     runs-on: ubuntu-latest
     # Grenzen je Abruf unten (RIS 75, Wien 40, VPI 10): Hängt eine Quelle, scheitert nur ihr Schritt, der Rest wird
     # gebaut und gespeichert. Diese Grenze liegt darüber und greift nur im Notfall.
-    timeout-minutes: 135
+    timeout-minutes: 155
     permissions:
       contents: write   # Commit der Daten
       issues: write     # Benachrichtigung bei neuen Entscheidungen
@@ -129,11 +143,29 @@ jobs:
         if: ${{ !inputs.diagnose }}
         run: python scripts/seite_bauen.py
 
+      # Veröffentlicht wird nur eine geprüfte Seite. Scheitert die Prüfung auch im zweiten Versuch, werden die Daten
+      # trotzdem gespeichert, die Seite bleibt auf dem letzten geprüften Stand, und ein Issue meldet das.
+      - name: Seite im Browser prüfen
+        id: browser
+        if: ${{ !inputs.diagnose }}
+        continue-on-error: true
+        timeout-minutes: 18
+        run: |
+          sh tests/browser_einrichten.sh || { sleep 30; sh tests/browser_einrichten.sh; }
+          python tests/browser_alle.py dist/ogh-wohnrecht.html --zweiter-versuch --bericht "$RUNNER_TEMP/browsertests.txt"
+
       - name: Änderungen speichern
         if: ${{ !inputs.diagnose }}
+        env:
+          GEPRUEFT: ${{ steps.browser.outcome }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$GEPRUEFT" != "success" ]; then
+            echo "Die neue Seite hat die Prüfung nicht bestanden: Nur die Daten werden gespeichert."
+            git checkout -q -- dist docs
+            git clean -fdq -- dist docs
+          fi
           git add data dist docs
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
@@ -150,8 +182,26 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: gh issue create --title "Neue OGH-Entscheidungen zum Wohnrecht – $(date -u +%d.%m.%Y)" --body-file neu.md
 
-      - name: Fehler melden
-        if: steps.ris.outcome == 'failure' || steps.wien.outcome == 'failure' || steps.vpi.outcome == 'failure'
+      - name: Meldung, wenn die neue Seite nicht veröffentlicht wurde
+        if: ${{ !inputs.diagnose && steps.browser.outcome != 'success' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LAUF: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          echo "Ein Abruf ist fehlgeschlagen (RIS: ${{ steps.ris.outcome }}, Wien: ${{ steps.wien.outcome }}, VPI: ${{ steps.vpi.outcome }}). Details oben im Protokoll."
+          titel="Neue Fassung der Seite nicht veröffentlicht"
+          {
+            echo "Die neu gebaute Seite hat die Prüfung im Browser zweimal nicht bestanden. Die neuen Daten sind gespeichert, die Seite zeigt weiter den letzten geprüften Stand."
+            echo
+            if [ -s "$RUNNER_TEMP/browsertests.txt" ]; then echo '```'; cat "$RUNNER_TEMP/browsertests.txt"; echo '```'; else echo "Die Prüfung konnte nicht laufen (Einrichtung des Browsers gescheitert oder Zeitgrenze erreicht)."; fi
+            echo
+            echo "Protokoll: $LAUF"
+          } > "$RUNNER_TEMP/meldung.md"
+          # Ist schon eine Meldung offen, dort ergänzen
+          nr=$(gh issue list --state open --author "app/github-actions" --limit 200 --json number,title --jq "[.[] | select(.title == \"$titel\")][0].number // empty")
+          if [ -n "$nr" ]; then gh issue comment "$nr" --body-file "$RUNNER_TEMP/meldung.md"; else gh issue create --title "$titel" --body-file "$RUNNER_TEMP/meldung.md"; fi
+
+      - name: Fehler melden
+        if: (!inputs.diagnose && steps.browser.outcome != 'success') || steps.ris.outcome == 'failure' || steps.wien.outcome == 'failure' || steps.vpi.outcome == 'failure'
+        run: |
+          echo "Fehlgeschlagen ist ein Abruf (RIS: ${{ steps.ris.outcome }}, Wien: ${{ steps.wien.outcome }}, VPI: ${{ steps.vpi.outcome }}) oder die Prüfung der Seite (${{ steps.browser.outcome }}). Details oben im Protokoll."
           exit 1

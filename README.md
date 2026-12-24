@@ -20,7 +20,7 @@ Der Filter steht in jeder Rubrik oben an seinem Platz. Weiter unten in den Eintr
 
 ## Aktualisierung
 
-GitHub Actions führt jeden Montag den Ablauf **Aktualisieren** aus (`.github/workflows/aktualisieren.yml`). Weil GitHub geplante Läufe nicht garantiert (sie können sich verspäten oder ausfallen), stößt der Zeitplan täglich an; gerechnet wird aber nur montags oder wenn die letzte RIS-Abfrage 7 oder mehr Tage zurückliegt. Ein ausgefallener Montag wird so am nächsten Tag nachgeholt. Schritte des Ablaufs:
+GitHub Actions führt jeden Montag den Ablauf **Aktualisieren** aus (`.github/workflows/aktualisieren.yml`). Weil GitHub geplante Läufe nicht garantiert (sie können sich verspäten oder ausfallen), stößt der Zeitplan täglich an; gerechnet wird aber nur montags oder wenn die letzte RIS-Abfrage 7 oder mehr Tage zurückliegt. Ein ausgefallener Montag wird so am nächsten Tag nachgeholt. Nach einer Änderung an Vorlage, Skripten oder handgepflegten Daten auf `main` startet der Ablauf von selbst. Schritte des Ablaufs:
 
 1. `scripts/abruf.py` – OGH-Entscheidungen aus dem RIS (Open-Government-Data-Schnittstelle) und neue Hervorhebungen aus dem OGH-Feed. Weil das RIS die Normen nur bei Rechtssätzen führt, fragt das Skript alle Rechtssätze zu MRG und WGG ab und baut aus deren Entscheidungsketten die Liste der Entscheidungen (mit Link zum Entscheidungstext). Die Entscheidungsart kommt aus den Entscheidungstexten. Zu jeder Entscheidung zeigt die Seite die Rechtssätze (vom OGH formulierte Rechtsgrundsätze) mit der Angabe, wie die Entscheidung dazu steht (erstmals hier, bestätigt, vgl. aber …), und den Beisätzen. Die Texte lädt der Ablauf einmal in `data/cache/rechtssaetze.json` (beim ersten Mal einige Tausend Abrufe, mit Zeitbudget je Lauf), danach nur neue.
 2. `scripts/wien.py` – Dokumente der Stadt Wien über die Suchschnittstelle von data.gv.at; liefert sie Treffer doppelt (dann fehlen andere), sucht das Skript mit anderen Seitengrenzen erneut und behält notfalls bisher bekannte Dokumente; Förderzusagen werden als PDF geladen und ausgewertet. Dazu der Datensatz „Gemeindebauten“ von Wiener Wohnen (verkleinert in `data/cache/gemeindebauten.json`; fällt der Abruf aus, gilt der letzte Stand). Der Schritt gilt als fehlgeschlagen, wenn mindestens die Hälfte der PDF- oder Prüfbericht-Abrufe scheitert (ab 5 Ausfällen), der Server der Stadt Wien fünfmal in Folge nicht antwortet oder die Suche gar keine Förderzusagen mehr liefert.
@@ -62,7 +62,7 @@ Automatisch verdichtete Texte und ausgelesene Werte sind keine amtlichen Angaben
 - `dist/` – dieselbe Seite als Einzeldatei zum Herunterladen
 - `scripts/` – Abruf und Seitenbau
 - `vorlage/` – HTML-Vorlage, Manifest und Symbole
-- `tests/` – `python -m unittest discover -s tests -p "test_*.py"`; Browsertests mit Playwright (`browser_test.py`, `wien_browser_test.py`, `ergaenzungen_browser_test.py`). Die Unittests, eine Syntaxprüfung des Skripts der Seite und ein Probebau laufen bei jedem Push und Pull Request (`.github/workflows/tests.yml`).
+- `tests/` – `python -m unittest discover -s tests -p "test_*.py"`; Browsertests mit Playwright (`browser_test.py`, `wien_browser_test.py`, `ergaenzungen_browser_test.py`). `python tests/browser_alle.py dist/ogh-wohnrecht.html` startet alle drei. Die Unittests, eine Syntaxprüfung des Skripts der Seite, ein Probebau und die Browsertests laufen bei jedem Push und Pull Request (`.github/workflows/tests.yml`).
 
 ## Trägerliste anpassen
 
@@ -74,4 +74,10 @@ Automatisch verdichtete Texte und ausgelesene Werte sind keine amtlichen Angaben
 
 ## Hintergrunddokumente anpassen
 
-`data/dokumente.json`: je Dokument Titel, Datum, Link zum Datensatz auf data.gv.at, Link zur Datei und der Ort auf der Seite (`vpi` beim Indexrechner, `wien` in der Rubrik Wien). Die Links werden nicht automatisch geprüft.
+`data/dokumente.json`: je Dokument Titel, Datum, Link zum Datensatz auf data.gv.at, Link zur Datei und der Ort auf der Seite (`vpi` beim Indexrechner, `wien` in der Rubrik Wien). Der Ablauf „Links“ prüft sie täglich.
+
+## Automatische Prüfungen
+
+- **Links** (`.github/workflows/links.yml`, täglich): `scripts/links_pruefen.py` ruft die von Hand gepflegten Links, die festen Links der Seite und alle Paragrafenlinks ins RIS ab. Nach zwei Fehlschlägen in Folge entsteht ein Issue. Gelöscht wird nichts. Die Links aus den Abrufen (Entscheidungen, Förderzusagen) sind nicht dabei.
+- **Seite vor dem Veröffentlichen** (`.github/workflows/aktualisieren.yml`): Die neu gebaute Seite läuft durch die Browsertests. Besteht sie auch im zweiten Versuch nicht, werden nur die Daten gespeichert, die Seite bleibt auf dem letzten geprüften Stand, und ein Issue nennt die gescheiterten Prüfungen.
+- **Code** (`.github/workflows/tests.yml`): Unittests, Probebau und Browsertests bei jedem Push und Pull Request.

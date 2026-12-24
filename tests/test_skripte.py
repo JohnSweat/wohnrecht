@@ -18,6 +18,7 @@ HIER = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HIER.parent / "scripts"))
 
 import abruf  # noqa: E402
+import links_pruefen  # noqa: E402
 import seite_bauen  # noqa: E402
 import vpi  # noqa: E402
 import wien  # noqa: E402
@@ -1125,6 +1126,99 @@ class TestRichtwerte(unittest.TestCase):
         self.assertEqual(len(k["richtwerte"]["s"]), len(d["richtwerte"]["staende"]))
         self.assertEqual(len(k["kategorien"]["s"]), len(d["kategorien"]["staende"]))
         self.assertEqual(k["richtwerte"]["k"][-1], "Wien")
+
+
+class LinksPruefen(unittest.TestCase):
+    U = "https://www.wien.gv.at/a.pdf"
+
+    def test_sammelt_alle_handgepflegten_links(self):
+        basis = HIER.parent
+        links = links_pruefen.sammle(basis)
+        for d in json.loads((basis / "data" / "dokumente.json").read_text(encoding="utf-8"))["dokumente"]:
+            self.assertIn(d["datensatz"], links)
+            self.assertIn(d["datei"], links)
+        self.assertIn("https://www.statistik.at/Indexrechner", links)
+        self.assertFalse(any(u.endswith("=") for u in links))   # keine halben Links
+
+    def test_paragrafenlinks(self):
+        vorlage = (HIER.parent / "vorlage" / "seite.html").read_text(encoding="utf-8")
+        daten = {"normen": ["MRG §37 Abs1 Z8", "WGG §14d", "MRG §44", "WEG 1975 §2"],
+                 "eintraege": [{"n": [0, 1, 2, 3, "ABGB §1096"]}, {"n": [0]}, {}]}
+        seite = '<script type="application/json" id="daten">' + json.dumps(daten) + "</script>"
+        basis = "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer="
+        self.assertEqual(list(links_pruefen.paragrafenlinks(vorlage, seite)),
+                         [basis + "10002531&Paragraf=37", basis + "10011509&Artikel=1&Paragraf=14d", basis + "10001622&Paragraf=1096"])
+
+    def test_beurteilung(self):
+        b = links_pruefen.beurteile
+        self.assertIsNone(b(self.U, "PDF", 200, b"%PDF-1.7 ..."))
+        self.assertIn("PDF", b(self.U, "PDF", 200, b"<html>nicht gefunden</html>"))
+        self.assertIn("404", b(self.U, "", 404, b""))
+        self.assertIn("503", b("https://www.ogh.gv.at/", "", 503, b""))
+        self.assertIsNone(b("https://www.ogh.gv.at/", "", 200, b"<html>OGH</html>"))
+        self.assertIsNotNone(b("https://dms.wien.gv.at/share/ifg/x", "PDF", 200, b"<html>leer</html>"))
+        self.assertIsNone(b("https://dms.wien.gv.at/share/ifg/x", "PDF", 200,
+                            b'<a href="/share/proxy/alfresco-noauth/api/internal/shared/node/n/content/a.pdf?c=force">'))
+
+    def test_meldung_erst_nach_zwei_fehlschlaegen_und_nur_einmal(self):
+        gut = "https://www.ogh.gv.at/"
+        s = links_pruefen.neuer_stand({}, {self.U: "weg", gut: None}, "2026-12-24")
+        self.assertEqual(links_pruefen.zu_melden(s, ""), [])
+        s = links_pruefen.neuer_stand(s, {self.U: "weg", gut: None}, "2026-12-25")
+        self.assertEqual(links_pruefen.zu_melden(s, ""), [self.U])
+        self.assertEqual(s[self.U]["seit"], "2026-12-24")
+        self.assertEqual(links_pruefen.zu_melden(s, f"offenes Issue zu `{self.U}`"), [])
+        s[self.U]["gemeldet"] = True
+        s = links_pruefen.neuer_stand(s, {self.U: "weg", gut: None}, "2026-12-26")
+        self.assertEqual(links_pruefen.zu_melden(s, ""), [])
+
+    def test_wieder_erreichbar_beginnt_von_vorn(self):
+        gut = "https://www.ogh.gv.at/"
+        s = links_pruefen.neuer_stand({}, {self.U: "weg", gut: None}, "2026-12-24")
+        s = links_pruefen.neuer_stand(s, {self.U: None, gut: None}, "2026-12-25")
+        self.assertEqual(s, {})
+
+    def test_ganz_ohne_verbindung_zaehlt_nicht(self):
+        self.assertEqual(links_pruefen.neuer_stand({}, {self.U: "weg", "https://x.at/": "weg"}, "2026-12-24"), {})
+
+    def test_server_ohne_antwort_haelt_nicht_auf(self):
+        alt, aufrufe, zaehler = links_pruefen.hole, [], links_pruefen.collections.Counter()
+
+        def hole(url):
+            aufrufe.append(url)
+            raise TimeoutError("timed out")
+        links_pruefen.hole = hole
+        try:
+            gruende = [links_pruefen.pruefe(f"https://x.at/{i}", warten=(0,), ohne_antwort=zaehler) for i in range(20)]
+        finally:
+            links_pruefen.hole = alt
+        self.assertTrue(all("nicht erreichbar" in g for g in gruende))
+        self.assertEqual(len(aufrufe), links_pruefen.SERVER_AUS_AB * links_pruefen.VERSUCHE)
+
+    def test_bericht_fasst_viele_links_eines_servers_zusammen(self):
+        urls = [f"https://x.at/{i}" for i in range(30)] + [self.U]
+        stand = {u: {"grund": "weg", "seit": "2026-12-24", "folge": 2} for u in urls}
+        text = links_pruefen.bericht(urls, stand, {u: {"wo": "Stelle"} for u in urls})
+        self.assertIn("30 Links zu `x.at`", text)
+        self.assertIn(self.U, text)
+        self.assertLess(len(text.splitlines()), 12)
+
+    def test_lauf_schreibt_bericht_ohne_klickbaren_link(self):
+        alt = links_pruefen.pruefe
+        links_pruefen.pruefe = lambda u, art="", **_: "Seite gibt es nicht mehr (HTTP 404)" if "Indexrechner" in u else None
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                stand, ber = pathlib.Path(tmp) / "stand.json", pathlib.Path(tmp) / "links.md"
+                arg = ["--stand", str(stand), "--bericht", str(ber)]
+                links_pruefen.main(arg)
+                self.assertFalse(ber.exists())
+                links_pruefen.main(arg)
+                self.assertIn("`https://www.statistik.at/Indexrechner`", ber.read_text(encoding="utf-8"))
+                ber.unlink()
+                links_pruefen.main(arg)
+                self.assertFalse(ber.exists())   # nur einmal gemeldet
+        finally:
+            links_pruefen.pruefe = alt
 
 
 if __name__ == "__main__":

@@ -756,8 +756,14 @@ function normGruppen(liste) {
 }
 // Gesetzesnummern im RIS (Bundesrecht konsolidiert) für Links auf den Paragrafen in der geltenden Fassung
 var GESETZ_NR = {"MRG": "10002531", "WGG": "10011509", "WEG 2002": "20001921", "ABGB": "10001622", "MieWeG": "20013068"};
+// Das WGG steht im RIS in Artikel 1; ohne Artikel gibt es die Seite nicht
+var GESETZ_ARTIKEL = {"WGG": "1"};
+// Paragrafen, zu denen das RIS keine geltende Fassung zeigt (Seite nicht gefunden): ohne Link
+var PARAGRAF_OHNE_LINK = {"MRG": ["44"]};
 function normLink(gesetz, nr) {
-  return "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=" + GESETZ_NR[gesetz] + "&Paragraf=" + encodeURIComponent(nr);
+  if (!GESETZ_NR[gesetz] || (PARAGRAF_OHNE_LINK[gesetz] || []).indexOf(nr) >= 0) return null;
+  return "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=" + GESETZ_NR[gesetz] +
+    (GESETZ_ARTIKEL[gesetz] ? "&Artikel=" + GESETZ_ARTIKEL[gesetz] : "") + "&Paragraf=" + encodeURIComponent(nr);
 }
 function normZeile(liste) {
   var box = el("div", "normen");
@@ -767,8 +773,9 @@ function normZeile(liste) {
     gr.p.forEach(function (x, j) {
       box.appendChild(document.createTextNode(j ? ", " : " "));
       var m = /^§ (\d+[a-z]?)\b/.exec(x);
-      if (m && GESETZ_NR[gr.g]) {
-        var a = el("a", "norm", x); a.href = normLink(gr.g, m[1]); a.target = "_blank"; a.rel = "noopener noreferrer";
+      var ziel = m && normLink(gr.g, m[1]);
+      if (ziel) {
+        var a = el("a", "norm", x); a.href = ziel; a.target = "_blank"; a.rel = "noopener noreferrer";
         a.title = gr.g + " § " + m[1] + " im RIS (geltende Fassung; die Entscheidung kann eine ältere betreffen)";
         box.appendChild(a);
       } else box.appendChild(document.createTextNode(x));

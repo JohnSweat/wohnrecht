@@ -1,0 +1,71 @@
+name: Links
+
+# Prüft täglich die fest eingetragenen Links der Seite (scripts/links_pruefen.py). Ein toter Link wird als Issue
+# gemeldet, aber erst nach zwei Fehlschlägen in Folge. Gelöscht oder geändert wird nichts.
+on:
+  schedule:
+    - cron: "43 6 * * *"
+  workflow_dispatch:
+  # Bei Änderungen an der Prüfung oder an den Links selbst: nur anzeigen, nichts melden
+  pull_request:
+    paths:
+      - ".github/workflows/links.yml"
+      - "scripts/links_pruefen.py"
+      - "data/dokumente.json"
+      - "data/richtwerte.json"
+      - "vorlage/seite.html"
+
+permissions: {}
+
+concurrency:
+  group: links-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      issues: write     # Meldung toter Links
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Links prüfen (nur anzeigen)
+        if: github.event_name == 'pull_request'
+        run: python scripts/links_pruefen.py
+
+      # Fehlschläge in Folge merkt sich der Zwischenspeicher von GitHub Actions. Geht er verloren, beginnt die Zählung neu.
+      - name: Stand der letzten Prüfung laden
+        if: github.event_name != 'pull_request'
+        uses: actions/cache/restore@v6
+        with:
+          path: links_stand.json
+          key: links-stand-${{ github.run_id }}
+          restore-keys: links-stand-
+
+      - name: Links prüfen
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue list --state open --author "app/github-actions" --limit 200 --json body --jq '.[].body' > offen.txt
+          python scripts/links_pruefen.py --stand links_stand.json --bericht links.md --schon-gemeldet offen.txt
+
+      - name: Tote Links melden
+        if: hashFiles('links.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Tote Links auf der Seite – $(date -u +%d.%m.%Y)" --body-file links.md
+
+      # Erst nach der Meldung speichern: Scheitert sie, versucht es der nächste Lauf wieder
+      - name: Stand speichern
+        if: github.event_name != 'pull_request'
+        uses: actions/cache/save@v6
+        with:
+          path: links_stand.json
+          key: links-stand-${{ github.run_id }}

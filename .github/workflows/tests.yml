@@ -1,7 +1,8 @@
 name: Tests
 
-# Prüft jeden Push und jeden Pull Request ohne Netz: Unittests, Syntax der Skripte, Bau der Seite und das
-# eingebettete JavaScript. Reine Datencommits des Ablaufs „Aktualisieren“ lösen keinen Lauf aus.
+# Prüft jeden Push und jeden Pull Request ohne Netz: Unittests, Syntax der Skripte, Bau der Seite, das
+# eingebettete JavaScript und die Browsertests. Reine Datencommits des Ablaufs „Aktualisieren“ lösen keinen Lauf aus;
+# die neu gebaute Seite prüft jener Ablauf selbst, bevor er sie veröffentlicht.
 on:
   push:
     # nur die vom Ablauf erzeugten Dateien; handgepflegte (richtwerte, wien_traeger, dokumente, ogh_auswahl) lösen Tests aus
@@ -69,3 +70,22 @@ jobs:
               ok = ok and r.returncode == 0
           sys.exit(0 if ok else 1)
           EOF
+
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Seite bauen
+        run: python scripts/seite_bauen.py
+
+      - name: Browser einrichten
+        run: sh tests/browser_einrichten.sh
+
+      - name: Browsertests
+        run: python tests/browser_alle.py dist/ogh-wohnrecht.html

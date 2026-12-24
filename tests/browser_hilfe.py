@@ -7,7 +7,8 @@ import os
 import pathlib
 import tempfile
 
-BEKANNTE_BROWSER = ["/usr/bin/google-chrome", "/opt/pw-browsers/chromium"]
+# in GitHub Actions richtet browser_einrichten.sh den zu Playwright passenden Browser ein
+BEKANNTE_BROWSER = [] if os.environ.get("GITHUB_ACTIONS") else ["/usr/bin/google-chrome", "/opt/pw-browsers/chromium"]
 
 
 def chrome_optionen() -> dict:
