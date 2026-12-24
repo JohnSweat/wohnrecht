@@ -68,7 +68,9 @@ jobs:
     needs: faellig
     if: needs.faellig.outputs.ja == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    # Grenzen je Abruf unten (RIS 75, Wien 40, VPI 10): Hängt eine Quelle, scheitert nur ihr Schritt, der Rest wird
+    # gebaut und gespeichert. Diese Grenze liegt darüber und greift nur im Notfall.
+    timeout-minutes: 135
     permissions:
       contents: write   # Commit der Daten
       issues: write     # Benachrichtigung bei neuen Entscheidungen
@@ -91,6 +93,7 @@ jobs:
         id: ris
         if: ${{ !inputs.diagnose }}
         continue-on-error: true
+        timeout-minutes: 75
         run: python scripts/abruf.py ${{ inputs.voll && '--voll' || '' }} ${{ inputs.nachladen && '--nachladen' || '' }}
 
       # Die Texte der Förderzusagen (PDF) liegen nicht im Repo, sondern im Zwischenspeicher von GitHub Actions.
@@ -107,6 +110,7 @@ jobs:
         id: wien
         if: ${{ !inputs.diagnose }}
         continue-on-error: true
+        timeout-minutes: 40
         # Eingabe nur über die Umgebung, nie direkt in den Befehl einsetzen; nur Ziffern zulassen
         env:
           DEBUG_N: ${{ inputs.debug || '0' }}
@@ -118,6 +122,7 @@ jobs:
         id: vpi
         if: ${{ !inputs.diagnose }}
         continue-on-error: true
+        timeout-minutes: 10
         run: python scripts/vpi.py
 
       - name: Seite bauen

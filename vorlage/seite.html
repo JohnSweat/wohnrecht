@@ -304,7 +304,7 @@ a.norm:hover{color:var(--acc)}
 <ul>
 <li><b>Umfang:</b> nur Entscheidungen zum Mietrechtsgesetz (MRG) und zum Wohnungsgemeinnützigkeitsgesetz (WGG), ab 2005. Die Karten zeigen trotzdem alle Paragrafen, die das RIS der Entscheidung zuordnet, z. B. auch ABGB § 1096 zur Mietzinsminderung.</li>
 <li><b>Quellen:</b> <span id="infoQuellen"></span></li>
-<li><b>Rechtssätze</b> sind die vom OGH formulierten Rechtsgrundsätze aus dem RIS, hier gekürzt. Sie fassen nicht den einzelnen Fall zusammen; wie er ausging, steht nur im Volltext. Die Markierung zeigt, wie die Entscheidung zum Rechtssatz steht: „erstmals hier“ (dort formuliert), „bestätigt“, „ähnlich“, „vergleichbar“, „vgl. aber“ (grenzt sich ab), „abweichend“, „nur teilweise“. <b>Beisätze</b> ergänzen den Rechtssatz für einzelne Entscheidungen.</li>
+<li><b>Rechtssätze</b> sind die vom OGH formulierten Rechtsgrundsätze aus dem RIS. Lange Texte sind eingeklappt („ganzen Text zeigen“), die Suche durchsucht immer den ganzen Text. Sie fassen nicht den einzelnen Fall zusammen; wie er ausging, steht nur im Volltext. Die Markierung zeigt, wie die Entscheidung zum Rechtssatz steht: „erstmals hier“ (dort formuliert), „bestätigt“, „ähnlich“, „vergleichbar“, „vgl. aber“ (grenzt sich ab), „abweichend“, „nur teilweise“. <b>Beisätze</b> ergänzen den Rechtssatz für einzelne Entscheidungen.</li>
 <li><b>Überschriften und Kurztexte</b> der OGH-Auswahl stammen vom OGH bzw. sind automatisch verdichtet, Schlagworte kommen aus dem RIS. Keine amtlichen Leitsätze – vor jeder Verwendung den Volltext lesen.</li>
 <li><b>„Rechtslage seither geändert“</b> setzt die Seite automatisch nach Stichworten und Datum. Gemeint ist „bitte prüfen“, nicht „überholt“.</li>
 <li><b>„prüfen“:</b> Geschäftszahl oder Datum wirken in der Quelle unstimmig. Bitte im RIS gegenprüfen.</li>
@@ -392,13 +392,14 @@ try { D = JSON.parse($("daten").textContent); }
 catch (err) { $("list").textContent = "Die Daten dieser Seite konnten nicht gelesen werden."; return; }
 
 var E = D.eintraege || [];
-var RS = D.rs || [];   // Rechtssätze: {n: Nummer, j: Dokumentnummer, t: Text (gekürzt), b: {T-Nummer: Beisatz}}
+var RS = D.rs || [];   // Rechtssätze: {n: Nummer, j: Dokumentnummer, t: Text, b: {T-Nummer: Beisatz}}
 var NORMEN = D.normen || null;   // jede Norm einmal; die Einträge verweisen mit Nummern darauf
 var STAND = D.stand || new Date().toISOString().slice(0, 10);
 var QUELLEN = D.quellen || [];
 var NEU_TAGE = D.neuTage || 42;
 var SEITE = 50;
 var NEU_KURZ = 8;
+var RS_KURZ = 280, BEISATZ_KURZ = 130;   // so viele Zeichen zeigt die Karte, bevor sie einklappt
 
 var TH = {M: "Mietrecht (MRG)", G: "Gemeinnützigkeit (WGG)"};
 var ART = {S: "Sachentscheidung", Z: "Zurückweisung mangels erheblicher Rechtsfrage", A: "Zurückweisung aus anderen Gründen", V: "Verstärkter Senat"};
@@ -458,7 +459,10 @@ E.forEach(function (e) {
   if (e.n.length) hatNormen = true;
   if (ZURUECK[e.a]) nZurueck++;
   if (e.o) nOgh++;
-  var text = [e.t, e.s, e.sw, e.n.join(" ")].concat(e.r.map(function (x) { return rsText(x); })).join(" ");
+  var kopfText = [e.t, e.s, e.sw, e.n.join(" ")];
+  var text = kopfText.concat(e.r.map(function (x) { return rsText(x); })).join(" ");
+  // Hinweise auf geänderte Rechtslage nur nach dem Anfang der Texte: Stichworte weit hinten sind meist Nebensache
+  var anfang = kopfText.concat(e.r.map(function (x) { return rsText(x, true); })).join(" ");
   var rsNummern = e.r.map(function (x) { return RS[x[0]].n; }).join(" ");
   var gzs = [e.gz, e.k].concat(e.gzw || []);
   e.hay = falte([gzs.join(" "), gzs.join(" ").replace(/\s+/g, ""), text, rsNummern, TH[e.th] || "", ART[e.a] || ""].join(" "));
@@ -469,7 +473,7 @@ E.forEach(function (e) {
   e.hinweis = null;
   for (var i = 0; i < HINWEISE.length; i++) {
     var h = HINWEISE[i];
-    if (e.d && e.d < h.ab && h.themen.indexOf(e.th) >= 0 && h.muster.test(text)) { e.hinweis = h; break; }
+    if (e.d && e.d < h.ab && h.themen.indexOf(e.th) >= 0 && h.muster.test(anfang)) { e.hinweis = h; break; }
   }
   e.id = slug(e.k);
   byId[e.id] = e;
@@ -771,7 +775,33 @@ function rsBeisaetze(ref) {
   (ref[3] || []).forEach(function (b) { var t = (r.b || {})[b]; if (t) aus.push("Nur: " + t); });
   return aus;
 }
-function rsText(ref) { return [RS[ref[0]].t].concat(rsBeisaetze(ref)).join(" "); }
+function rsText(ref, nurAnfang) {
+  var beis = rsBeisaetze(ref);
+  if (!nurAnfang) return [RS[ref[0]].t].concat(beis).join(" ");
+  return [kuerze(RS[ref[0]].t, RS_KURZ)].concat(beis.map(function (t) { return kuerze(t, BEISATZ_KURZ); })).join(" ");
+}
+// Kommt ein Suchwort im sichtbaren Text nicht vor, im eingeklappten aber schon?
+function nurIn(sichtbar, versteckt) {
+  if (!woerter.length) return false;
+  var a = falte(sichtbar), b = falte(versteckt);
+  return woerter.some(function (w) { return a.indexOf(w) < 0 && b.indexOf(w) >= 0; });
+}
+// Langer Text: Anfang zeigen, Rest auf Knopfdruck. Steht ein Suchwort nur im eingeklappten Teil, ist der Text gleich offen
+function klappText(box, cls, text, max) {
+  var kurz = kuerze(text, max), p = el("p", cls, text);
+  box.appendChild(p);
+  if (text.length <= max + 60) return;   // für ein paar Wörter lohnt sich kein Knopf
+  var offen = nurIn(kurz, text);
+  var b = el("button", "linkbtn"); b.type = "button";
+  function zeige() {
+    p.textContent = offen ? text : kurz;
+    b.textContent = offen ? "Text einklappen ▾" : "ganzen Text zeigen ▸";
+    b.setAttribute("aria-expanded", offen ? "true" : "false");
+  }
+  b.onclick = function () { offen = !offen; zeige(); };
+  zeige();
+  box.appendChild(b);
+}
 function rsRef(ref) {
   var r = RS[ref[0]], box = el("div", "rs"), kopf = el("div", "rs-kopf");
   kopf.appendChild(el("span", "rs-label", "Rechtssatz"));
@@ -782,8 +812,8 @@ function rsRef(ref) {
     kopf.appendChild(a);
   } else kopf.appendChild(el("span", "rs-nr", r.n));
   box.appendChild(kopf);
-  box.appendChild(el("p", "rs-text", r.t));
-  rsBeisaetze(ref).forEach(function (t) { box.appendChild(el("p", "rs-beisatz", t)); });
+  klappText(box, "rs-text", r.t, RS_KURZ);
+  rsBeisaetze(ref).forEach(function (t) { klappText(box, "rs-beisatz", t, BEISATZ_KURZ); });
   return box;
 }
 function rsAufklapp(e, ab) {
@@ -798,6 +828,10 @@ function rsAufklapp(e, ab) {
     b.setAttribute("aria-expanded", auf ? "true" : "false");
   };
   wrap.appendChild(b);
+  // Steht das Suchwort nur in einem dieser Rechtssätze, diese zuerst zeigen und gleich aufklappen, sonst bliebe unklar, warum der Eintrag passt
+  var oben = [e.t, e.s, e.sw, e.n.join(" ")].concat(e.r.slice(0, ab).map(function (x) { return rsText(x); })).join(" ");
+  var fund = rest.filter(function (x) { return nurIn(oben, rsText(x)); });
+  if (fund.length) { rest = fund.concat(rest.filter(function (x) { return fund.indexOf(x) < 0; })); b.click(); }
   return wrap;
 }
 
