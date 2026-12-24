@@ -41,6 +41,7 @@ DMS = "https://dms.wien.gv.at"
 UA = "wohnrecht/1.0 (+https://github.com/JohnSweat/wohnrecht; nicht-kommerzielles Nachschlagewerk, Abruf einmal pro Woche)"
 PAUSE = 1.0
 PARSER_VERSION = 3
+SUCHE_DURCHGAENGE = 6   # höchstens so oft, wenn die Suche doppelte Treffer liefert
 
 # Freigaben der Stadt Wien (dms.wien.gv.at): Am 30.11.2026 antwortete der Server zwei Stunden lang nicht, jedes
 # Dokument kostete rund 8,5 Minuten. Deshalb kürzer warten, nach mehreren Ausfällen in Folge aufhören und
@@ -109,21 +110,47 @@ def t(x) -> str:
     return str(x)
 
 
-def suche(q: str, max_treffer: int = 3000) -> list[dict]:
+def suche_einmal(q: str, max_treffer: int, je_seite: int) -> list[dict]:
     aus: list[dict] = []
     seite = 0
     while len(aus) < max_treffer:
-        params = {"q": q, "filter": "dataset", "limit": 100, "page": seite}
+        params = {"q": q, "filter": "dataset", "limit": je_seite, "page": seite}
         url = SUCHE_URL + "?" + urllib.parse.urlencode(params)
         daten = json.loads(hole(url, "application/json"))
         res = daten.get("result") or {}
         items = res.get("results") or []
         aus.extend(items)
-        if len(items) < 100:
+        if len(items) < je_seite:
             break
         seite += 1
         time.sleep(PAUSE / 2)
     return aus
+
+
+def suche(q: str, max_treffer: int = 3000, luecken: set | None = None) -> list[dict]:
+    """Alle Treffer, jeder einmal. Die Reihenfolge bei data.gv.at kann sich zwischen zwei Seiten verschieben: Dann
+    kommen Datensätze doppelt, und andere fehlen. Kommt etwas doppelt, folgt deshalb ein weiterer Durchgang mit anderen
+    Seitengrenzen, und alle Funde zählen. Bleibt es dabei, landet die Suche in luecken."""
+    gefunden: dict[str, dict] = {}
+    for i in range(SUCHE_DURCHGAENGE):
+        treffer = suche_einmal(q, max_treffer, 100 - 13 * i)
+        gefunden.update((str(d.get("id")), d) for d in treffer)
+        if len({str(d.get("id")) for d in treffer}) == len(treffer):
+            break
+        time.sleep(PAUSE)
+    else:
+        print(f"Hinweis: Suche {q} bei data.gv.at auch nach {SUCHE_DURCHGAENGE} Durchgängen mit doppelten Treffern", file=sys.stderr, flush=True)
+        if luecken is not None:
+            luecken.add(q)
+    return list(gefunden.values())
+
+
+def ergaenze_luecken(jetzt: list[dict], bisher: list[dict], unvollstaendig: bool) -> list[dict]:
+    """War die Suche unvollständig, bleiben bisher bekannte Datensätze erhalten; sonst gelten fehlende als zurückgezogen."""
+    if not unvollstaendig:
+        return jetzt
+    ids = {d["id"] for d in jetzt}
+    return jetzt + [d for d in bisher if d["id"] not in ids]
 
 
 def stelle(d: dict) -> str:
@@ -820,12 +847,19 @@ def main(argv=None) -> int:
         sonst_ds = alt.get("_datensaetze", {}).get("sonstige", [])
     else:
         try:
-            roh = suche('"Förderzusage"')
+            luecken: set[str] = set()
+            alt_ds = alt.get("_datensaetze", {})
+            roh = suche('"Förderzusage"', luecken=luecken)
             zusagen_ds = [datensatz(d) for d in roh if ist_wien(d) and re.search(r"Magistratsabteilung\s*50|MA\s*50", kontakt(d))]
-            roh = suche("WGG")
+            zusagen_ds = ergaenze_luecken(zusagen_ds, alt_ds.get("foerderzusagen", []), bool(luecken))
+            luecken.clear()
+            roh = suche("WGG", luecken=luecken)
             wgg_ds = [datensatz(d) for d in roh if ist_wien(d) and re.search(r"28\s*Abs\.?\s*8", t(d.get("title")) + " " + t(d.get("description")))]
-            roh = suche("BTVG")
+            wgg_ds = ergaenze_luecken(wgg_ds, alt_ds.get("wgg", []), bool(luecken))
+            luecken.clear()
+            roh = suche("BTVG", luecken=luecken)
             btvg_ds = [datensatz(d) for d in roh if ist_wien(d) and "BTVG" in t(d.get("title"))]
+            btvg_ds = ergaenze_luecken(btvg_ds, alt_ds.get("btvg", []), bool(luecken))
             bekannt = {d["id"] for d in zusagen_ds + wgg_ds + btvg_ds}
             sonst_ds = []
             for tr in traeger:

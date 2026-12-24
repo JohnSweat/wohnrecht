@@ -861,7 +861,7 @@ class WienTest(unittest.TestCase):
                 abrufe.append((versuche, timeout))
             raise fehler
         gesichert = wien.suche, wien.hole, wien.time.sleep
-        wien.suche = lambda q, max_treffer=3000: ds if "Förderzusage" in q else []
+        wien.suche = lambda q, max_treffer=3000, luecken=None: ds if "Förderzusage" in q else []
         wien.hole, wien.time.sleep = hole, lambda s: None
         try:
             with tempfile.TemporaryDirectory() as tmp:
@@ -882,6 +882,44 @@ class WienTest(unittest.TestCase):
         self.assertTrue(all(v * t <= 120 for v, t in abrufe))   # je Dokument höchstens zwei Minuten Wartezeit
         self.assertEqual(rc, 1)
         self.assertEqual(len(neu["foerderungen"]), 12)       # der bisherige Stand bleibt
+
+    def suche_mit(self, laeufe):
+        """data.gv.at liefert je Durchgang die angegebenen Seiten (Nummern der Datensätze)."""
+        abrufe = []
+
+        def hole(url, accept="*/*", versuche=4, timeout=120):
+            seite = int(wien.urllib.parse.parse_qs(wien.urllib.parse.urlsplit(url).query)["page"][0])
+            if seite == 0:
+                abrufe.append(url)
+            seiten = laeufe[min(len(abrufe), len(laeufe)) - 1]
+            alle = [i for s in seiten for i in s]
+            n = int(wien.urllib.parse.parse_qs(url.split("?")[1])["limit"][0])
+            return json.dumps({"result": {"results": [{"id": str(i)} for i in alle[seite * n:(seite + 1) * n]]}}).encode()
+        gesichert = wien.hole, wien.time.sleep
+        wien.hole, wien.time.sleep = hole, lambda s: None
+        luecken = set()
+        try:
+            ids = sorted(int(d["id"]) for d in wien.suche("x", luecken=luecken))
+        finally:
+            wien.hole, wien.time.sleep = gesichert
+        self.erste_seiten = abrufe
+        return ids, len(abrufe), luecken
+
+    def test_suche_mit_wechselnder_reihenfolge(self):
+        # Am 24.12.2026 verschob sich die Reihenfolge zwischen zwei Seiten: 9 Zusagen doppelt, 13 fehlten
+        sauber = [list(range(100)), list(range(100, 130))]
+        verschoben = [list(range(100)), [98, 99, *range(102, 130)]]   # 100 und 101 fehlen
+        self.assertEqual(self.suche_mit([sauber]), (list(range(130)), 1, set()))
+        self.assertEqual(self.suche_mit([verschoben, sauber]), (list(range(130)), 2, set()))
+        groessen = [wien.urllib.parse.parse_qs(u.split("?")[1])["limit"][0] for u in self.erste_seiten]
+        self.assertEqual(len(set(groessen)), 2)   # andere Seitengröße, also andere Seitengrenzen
+        ids, durchgaenge, luecken = self.suche_mit([verschoben])   # bleibt unvollständig: nichts doppelt, aber gemeldet
+        self.assertEqual((ids, durchgaenge, luecken), ([*range(100), *range(102, 130)], wien.SUCHE_DURCHGAENGE, {"x"}))
+
+    def test_unvollstaendige_suche_behaelt_bisherige(self):
+        bisher, jetzt = [{"id": "a"}, {"id": "b"}], [{"id": "b", "titel": "neu"}]
+        self.assertEqual(wien.ergaenze_luecken(jetzt, bisher, True), [{"id": "b", "titel": "neu"}, {"id": "a"}])
+        self.assertEqual(wien.ergaenze_luecken(jetzt, bisher, False), jetzt)   # vollständige Suche: zurückgezogen heißt weg
 
     def test_fehlende_dokumente_brechen_nicht_ab(self):
         # 404: Der Server antwortet, nur die Freigabe fehlt. Das darf die übrigen nicht aufhalten
